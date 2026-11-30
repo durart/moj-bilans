@@ -10,6 +10,17 @@ const productionKey='moj-bilans-v1', previewKey='moj-bilans-preview-v27';
 const date=new Date().toISOString().slice(0,10);
 const fixture={entries:[{id:'old',name:'Existing',date,meal:'lunch',grams:100,nutrients:{kcal:100,protein:5,carbs:15,fat:2}}],custom:[],recent:[],water:[],goals:{kcal:2300,protein:160,carbs:240,fat:75,water:2500}};
 let browser;
+async function fetchPublic(url){
+  for(let attempt=1;attempt<=4;attempt++){
+    try{
+      const response=await fetch(url,{cache:'no-store',signal:AbortSignal.timeout(15000)});
+      if(![429,500,502,503,504].includes(response.status)||attempt===4)return response;
+      console.log('RETRY HTTP '+response.status+' '+url+' attempt '+attempt);
+      await response.body?.cancel();
+    }catch(error){if(attempt===4)throw error;console.log('RETRY '+error.message+' '+url);}
+    await new Promise(resolve=>setTimeout(resolve,attempt*1000));
+  }
+}
 try{
   const worker=await readFile(join(root,'preview/sw.js'),'utf8');
   const files=[...new Set(['index.html','sw.js',...[...worker.matchAll(/'\.\/([^']+)'/g)].map(x=>x[1].split('?')[0])])].filter(x=>x&&!x.endsWith('/'));
@@ -17,12 +28,12 @@ try{
   const hash=x=>createHash('sha256').update(x).digest('hex');
   for(const file of files){
     for(const prefix of ['', 'preview/']){
-      const r=await fetch(base+prefix+file,{cache:'no-store'});assert.equal(r.status,200,prefix+file);
+      const r=await fetchPublic(base+prefix+file);assert.equal(r.status,200,prefix+file);
       assert.equal(hash(Buffer.from(await r.arrayBuffer())),hash(await readFile(join(root,prefix,file))),prefix+file);
     }
   }
   for(const prefix of ['', 'preview/']){
-    const r=await fetch(base+prefix,{cache:'no-store'});assert.equal(r.status,200);
+    const r=await fetchPublic(base+prefix);assert.equal(r.status,200);
     assert.equal(hash(Buffer.from(await r.arrayBuffer())),hash(await readFile(join(root,prefix,'index.html'))));
   }
   console.log('PASS 64/64 public preview and 64/64 unchanged public production assets by SHA256');
