@@ -71,5 +71,21 @@
     const next = [...new Set([...(dates ?? []).filter(d => d !== date), ...(confirmed ? [date] : [])])].sort();
     return validateConfirmations(next, entries);
   }
-  globalThis.MojBilansEnergy = Object.freeze({ validDate, validate, upsert, summarize, validateConfirmations, invalidateConfirmations, setConfirmation });
+  function report(rows, history, confirmations = [], today) {
+    const confirmedDates = new Set(confirmations);
+    const intake = Object.fromEntries(history.days.filter(d => d.kcalComplete && d.date <= today).map(d => [d.date, d.totals.kcal]));
+    const confirmedIntake = Object.fromEntries(Object.entries(intake).filter(([date]) => confirmedDates.has(date)));
+    const recorded = summarize(rows, intake, history.from, history.to);
+    const confirmed = summarize(rows, confirmedIntake, history.from, history.to);
+    const confirmedCount = Object.keys(confirmedIntake).length;
+    const loggedCount = history.days.length;
+    return {
+      from: history.from, to: history.to, recorded, confirmed,
+      coverage: {periodDays: recorded.periodDays, loggedCount, confirmedCount, recordedPairs: recorded.completeDays,
+        confirmedPairs: confirmed.completeDays, missingIntake: recorded.periodDays - loggedCount,
+        missingBurn: recorded.periodDays - recorded.recordedDays},
+      days: recorded.days.map(d => ({...d, confirmed: Object.hasOwn(confirmedIntake,d.date)}))
+    };
+  }
+  globalThis.MojBilansEnergy = Object.freeze({ validDate, validate, upsert, summarize, validateConfirmations, invalidateConfirmations, setConfirmation, report });
 })();

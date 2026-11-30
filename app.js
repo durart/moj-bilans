@@ -303,7 +303,15 @@
     }
 
     if (storageFault) globalThis.MojBilansEnergyUI.render(null);
-    else globalThis.MojBilansEnergyUI.render(globalThis.MojBilansEnergy.summarize(state.energyExpenditure ?? [], Object.fromEntries(summary.days.filter(day => day.kcalComplete).map(day => [day.date,day.totals.kcal])), summary.from, summary.to));
+    else {
+      const energy = globalThis.MojBilansEnergy;
+      const model = energy.report(state.energyExpenditure ?? [], summary, state.dayConfirmations ?? [], today);
+      const prevEnd = toDate(summary.from); prevEnd.setDate(prevEnd.getDate() - 1);
+      const prevStart = new Date(prevEnd); prevStart.setDate(prevStart.getDate() - 6);
+      if (historyPeriod === 'lastWeek') model.previousWeek = energy.report(state.energyExpenditure ?? [],
+        stats.historySummary(state.entries, dateKey(prevStart), dateKey(prevEnd)), state.dayConfirmations ?? [], today);
+      globalThis.MojBilansEnergyUI.render(model.recorded, model);
+    }
     const average = summary.averages;
     $('#historyAverage').textContent = Number.isFinite(average?.kcal) ? nf.format(Math.round(average.kcal)) : '—';
     $('#historyProtein').textContent = Number.isFinite(average?.protein) ? nf1.format(average.protein) : '—';

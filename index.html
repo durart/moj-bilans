@@ -111,8 +111,11 @@
         <section class="panel history-range" aria-labelledby="historyRangeTitle">
           <div class="history-range-title"><h2 id="historyRangeTitle">Średnie dzienne</h2><span>Wybierz okres</span></div>
           <div class="history-periods" role="group" aria-label="Zakres historii">
+            <button type="button" data-history-period="lastWeek" aria-pressed="false">Ostatni pełny tydzień</button>
             <button type="button" data-history-period="7d" aria-pressed="false">7 dni</button>
             <button type="button" data-history-period="14d" aria-pressed="true" class="active">14 dni</button>
+            <button type="button" data-history-period="28d" aria-pressed="false">28 dni</button>
+            <button type="button" data-history-period="90d" aria-pressed="false">90 dni</button>
             <button type="button" data-history-period="30d" aria-pressed="false">30 dni</button>
             <button type="button" data-history-period="1m" aria-pressed="false">1 mies.</button>
             <button type="button" data-history-period="6m" aria-pressed="false">6 miesięcy</button>
@@ -148,6 +151,8 @@
           </form>
           <p id="energyStatus" role="status" aria-live="polite"></p>
           <div id="energySummary" class="np-kpi-grid"></div>
+          <p id="energyConfirmed" class="np-analytics-insight" role="status"></p>
+          <p id="energyPreviousWeek" class="np-trend-footnote"></p>
           <p id="energyCoverage" class="np-trend-footnote"></p>
           <div id="energyChart" class="np-history-chart"></div>
           <div id="energyDays" class="compact-list"></div>
@@ -396,7 +401,7 @@
     <div id="feedback" class="feedback" role="status" aria-live="polite"></div>
   </section></div>
   <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
-  <script src="./historia-statystyki.js?v=2.5.0" defer></script>
+  <script src="./historia-statystyki.js?v=3.3.0" defer></script>
   <script src="./ostatnie-dziennik.js?v=np2.1.0" defer></script>
   <script src="./np-trends.js?v=2.5.0" defer></script>
   <script src="./np-history-24.js?v=2.5.0" defer></script>
@@ -418,7 +423,7 @@
   <script src="./ui/navigation.js?v=2.8.0" defer></script>
   <script src="./ui/water.js?v=2.8.0" defer></script>
   <script src="./ui/settings.js?v=2.8.0" defer></script>
-  <script src="./ui/energy-balance.js?v=3.1.0" defer></script>
+  <script src="./ui/energy-balance.js?v=3.3.0" defer></script>
   <script src="./app.js?v=3.3.0" defer></script>
   <script type="module" src="./recipe-builder.mjs?v=2.7.1"></script>
   <script src="./np-ui.js?v=np2.1.0" defer></script>
