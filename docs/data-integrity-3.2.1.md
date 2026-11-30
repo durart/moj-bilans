@@ -21,3 +21,6 @@ Validate input and normalized candidate, display current/replacement counts and 
 
 ## CI/CD architecture
 All 13 existing workflows reviewed. The legacy branch-specific job that pushed directly to main is removed, with its hardcoded live-preview checker. Candidate artifacts are named by commit SHA and tested for exact byte parity (except deterministic HTML, manifest and cache transforms). The existing preview directory on main is not modified here. Publication requires separately approved preview-only PR, independent public verification and later production PR approval. A preview-only PR based on 3.2.0 still needs independent verification of its committed assets because the old workflow rebuilds preview from root. No repository permissions/settings changed.
+
+## Verification and release gates
+Run npm test, full existing browser regression, new data-integrity browser scenarios, exact artifact parity and baseline schema rollback comparison. The 80-scenario acceptance matrix is a plan, not a claim of 80 executed tests. Manual Android, public staging/prod checks and full cache rollback rehearsal require separate evidence and approval. No merge or publication from this work branch.

@@ -1,0 +1,119 @@
+import assert from 'node:assert/strict';
+import { spawn } from 'node:child_process';
+import { chromium } from 'playwright';
+const port = 4198;
+const base = 'http://127.0.0.1:' + port + '/';
+const prodKey = 'moj-bilans-v1', testKey = 'moj-bilans-preview-v27';
+const date = '2026-11-30';
+const fixture = {entries:[{id:'old',name:'Existing',date,meal:'lunch',grams:100,nutrients:{kcal:100,protein:5,carbs:15,fat:2}}],custom:[],recent:[],water:[],goals:{kcal:2300,protein:160,carbs:240,fat:75,water:2500}};
+const wait = ms => new Promise(resolve => setTimeout(resolve,ms));
+let browser, server;
+let passed = 0;
+async function check(label, run) { await run(); passed++; console.log('PASS '+label); }
+try {
+  server = spawn(process.execPath,['preview-server.mjs'],{env:{...process.env,PORT:String(port)},stdio:'ignore'});
+  let ready=false;
+  for(let i=0;i<50;i++){try{if((await fetch(base)).ok){ready=true;break;}}catch{}await wait(200);}
+  assert.ok(ready);
+  browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined});
+  const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,acceptDownloads:true,serviceWorkers:'allow'});
+  await context.route('https://world.openfoodfacts.org/**',r=>r.abort());
+  await context.addInitScript(({fixture,prodKey,testKey})=>{
+    if(!localStorage.getItem(prodKey))localStorage.setItem(prodKey,JSON.stringify(fixture));
+    if(!localStorage.getItem(testKey))localStorage.setItem(testKey,JSON.stringify(fixture));
+  },{fixture,prodKey,testKey});
+  const a=await context.newPage(), b=await context.newPage();
+  const errors=[];
+  for(const p of [a,b]) {p.on('pageerror',e=>errors.push(String(e)));p.on('dialog',d=>d.accept());}
+  const read=(page,key=prodKey)=>page.evaluate(k=>localStorage.getItem(k),key);
+  const writable=p=>p.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('gotowy do bezpiecznego zapisu'));
+  const settings=p=>p.locator('.nav-item[data-page="settings"]').click();
+  const water=p=>p.locator('[data-water="250"]').first().click();
+  await a.goto(base); await writable(a);
+  await b.goto(base);
+  await b.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('Inne okno'));
+  await check('DI-01/02 second tab cannot overwrite first writer',async()=>{
+    const initial=await read(a);
+    await water(b);assert.equal(await read(a),initial);
+    await water(a);const changed=await read(a);
+    assert.equal(JSON.parse(changed).water.length,1);
+    await water(b);assert.equal(await read(a),changed);
+  });
+  await check('DI-03 independent preview writer and storage',async()=>{
+    const staging=await context.newPage();await staging.goto(base+'preview/');await writable(staging);
+    const before=await read(a);await water(staging);
+    assert.equal(await read(a),before);
+    assert.equal(JSON.parse(await read(staging,testKey)).water.length,1);
+    await staging.close();
+  });
+  await check('DI-04 writer handover after reload retains changes',async()=>{
+    await a.close();await b.reload();await writable(b);await water(b);
+    assert.equal(JSON.parse(await read(b)).water.length,2);
+  });
+  await check('DI-05 unsupported lock API is read-only',async()=>{
+    const unsupported=await browser.newContext({serviceWorkers:'block'});
+    await unsupported.addInitScript(()=>Object.defineProperty(navigator,'locks',{value:undefined}));
+    const p=await unsupported.newPage();await p.goto(base);
+    await p.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('Brak bezpiecznej blokady'));
+    await water(p);assert.equal(await read(p),null);await unsupported.close();
+  });
+  const backup=()=>b.evaluate(k=>({app:'MojBilans',version:6,...JSON.parse(localStorage.getItem(k))}),prodKey);
+  const file=payload=>({name:'candidate.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(payload))});
+  const importFile=async payload=>{await b.locator('#importData').setInputFiles(file(payload));await b.waitForFunction(()=>document.querySelector('#importData').value==='');};
+  await settings(b);
+  await check('DI-06 invalid or oversized candidate cannot replace original',async()=>{
+    const original=await read(b), payload=await backup();
+    await importFile({...payload,entries:[{...payload.entries[0],date:'2026-02-30'}]});
+    assert.equal(await read(b),original);
+    await importFile({...payload,productFavorites:Array(501).fill('name:too-many')});
+    assert.equal(await read(b),original);
+  });
+  await check('DI-07 failed IndexedDB checkpoint blocks import',async()=>{
+    const original=await read(b),payload=await backup();
+    await b.evaluate(()=>{window.originalAdd=IDBObjectStore.prototype.add;IDBObjectStore.prototype.add=function(){throw new DOMException('Injected checkpoint failure','QuotaExceededError');};});
+    await importFile({...payload,goals:{...payload.goals,kcal:2000}});
+    assert.equal(await read(b),original);
+    await b.evaluate(()=>IDBObjectStore.prototype.add=window.originalAdd);
+  });
+  await check('DI-08 verified checkpoint retains exact original bytes and normalized backup',async()=>{
+    const original=await read(b), payload=await backup();
+    await importFile({...payload,goals:{...payload.goals,kcal:2050}});
+    assert.equal(JSON.parse(await read(b)).goals.kcal,2050);
+    const records=await b.evaluate(()=>new Promise((resolve,reject)=>{
+      const req=indexedDB.open('moj-bilans-kopie-lokalne-v1',1);
+      req.onerror=()=>reject(req.error);req.onsuccess=()=>{
+        const db=req.result;const q=db.transaction('copies','readonly').objectStore('copies').getAll();
+        q.onerror=()=>{db.close();reject(q.error);};q.onsuccess=()=>{db.close();resolve(q.result);};
+      };
+    }));
+    const point=records.find(r=>r.kind==='before-restore'&&r.originalRaw===original);
+    assert.ok(point);assert.deepEqual(JSON.parse(point.json).entries,JSON.parse(original).entries);
+    assert.equal(new TextEncoder().encode(point.json).length,point.bytes);
+  });
+  await check('DI-09 final write failure retains original and checkpoint',async()=>{
+    const original=await read(b),payload=await backup();
+    await b.evaluate(k=>{window.originalSet=Storage.prototype.setItem;Storage.prototype.setItem=function(key,value){if(key===k)throw new DOMException('Injected quota failure','QuotaExceededError');return window.originalSet.call(this,key,value);};},prodKey);
+    await importFile({...payload,goals:{...payload.goals,kcal:1900}});
+    assert.equal(await read(b),original);
+    await b.evaluate(()=>Storage.prototype.setItem=window.originalSet);
+  });
+  await check('DI-10 normal export is validated and preserves diary collections',async()=>{
+    const event=b.waitForEvent('download');await b.locator('#exportData').click();const d=await event;
+    const {readFile}=await import('node:fs/promises');const exported=JSON.parse(await readFile(await d.path(),'utf8'));
+    assert.equal(exported.version,6);assert.deepEqual(exported.entries,JSON.parse(await read(b)).entries);
+  });
+  await check('DI-11 offline reload preserves writer and data',async()=>{
+    await b.evaluate(()=>navigator.serviceWorker.ready);await b.reload();await writable(b);
+    await context.setOffline(true);await b.goto(base+'?offline=1');await writable(b);
+    const before=JSON.parse(await read(b)).water.length;await water(b);
+    assert.equal(JSON.parse(await read(b)).water.length,before+1);
+    await context.setOffline(false);
+  });
+  await check('DI-12 uncoordinated legacy write is detected before subsequent mutation',async()=>{
+    const changed=await b.evaluate(k=>{const s=JSON.parse(localStorage.getItem(k));s.goals.kcal=2100;const raw=JSON.stringify(s);localStorage.setItem(k,raw);return raw;},prodKey);
+    await water(b);assert.equal(await read(b),changed);assert.match(await b.locator('#np21SaveStatus').innerText(),/innym oknie/);
+  });
+  assert.deepEqual(errors,[]);
+  console.log(passed+' data integrity browser scenarios passed');
+  await context.close();
+} finally {if(browser)await browser.close();if(server){server.kill('SIGTERM');await wait(100);}}

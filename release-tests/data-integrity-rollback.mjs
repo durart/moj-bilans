@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { createContext, runInContext } from 'node:vm';
+import '../domain/diary-format.js';
+import '../domain/energy-balance.js';
+import '../backup-validation.js';
+const baseline='d69e8ff18a9396858dcd3a3a0b2241b82ffca312';
+const old=createContext({});
+for(const file of ['domain/energy-balance.js','domain/diary-state.js','domain/diary-format.js','backup-validation.js'])runInContext(execFileSync('git',['show',baseline+':'+file],{encoding:'utf8'}),old);
+const product={name:'Test',ean:'012345678905',nutrients:{kcal:120,protein:5,carbs:20,fat:2}};
+const state={goals:{kcal:2300,protein:160,carbs:240,fat:75,water:2500},entries:[{...product,id:'entry',date:'2026-11-30',meal:'lunch',grams:100}],custom:[product],recent:[],favorites:[],productFavorites:['ean:'+product.ean],recipes:[],portions:{['ean:'+product.ean]:100},weights:[],weightGoal:90,water:[],measurements:[],energyExpenditure:[{date:'2026-11-30',restingKcal:2318,activeKcal:400,source:'manual'}]};
+const exported=globalThis.MojBilansBackup.serialize(globalThis.MojBilansDiaryFormat.snapshot(state));
+const parsed=JSON.parse(exported);old.MojBilansBackup.validate(parsed);
+const raw=globalThis.MojBilansDiaryFormat.serialize(state);
+const restored=old.MojBilansDiaryState.initialize(JSON.parse(raw),state.goals,()=> '2026-11-30',Number.isFinite);
+assert.deepEqual(JSON.parse(old.MojBilansDiaryFormat.serialize(restored)),JSON.parse(raw));
+console.log('PASS rollback schema v6 and Smart Barcode compatibility with 3.2.0 baseline; browser cache rollback remains separate');

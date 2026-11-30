@@ -33,6 +33,8 @@ jobs:
         run: npm test
       - name: Validate backup records and staging parity
         run: node test_backup_validation.mjs && node test_staging_parity.mjs && node preview/verify-staging.mjs && node release-tests/verify-preview-assets.mjs
+      - name: Verify backward data compatibility against rollback baseline
+        run: node release-tests/data-integrity-rollback.mjs
       - name: Negative release contract checks
         run: node --test tests/release-contract.test.mjs
       - name: Verify cache revision for changed runtime assets
@@ -70,6 +72,8 @@ jobs:
         run: node release-tests/stage1-data-safety-browser.mjs
       - name: Smart Barcode browser acceptance
         run: node release-tests/smart-barcode-browser.mjs
+      - name: Data integrity 3.2.1 conflict and checkpoint acceptance
+        run: node release-tests/data-integrity-browser.mjs
       - name: Existing diary and offline regression
         run: node release-tests/np-v2-production-acceptance.mjs
       - name: Daily Focus regression
