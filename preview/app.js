@@ -155,7 +155,8 @@
     const confirmed = (state.dayConfirmations ?? []).includes(state.selectedDate);
     $('#dayConfirmation').textContent = confirmed ? 'Cofnij potwierdzenie dnia' : 'Potwierdź kompletny dzień';
     $('#dayConfirmation').setAttribute('aria-pressed', String(confirmed));
-    $('#dayConfirmation').disabled = !!storageFault || state.selectedDate > todayKey() || !current.length;
+    $('#dayConfirmation').disabled = !!storageFault || (!confirmed && (state.selectedDate > todayKey() || !current.length));
+    $('#futureConfirmationRepair').hidden = !(state.dayConfirmations ?? []).some(date => date > todayKey());
     $('#dayConfirmationStatus').textContent = confirmed ? 'Dzień potwierdzony. Zmiana posiłków cofnie potwierdzenie.' : current.length ? 'Dzień niepotwierdzony.' : 'Brak wpisów żywieniowych.';
     const eaten = Math.round(totals.kcal), remaining = Math.round(state.goals.kcal - totals.kcal);
     $('#caloriesUsed').textContent = nf.format(eaten);
@@ -229,6 +230,7 @@
     $$('[data-viewentry]').forEach(b => b.addEventListener('click', () => openEntryDialog(b.dataset.viewentry)));
     $$('[data-favmeal]').forEach(b => b.addEventListener('click', () => saveFavoriteMeal(b.dataset.favmeal)));
     $$('[data-copymeal]').forEach(b => b.addEventListener('click', () => openCopyDialog(b.dataset.copymeal)));
+    globalThis.MojBilansNutritionAssistantUI.render();
   }
   const favoriteProductKey = p => productKey(p);
   function toggleProductFavorite(product) {
@@ -278,7 +280,13 @@
     const day=stats.historySummary(state.entries,today,today).days[0];
     const range=stats.periodRange('28d');
     const trend=window.NPBody25.periodProgress(state.weights,range.from,range.to,state.weightGoal);
-    return globalThis.MojBilansEnergy.nutritionContext(day,state.goals,today,(state.dayConfirmations??[]).includes(today),trend,estimateCurrentTdee(today),state.weightGoal);
+    const context = globalThis.MojBilansEnergy.nutritionContext(day,state.goals,today,(state.dayConfirmations??[]).includes(today),trend,estimateCurrentTdee(today),state.weightGoal);
+    const entries = state.entries.filter(entry => entry.date === today);
+    return Object.freeze({...context, latestTrendKg: trend.last?.trend ?? null, quality: Object.freeze({
+      estimatedEntries: entries.filter(entry => entry.isEstimate || ['ean-photo-macro-estimate','estimated-generic'].includes(entry.verification)).length,
+      unverifiedRecipeEntries: entries.filter(entry => entry.source === 'recipe' && entry.verification !== 'recipe-explicit-values').length,
+      futureConfirmations: (state.dayConfirmations ?? []).filter(date => date > today).length
+    })});
   }
   Object.defineProperty(globalThis,'MojBilansNutritionContext',{value:Object.freeze({read:currentNutritionContext}),writable:false});
   function renderHistory() {
@@ -419,12 +427,35 @@
           !Number.isFinite(portion) || portion <= 0 || portion > 100000) return false;
       const nutrients = nutrientsPer100(recipe);
       const entry = { id: productId(), name: recipe.name, grams: portion,
-        nutrients, meal, date, source: 'recipe', recipeId };
+        nutrients, meal, date, source: 'recipe', recipeId,
+        verification: recipe.verification === 'recipe-explicit-values' ? 'recipe-explicit-values' : 'recipe-unverified', isEstimate: recipe.verification !== 'recipe-explicit-values' || recipe.ingredients.some(item => item.isEstimate) };
       if (!commitMutation(draft => draft.entries.push(entry))) return false;
       renderAll();
       return true;
     }
   };
+  function assistantCandidates() {
+    if(storageFault)return [];
+    return globalThis.MojBilansMealCandidates.collect(state.recipes,state.favorites,state.entries,
+      globalThis.MojBilansRecentDiary.recentDiary(state.entries),Object.fromEntries(MEALS.map(m=>[m.id,m.name])));
+  }
+  function addAssistantPortion(request) {
+    if(storageFault||state.selectedDate!==todayKey()||!mealValid(request.meal))return false;
+    const context=currentNutritionContext();
+    if(!context||context.confirmed)return false;
+    const candidate=assistantCandidates().find(c=>c.id===request.id&&c.signature===request.signature);
+    if(!candidate)return false;
+    const assessment=globalThis.MojBilansNutritionAssistant.assess(candidate,context,{...request.options,scale:request.scale});
+    if(!assessment.eligible||assessment.totals.kcal===null)return false;
+    if(candidate.source==='recipe')return globalThis.MojBilansRecipes.addPortion({recipeId:candidate.sourceId,grams:assessment.grams,meal:request.meal,date:todayKey()});
+    const items=candidate.source==='favorite'?state.favorites.find(f=>f.id===candidate.sourceId)?.items:
+      entriesFor(candidate.sourceId.slice(0,10),candidate.sourceId.slice(11));
+    if(!items?.length)return false;
+    const rows=items.map(e=>({...cloneProductEntry(e),grams:Number(e.grams)*request.scale,id:productId(),date:todayKey(),meal:request.meal}));
+    if(rows.some(e=>!Number.isFinite(e.grams)||e.grams<0.000001||e.grams>100000))return false;
+    if(!commitMutation(draft=>{draft.entries.push(...rows);rows.forEach(e=>{draft.portions[productKey(e)]=e.grams;});}))return false;
+    renderAll();return true;
+  }
   function renderAll() { renderJournal(); renderProducts(); renderHistory(); renderWeight(); renderMeasurements(); renderSettings(); }
   function showPage(page) { globalThis.MojBilansNavigation.showPage(page, renderAll); }
   // "Ostatnie" powstaje WYŁĄCZNIE z już zapisanych wpisów dziennika.
@@ -957,6 +988,7 @@
     try {
       const expectedRaw = writeGuard.assertCurrent();
        if (storageFault) throw Error('Dziennik jest nieczytelny. Przywracanie zablokowane, aby nie nadpisać oryginalnej pamięci.');
+      window.MojBilansBackup.validateImport(payload, todayKey());
       window.MojBilansBackup.serialize(payload);
       if (payload.app !== 'MojBilans' || !Array.isArray(payload.entries) || !Array.isArray(payload.custom) || !Array.isArray(payload.recent)) throw Error('To nie jest prawidłowy plik Mój Bilans.');
       if (payload.entries.length > 20000 || payload.custom.length > 5000 || payload.recent.length > 5000) throw Error('Zbyt duży zestaw danych.');
@@ -1558,6 +1590,7 @@
     }
   }
   function validateBackupPreview(data) {
+    window.MojBilansBackup.validateImport(data, todayKey());
     window.MojBilansBackup.serialize(data);
     if (!data || data.app !== 'MojBilans' || !Array.isArray(data.entries) || !Array.isArray(data.custom) || !Array.isArray(data.recent)) {
       throw Error('To nie jest prawidłowy plik kopii Mój Bilans.');
@@ -1647,6 +1680,11 @@
   }
 
   function bind() {
+    globalThis.MojBilansNutritionAssistantUI.bind({context:currentNutritionContext,candidates:assistantCandidates,add:addAssistantPortion,isToday:()=>state.selectedDate===todayKey()});
+    $('#futureConfirmationRepair').addEventListener('click', () => {
+      if (!confirm('Usunąć wyłącznie potwierdzenia przyszłych dni? Posiłki i inne dane pozostaną bez zmian.')) return;
+      if (commitMutation(draft => { draft.dayConfirmations = (draft.dayConfirmations ?? []).filter(date => date <= todayKey()); })) renderAll();
+    });
     $('#dayConfirmation').addEventListener('click', () => {
       const date = state.selectedDate, confirmed = (state.dayConfirmations ?? []).includes(date);
       if (!confirmed && !confirm('Czy wszystkie posiłki i napoje kaloryczne tego dnia zostały zapisane?')) return;
