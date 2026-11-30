@@ -26,3 +26,5 @@ All 13 existing workflows reviewed. The legacy branch-specific job that pushed d
 Run npm test, full existing browser regression, new data-integrity browser scenarios, exact artifact parity and baseline schema rollback comparison. The 80-scenario acceptance matrix is a plan, not a claim of 80 executed tests. Manual Android, public staging/prod checks and full cache rollback rehearsal require separate evidence and approval. No merge or publication from this work branch.
 
 Storage health uses UTF-8 byte size of the persisted diary and writer status, not a purported localStorage quota. Exports compare exact baseline before generating a regular backup, including in read-only tabs. Daily backup rechecks writer and raw data after opening IndexedDB. Legacy 3.2.0 does not understand protected checkpoint retention; export critical checkpoints outside the browser before rollback.
+
+Browser rollback rehearsal serves the exact 3.2.0 Git archive with a fresh rollback cache revision on the local test origin, after writing data in 3.2.1. It must prove version, raw diary retention, offline restart and subsequent write in 3.2.0. It is not a live production rollback.

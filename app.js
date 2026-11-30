@@ -1738,7 +1738,6 @@
   }
   function changeDay(days) { const d = toDate(state.selectedDate); d.setDate(d.getDate() + days); state.selectedDate = dateKey(d); renderAll(); }
   bind(); renderAll();
-  if (!storageFault) writeGuard.acquire();
   window.addEventListener('pagehide', () => { clearTimeout(autoBackupTimer); writeGuard.close(); });
   window.addEventListener('pageshow', event => { if (event.persisted && !storageFault) writeGuard.acquire(); });
   window.addEventListener('storage', event => {
@@ -1749,5 +1748,6 @@
     }
   });
   saveStatus(storageFault || (saved?.entries ? 'Wczytano zapisany dziennik z tego urządzenia.' : 'Dziennik jest pusty — nowe dane będą zapisywane na tym urządzeniu.'), !!storageFault);
+  if (!storageFault) writeGuard.acquire();
   // Rejestracja Service Workera i aktualizacje: pwa-updater.js (bez automatycznego przeładowania).
 })();

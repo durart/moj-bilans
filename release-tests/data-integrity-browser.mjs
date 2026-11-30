@@ -75,6 +75,13 @@ try {
     assert.equal(await read(b),original);
     await b.evaluate(()=>IDBObjectStore.prototype.add=window.originalAdd);
   });
+  await check('DI-07b checkpoint readback mismatch blocks import',async()=>{
+    const original=await read(b),payload=await backup();
+    await b.evaluate(()=>{window.originalGet=IDBObjectStore.prototype.get;IDBObjectStore.prototype.get=function(key){return window.originalGet.call(this,typeof key==='string'&&key.startsWith('before-restore-')?'missing-checkpoint':key);};});
+    await importFile({...payload,goals:{...payload.goals,kcal:1999}});
+    assert.equal(await read(b),original);
+    await b.evaluate(()=>IDBObjectStore.prototype.get=window.originalGet);
+  });
   await check('DI-08 verified checkpoint retains exact original bytes and normalized backup',async()=>{
     const original=await read(b), payload=await backup();
     await importFile({...payload,goals:{...payload.goals,kcal:2050}});
@@ -112,6 +119,16 @@ try {
   await check('DI-12 uncoordinated legacy write is detected before subsequent mutation',async()=>{
     const changed=await b.evaluate(k=>{const s=JSON.parse(localStorage.getItem(k));s.goals.kcal=2100;const raw=JSON.stringify(s);localStorage.setItem(k,raw);return raw;},prodKey);
     await water(b);assert.equal(await read(b),changed);assert.match(await b.locator('#np21SaveStatus').innerText(),/innym oknie/);
+  });
+  await check('DI-13 corrupt stored bytes are downloadable without mutation',async()=>{
+    const rescue=await browser.newContext({serviceWorkers:'block',acceptDownloads:true});
+    await rescue.addInitScript(()=>{if(!localStorage.getItem('moj-bilans-v1'))localStorage.setItem('moj-bilans-v1','{"entries":[null]}');});
+    const p=await rescue.newPage();p.on('dialog',d=>d.accept());await p.goto(base);await settings(p);
+    assert.match(await p.locator('#np21SaveStatus').innerText(),/Zapis zablokowano/);
+    const event=p.waitForEvent('download');await p.locator('#exportData').click();const d=await event;
+    const {readFile}=await import('node:fs/promises');
+    assert.equal(await readFile(await d.path(),'utf8'),'{"entries":[null]}');
+    assert.equal(await read(p),'{"entries":[null]}');await rescue.close();
   });
   assert.deepEqual(errors,[]);
   console.log(passed+' data integrity browser scenarios passed');
