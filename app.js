@@ -310,6 +310,7 @@
       const prevStart = new Date(prevEnd); prevStart.setDate(prevStart.getDate() - 6);
       if (historyPeriod === 'lastWeek') model.previousWeek = energy.report(state.energyExpenditure ?? [],
         stats.historySummary(state.entries, dateKey(prevStart), dateKey(prevEnd)), state.dayConfirmations ?? [], today);
+      model.weight = window.NPBody25.periodProgress(state.weights, summary.from, summary.to, state.weightGoal);
       globalThis.MojBilansEnergyUI.render(model.recorded, model);
     }
     const average = summary.averages;

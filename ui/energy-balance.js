@@ -62,12 +62,28 @@
     get('energyCoverage').textContent = summary ? 'Dni z zapisanym spożyciem i spalaniem: ' + summary.completeDays + '/' + summary.periodDays + '. Bilans dotyczy tylko tych dni; zapis posiłków może być niepełny.' : 'Wybierz poprawny zakres dat.';
     get('energyConfirmed').textContent = '';
     get('energyPreviousWeek').textContent = '';
+    get('energyWeightTrend').textContent = '';
     if (!summary) return;
     if (model) {
       const c = model.confirmed, r = model.coverage;
       get('energyConfirmed').textContent = 'Potwierdzone dni ze spalaniem: ' + r.confirmedPairs + '/' + r.periodDays +
         '. Średni bilans: ' + format(c.averageBalance) + ' · suma: ' + format(c.totalBalance) +
         '. Dni bez wpisów: ' + r.missingIntake + '; bez spalania: ' + r.missingBurn + '.';
+      if (model.weight) {
+        const w=model.weight;
+        const kg=value=>value===null?'—':(value>0?'+':'')+value.toLocaleString('pl-PL',{maximumFractionDigits:2})+' kg';
+        let message='Trend masy (EMA): '+kg(w.delta)+' · '+w.count+' pomiarów, '+w.span+' dni.';
+        if (w.delta===null) message+=' Za mało pomiarów do oceny kierunku (min. 3 w ciągu co najmniej 7 dni).';
+        else {
+          message+=' Tempo trendu: '+kg(w.weeklyRate)+'/tydz.';
+          if (w.remaining!==null) message+=' Różnica do celu: '+kg(w.remaining)+'.';
+          if(c.completeDays===r.periodDays && w.first.date===model.from && w.last.date===model.to && Math.abs(w.weeklyRate)>=0.1 && Math.abs(c.averageBalance)>=100)
+            message+=Math.sign(w.weeklyRate)===Math.sign(c.averageBalance)?' Kierunki trendu i zapisanego bilansu są zgodne.':' Kierunki różnią się; sprawdź zapisy i uwzględnij wahania masy.';
+          else message+=' Brak podstaw do jednoznacznego porównania trendu z bilansem.';
+          message+=' Trend nie jest pomiarem tkanki tłuszczowej.';
+        }
+        get('energyWeightTrend').textContent=message;
+      }
       if (model.previousWeek) {
         const p = model.previousWeek.confirmed;
         get('energyPreviousWeek').textContent = 'Poprzedni pełny tydzień: ' + format(p.totalBalance) + ' (' + p.completeDays + '/7 dni). ' +
