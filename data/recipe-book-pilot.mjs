@@ -9418,17 +9418,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-13-5-2",
-    "name": "Grzanki z hummusem z szynką oraz pieczywem",
+    "name": "Ziemniaki z pastą z ciecierzycy i szynką",
     "category": "breakfast",
-    "minutes": 15,
+    "minutes": 20,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 295,
+    "yieldGrams": 345,
     "ingredients": [
-      {
-        "productId": "base:bread-rye",
-        "grams": 130
-      },
       {
         "productId": "polish-staple:chickpeas",
         "grams": 100
@@ -9440,12 +9436,16 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "polish-staple:ham-chicken",
         "grams": 70
+      },
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
       }
     ],
     "instructions": [
-      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
-      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
-      "Podaj z dodatkowym pieczywem."
+      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Rozgnieć ugotowaną odsączoną ciecierzycę z odmierzoną oliwą.",
+      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
@@ -10208,17 +10208,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-15-5-2",
-    "name": "Tosty z pastą tofu z szynką oraz pieczywem",
+    "name": "Ziemniaki z pastą tofu i szynką",
     "category": "breakfast",
-    "minutes": 15,
+    "minutes": 20,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 290,
+    "yieldGrams": 340,
     "ingredients": [
-      {
-        "productId": "base:bread-rye",
-        "grams": 130
-      },
       {
         "productId": "polish-staple:tofu",
         "grams": 100
@@ -10230,12 +10226,16 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "polish-staple:ham-chicken",
         "grams": 70
+      },
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
       }
     ],
     "instructions": [
-      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
-      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
-      "Podaj z dodatkowym pieczywem."
+      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Rozgnieć tofu z odmierzoną oliwą.",
+      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
@@ -11500,17 +11500,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-19-1-2",
-    "name": "Kanapki z pastą z fasoli z pomidorem oraz pieczywem",
+    "name": "Ziemniaki z pastą z fasoli i pomidorem",
     "category": "breakfast",
-    "minutes": 15,
+    "minutes": 20,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 290,
+    "yieldGrams": 340,
     "ingredients": [
-      {
-        "productId": "base:bread-rye",
-        "grams": 130
-      },
       {
         "productId": "polish-staple:beans-white",
         "grams": 100
@@ -11522,12 +11518,16 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:tomato",
         "grams": 70
+      },
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
       }
     ],
     "instructions": [
-      "Rozgnieć ugotowaną fasolę z oliwą.",
-      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie.",
-      "Podaj z dodatkowym pieczywem."
+      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Rozgnieć ugotowaną odsączoną fasolę z odmierzoną oliwą.",
+      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
@@ -11577,17 +11577,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-19-2-2",
-    "name": "Kanapki z pastą z fasoli z pieczarkami oraz pieczywem",
+    "name": "Ziemniaki z pastą z fasoli i pieczarkami",
     "category": "breakfast",
-    "minutes": 15,
+    "minutes": 20,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 290,
+    "yieldGrams": 340,
     "ingredients": [
-      {
-        "productId": "base:bread-rye",
-        "grams": 130
-      },
       {
         "productId": "polish-staple:beans-white",
         "grams": 100
@@ -11599,12 +11595,16 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "polish-staple:mushrooms",
         "grams": 70
+      },
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
       }
     ],
     "instructions": [
-      "Rozgnieć ugotowaną fasolę z oliwą.",
-      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie.",
-      "Podaj z dodatkowym pieczywem."
+      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Rozgnieć ugotowaną odsączoną fasolę z odmierzoną oliwą.",
+      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
@@ -11654,17 +11654,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-19-3-2",
-    "name": "Kanapki z pastą z fasoli z brokułem oraz pieczywem",
+    "name": "Ziemniaki z pastą z fasoli i brokułem",
     "category": "breakfast",
-    "minutes": 15,
+    "minutes": 20,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 290,
+    "yieldGrams": 340,
     "ingredients": [
-      {
-        "productId": "base:bread-rye",
-        "grams": 130
-      },
       {
         "productId": "polish-staple:beans-white",
         "grams": 100
@@ -11676,12 +11672,16 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:broccoli-raw",
         "grams": 70
+      },
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
       }
     ],
     "instructions": [
-      "Rozgnieć ugotowaną fasolę z oliwą.",
-      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie.",
-      "Podaj z dodatkowym pieczywem."
+      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Rozgnieć ugotowaną odsączoną fasolę z odmierzoną oliwą.",
+      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
@@ -11731,17 +11731,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-19-4-2",
-    "name": "Kanapki z pastą z fasoli z marchewką oraz pieczywem",
+    "name": "Ziemniaki z pastą z fasoli i marchewką",
     "category": "breakfast",
-    "minutes": 15,
+    "minutes": 20,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 290,
+    "yieldGrams": 340,
     "ingredients": [
-      {
-        "productId": "base:bread-rye",
-        "grams": 130
-      },
       {
         "productId": "polish-staple:beans-white",
         "grams": 100
@@ -11753,12 +11749,16 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:carrot",
         "grams": 70
+      },
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
       }
     ],
     "instructions": [
-      "Rozgnieć ugotowaną fasolę z oliwą.",
-      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie.",
-      "Podaj z dodatkowym pieczywem."
+      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Rozgnieć ugotowaną odsączoną fasolę z odmierzoną oliwą.",
+      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
@@ -11808,17 +11808,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-19-5-2",
-    "name": "Kanapki z pastą z fasoli z szynką oraz pieczywem",
+    "name": "Ziemniaki z pastą z fasoli i szynką",
     "category": "breakfast",
-    "minutes": 15,
+    "minutes": 20,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 290,
+    "yieldGrams": 340,
     "ingredients": [
-      {
-        "productId": "base:bread-rye",
-        "grams": 130
-      },
       {
         "productId": "polish-staple:beans-white",
         "grams": 100
@@ -11830,12 +11826,16 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "polish-staple:ham-chicken",
         "grams": 70
+      },
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
       }
     ],
     "instructions": [
-      "Rozgnieć ugotowaną fasolę z oliwą.",
-      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie.",
-      "Podaj z dodatkowym pieczywem."
+      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Rozgnieć ugotowaną odsączoną fasolę z odmierzoną oliwą.",
+      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
