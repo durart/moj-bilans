@@ -15,7 +15,7 @@ try {
   let ready=false;
   for(let i=0;i<50;i++){try{if((await fetch(base)).ok){ready=true;break;}}catch{}await wait(200);}
   assert.ok(ready);
-  browser=await chromium.launch({headless:true,executablePath:process.env.CHROMIUM_PATH||undefined});
+  browser=await chromium.launch({headless:true,ignoreDefaultArgs:['--disable-back-forward-cache'],executablePath:process.env.CHROMIUM_PATH||undefined});
   const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,acceptDownloads:true,serviceWorkers:'allow'});
   await context.route('https://world.openfoodfacts.org/**',r=>r.abort());
   await context.addInitScript(({fixture,prodKey,testKey})=>{
@@ -222,6 +222,73 @@ try {
     await p.waitForFunction(()=>document.querySelector('#importData').value==='');
     const restored=JSON.parse(await read(p));assert.deepEqual(restored.entries.map(x=>x.id),exported.entries.map(x=>x.id));
     assert.equal(restored.water.length,1);await large.close();
+  });
+  await check('B19 actual tab close during checkpoint prevents replacement and permits recovery',async()=>{
+    const crash=await browser.newContext({serviceWorkers:'block'});
+    await crash.addInitScript(({fixture,prodKey})=>{
+      if(!localStorage.getItem(prodKey))localStorage.setItem(prodKey,JSON.stringify(fixture));
+    },{fixture,prodKey});
+    const p=await crash.newPage();p.on('dialog',d=>d.accept());await p.goto(base);await writable(p);
+    await water(p);const original=await read(p);
+    await settings(p);
+    await p.evaluate(()=>{
+      const add=IDBObjectStore.prototype.add;
+      IDBObjectStore.prototype.add=function(record,...args){
+        const request=add.call(this,record,...args);
+        if(record?.kind==='before-restore'){
+          const tx=this.transaction;
+          // Hold the application continuation after the real transaction commits.
+          Object.defineProperty(tx,'oncomplete',{configurable:true,set(callback){window.__heldCheckpointCallback=callback;}});
+          tx.addEventListener('complete',()=>{window.__checkpointCommitted=record.id;});
+        }
+        return request;
+      };
+    });
+    const candidate={app:'MojBilans',version:6,...JSON.parse(original),goals:{...JSON.parse(original).goals,kcal:1995}};
+    await p.locator('#importData').setInputFiles(file(candidate));
+    await p.waitForFunction(()=>typeof window.__checkpointCommitted==='string');
+    const checkpointId=await p.evaluate(()=>window.__checkpointCommitted);
+    assert.equal(await read(p),original);
+    await p.close();
+    const recovery=await crash.newPage();recovery.on('dialog',d=>d.accept());await recovery.goto(base);await writable(recovery);
+    assert.equal(await read(recovery),original);
+    const checkpoint=await recovery.evaluate(id=>new Promise((resolve,reject)=>{
+      const req=indexedDB.open('moj-bilans-kopie-lokalne-v1',1);req.onerror=()=>reject(req.error);req.onsuccess=()=>{
+        const db=req.result,q=db.transaction('copies').objectStore('copies').get(id);
+        q.onsuccess=()=>{db.close();resolve(q.result);};q.onerror=()=>{db.close();reject(q.error);};
+      };
+    }),checkpointId);
+    assert.equal(checkpoint.originalRaw,original);
+    await settings(recovery);await recovery.locator('#importData').setInputFiles(file(candidate));
+    await recovery.waitForFunction(k=>JSON.parse(localStorage.getItem(k)).goals.kcal===1995,prodKey);
+    await crash.close();
+  });
+  await check('B20 actual back navigation after another writer changes diary',async()=>{
+    const history=await browser.newContext({serviceWorkers:'block'});
+    await history.addInitScript(({fixture,prodKey})=>{
+      if(!localStorage.getItem(prodKey))localStorage.setItem(prodKey,JSON.stringify(fixture));
+      window.__restoredFromBFCache=false;
+      window.addEventListener('pageshow',e=>{window.__restoredFromBFCache=e.persisted;});
+    },{fixture,prodKey});
+    const p=await history.newPage();await p.goto(base);await writable(p);
+    await water(p);const before=await read(p);
+    await p.goto(base+'preview/');await writable(p);
+    const writer=await history.newPage();await writer.goto(base);await writable(writer);await water(writer);
+    const newer=await read(writer);assert.notEqual(newer,before);await writer.close();
+    await p.goBack();await p.waitForFunction(()=>document.querySelector('#np21SaveStatus'));
+    await p.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('gotowy do bezpiecznego zapisu')||document.querySelector('#np21SaveStatus').textContent.includes('innym oknie'));
+    const persisted=await p.evaluate(()=>window.__restoredFromBFCache);
+    if(persisted){
+      await water(p);assert.equal(await read(p),newer);
+      await p.reload();await writable(p);
+      console.log('EVIDENCE actual BFCache restore: stale write blocked');
+    }else{
+      assert.equal(await read(p),newer);
+      await writable(p);
+      console.log('EVIDENCE back navigation reloaded document; actual BFCache not exercised');
+    }
+    await water(p);assert.equal(JSON.parse(await read(p)).water.length,JSON.parse(newer).water.length+1);
+    await history.close();
   });
   assert.deepEqual(errors,[]);
   console.log(passed+' data integrity browser scenarios passed');

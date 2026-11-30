@@ -12,13 +12,13 @@
 | DI-07 | Concurrent write | Storage event notice | No silent overwrite; conflict is blocked or isolation preserved | Browser DI-01/02 |
 | DI-08 | Concurrent write | Initial lock unavailable | No silent overwrite; conflict is blocked or isolation preserved | Browser DI-01/02 + storage unit |
 | DI-09 | Concurrent write | Release on pagehide | No silent overwrite; conflict is blocked or isolation preserved | Browser B14 simulated pagehide |
-| DI-10 | Concurrent write | Acquire on BFCache restore | No silent overwrite; conflict is blocked or isolation preserved | Browser B14 simulated persisted pageshow; actual BFCache not measured |
+| DI-10 | Concurrent write | Acquire on BFCache restore | No silent overwrite; conflict is blocked or isolation preserved | Browser B14 simulated persisted pageshow + B20 actual navigation; BFCache evidence logged separately |
 | DI-11 | Concurrent write | Denied lock request | No silent overwrite; conflict is blocked or isolation preserved | Storage unit denied request |
 | DI-12 | Concurrent write | Two write requests in same tab | No silent overwrite; conflict is blocked or isolation preserved | Browser B14 |
 | DI-13 | Concurrent write | Import while normal mutation | No silent overwrite; conflict is blocked or isolation preserved | Browser B15 (after normal mutation) |
 | DI-14 | Concurrent write | Normal mutation while restore | No silent overwrite; conflict is blocked or isolation preserved | Browser B15 |
 | DI-15 | Concurrent write | Parallel import | No silent overwrite; conflict is blocked or isolation preserved | Browser B15 |
-| DI-16 | Concurrent write | Close during checkpoint | No silent overwrite; conflict is blocked or isolation preserved | Planned: actual close during checkpoint |
+| DI-16 | Concurrent write | Close during checkpoint | No silent overwrite; conflict is blocked or isolation preserved | Browser B19 actual page close after checkpoint commit, before verification |
 | DI-17 | Validation | Valid v6 snapshot | Valid accepted, invalid rejected without mutation | Backup unit + stability round-trip |
 | DI-18 | Validation | Legacy missing version | Valid accepted, invalid rejected without mutation | Backup unit legacy |
 | DI-19 | Validation | Malformed date | Valid accepted, invalid rejected without mutation | Backup unit + browser DI-06 |
