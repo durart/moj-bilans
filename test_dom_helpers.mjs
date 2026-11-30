@@ -1,3 +1,4 @@
+import { releaseVersion } from './release-tests/release-contract.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
@@ -16,6 +17,6 @@ assert.equal(escapeText('<script src="x">&\''), '&lt;script src=&quot;x&quot;&gt
 assert.equal(escapeText(0), '0');
 const html = readFileSync('index.html', 'utf8');
 const sw = readFileSync('sw.js', 'utf8');
-assert.ok(html.indexOf('ui/dom.js?v=2.8.0') < html.indexOf('app.js?v=3.1.0'));
+assert.ok(html.indexOf('ui/dom.js?v=2.8.0') < html.indexOf('app.js?v=' + releaseVersion + ''));
 assert.match(sw, /ui\/dom\.js\?v=2\.8\.0/);
 console.log('DOM selection and HTML escaping compatibility verified.');

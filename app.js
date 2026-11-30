@@ -461,7 +461,6 @@
     updatePfsContext();
     $('#modalBackdrop').classList.remove('hidden'); $('#modalBackdrop').setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
-    if (mode === 'manual') selectProduct({ name: '', nutrients: { kcal: null, protein: null, carbs: null, fat: null }, source: 'Własny' }, { manually: true });
   }
   function closeModal() {
     lookupGeneration++; stopCamera(); $('#modalBackdrop').classList.add('hidden'); $('#modalBackdrop').setAttribute('aria-hidden', 'true'); document.body.style.overflow = '';
@@ -647,7 +646,7 @@
         draft.custom = update.products;
       }
     })) {
-      feedback('Nie udało się zapisać. Produkt nie został dodany; sprawdź pamięć urządzenia i spróbuj ponownie.');
+      feedback('Nie udało się zapisać. Dane nie zostały zmienione; sprawdź pamięć urządzenia i spróbuj ponownie.');
       return;
     }
     closeModal(); showPage(ownOnly ? 'products' : 'journal'); toast(ownOnly ? `${name} zapisano w bazie` : `${name} dodano do dziennika`);
@@ -706,6 +705,10 @@
     stopCamera();
     const own = findOwnBarcode(state.custom, ean);
     if (own) { selectProduct(own); return; }
+    if (state.custom.filter(product => normalizeBarcode(product.ean) === ean).length > 1) {
+      $('#eanResults').replaceChildren();
+      feedback('Kilka własnych produktów ma ten sam kod. Użyj Edytuj w Moich produktach, aby poprawić kody.'); return;
+    }
     try {
       const { searchBasicFoods, normalizeOffProduct } = await import('./wyszukiwarka.mjs');
       if (!current()) return;
@@ -716,7 +719,7 @@
         nutrients: { kcal: item.kcal, protein: item.protein, carbs: item.carbs, fat: item.fat },
         ...productProvenance(item)
       });
-      if (local) { showLocal(local); return; }
+      if (local) { showLocal({ ...local, source: local.verification === 'label-photo' ? 'Etykieta opakowania (baza lokalna)' : 'Baza podstawowa' }); return; }
       try {
         const { searchExpandedFoodCatalog } = await import('./katalog-produktow.mjs');
         const cached = (await searchExpandedFoodCatalog(ean, { limit: 1 })).find(p => p.code === ean);

@@ -1,3 +1,4 @@
+import { releaseVersion } from './release-tests/release-contract.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import './domain/values.js';
@@ -17,6 +18,6 @@ assert.equal(isNumber('  '), true, 'Legacy whitespace behavior remains unchanged
 assert.equal(number('  '), 0);
 const html = readFileSync('index.html', 'utf8');
 const sw = readFileSync('sw.js', 'utf8');
-assert.ok(html.indexOf('domain/values.js?v=2.8.0') < html.indexOf('app.js?v=3.1.0'));
+assert.ok(html.indexOf('domain/values.js?v=2.8.0') < html.indexOf('app.js?v=' + releaseVersion + ''));
 assert.match(sw, /domain\/values\.js\?v=2\.8\.0/);
 console.log('Local calendar and numeric conversion compatibility verified.');

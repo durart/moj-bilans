@@ -1,3 +1,4 @@
+import { releaseVersion } from './release-tests/release-contract.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import './domain/products.js';
@@ -22,6 +23,7 @@ assert.equal(normalizeBarcode('0123 4567'), '01234567');
 for (const invalid of ['', 12345678, '1234567', '123456789012345', '<script>']) assert.equal(normalizeBarcode(invalid), null);
 assert.equal(findOwnBarcode([first, second], '012345678905'), first);
 assert.equal(findOwnBarcode([first], second.ean), null);
+assert.equal(findOwnBarcode([first, { ...second, ean: first.ean }], first.ean), null);
 assert.deepEqual(ownProductUpdate([first], second).products, [second, first]);
 assert.equal(ownProductUpdate([first], { ...second, ean: first.ean }).error, 'duplicate');
 assert.equal(ownProductUpdate([first, second], { ...first, ean: second.ean }, first).error, 'duplicate');
@@ -32,6 +34,6 @@ assert.equal(ownProductUpdate(Array.from({ length: 5000 }, () => legacy), second
 assert.deepEqual(ownProductUpdate([legacy], second).products, [second, legacy]);
 const html = readFileSync('index.html', 'utf8');
 const sw = readFileSync('sw.js', 'utf8');
-assert.ok(html.indexOf('domain/products.js?v=2.8.0') < html.indexOf('app.js?v=3.1.0'));
-assert.match(sw, /domain\/products\.js\?v=2\.8\.0/);
+assert.ok(html.indexOf('domain/products.js?v=3.2.0') < html.indexOf('app.js?v=' + releaseVersion + ''));
+assert.match(sw, /domain\/products\.js\?v=3\.2\.0/);
 console.log('Product identity and source provenance compatibility verified.');

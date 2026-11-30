@@ -16,7 +16,8 @@
 
   function findOwnBarcode(products, raw) {
     const code = normalizeBarcode(raw);
-    return code ? products.find(product => normalizeBarcode(product?.ean) === code) || null : null;
+    const matches = code ? products.filter(product => normalizeBarcode(product?.ean) === code) : [];
+    return matches.length === 1 ? matches[0] : null;
   }
 
   // Never silently replace a different package or discard a record at the capacity limit.
