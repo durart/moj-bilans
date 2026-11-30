@@ -76,6 +76,8 @@ jobs:
         run: node release-tests/data-integrity-browser.mjs
       - name: Exact staging-only archive mixed-version qualification
         run: node release-tests/data-integrity-mixed-staging.mjs
+      - name: Intelligent Energy exact committed staging archive qualification
+        run: node release-tests/intelligent-energy-mixed-staging.mjs
       - name: Existing diary and offline regression
         run: node release-tests/np-v2-production-acceptance.mjs
       - name: Daily Focus regression

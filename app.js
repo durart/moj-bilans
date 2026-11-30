@@ -114,6 +114,7 @@
     try {
       draft = JSON.parse(JSON.stringify(previous));
       change(draft);
+      globalThis.MojBilansEnergy.invalidateConfirmations(previous, draft);
     } catch (err) {
       saveStatus('Nie można przygotować zmiany: ' + (err?.message || 'błąd danych'), true);
       toast('Nie udało się przygotować zapisu.');
@@ -151,6 +152,11 @@
       expandedMealsDate = state.selectedDate;
     }
     $('#dateInput').value = state.selectedDate;
+    const confirmed = (state.dayConfirmations ?? []).includes(state.selectedDate);
+    $('#dayConfirmation').textContent = confirmed ? 'Cofnij potwierdzenie dnia' : 'Potwierdź kompletny dzień';
+    $('#dayConfirmation').setAttribute('aria-pressed', String(confirmed));
+    $('#dayConfirmation').disabled = !!storageFault || state.selectedDate > todayKey() || !current.length;
+    $('#dayConfirmationStatus').textContent = confirmed ? 'Dzień potwierdzony. Zmiana posiłków cofnie potwierdzenie.' : current.length ? 'Dzień niepotwierdzony.' : 'Brak wpisów żywieniowych.';
     const eaten = Math.round(totals.kcal), remaining = Math.round(state.goals.kcal - totals.kcal);
     $('#caloriesUsed').textContent = nf.format(eaten);
     $('#remainingCalories').textContent = (remaining < 0 ? '−' : '') + nf.format(Math.abs(remaining));
@@ -259,6 +265,22 @@
     }));
   }
   function productRow(p, group, i) { const favorite = state.productFavorites.includes(favoriteProductKey(p)); return `<div class="compact-item"><div><strong>${safeText(p.name)}</strong><small>${nf1.format(p.nutrients?.kcal ?? 0)} kcal / 100 g${p.brand ? ` · ${safeText(p.brand)}` : ''}${p.ean ? ` · EAN ${safeText(p.ean)}` : ''}</small></div><div class="favorite-actions">${group === 'custom' ? `<button type="button" data-edit-custom="${i}">Edytuj</button>` : ''}<button type="button" data-product-favorite data-product-group="${group}" data-index="${i}" aria-pressed="${favorite}" aria-label="${favorite ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}: ${safeText(p.name)}">${favorite ? '★' : '☆'}</button><button type="button" data-product-group="${group}" data-index="${i}">+ Dodaj</button></div></div>`; }
+  function estimateCurrentTdee(today) {
+    const end=toDate(today); end.setDate(end.getDate()-1);
+    const range=window.MojBilansHistory.periodRange('28d',end);
+    const history=window.MojBilansHistory.historySummary(state.entries,range.from,range.to);
+    return globalThis.MojBilansEnergy.estimateTdee(history,state.dayConfirmations??[],window.NPBody25.normalizedWeights(state.weights),today);
+  }
+  // Internal read-only contract for future nutrition assistant and ingredient matching.
+  function currentNutritionContext() {
+    if(storageFault) return null;
+    const today=todayKey(), stats=window.MojBilansHistory;
+    const day=stats.historySummary(state.entries,today,today).days[0];
+    const range=stats.periodRange('28d');
+    const trend=window.NPBody25.periodProgress(state.weights,range.from,range.to,state.weightGoal);
+    return globalThis.MojBilansEnergy.nutritionContext(day,state.goals,today,(state.dayConfirmations??[]).includes(today),trend,estimateCurrentTdee(today),state.weightGoal);
+  }
+  Object.defineProperty(globalThis,'MojBilansNutritionContext',{value:Object.freeze({read:currentNutritionContext}),writable:false});
   function renderHistory() {
     const stats = window.MojBilansHistory;
     const today = todayKey();
@@ -297,7 +319,17 @@
     }
 
     if (storageFault) globalThis.MojBilansEnergyUI.render(null);
-    else globalThis.MojBilansEnergyUI.render(globalThis.MojBilansEnergy.summarize(state.energyExpenditure ?? [], Object.fromEntries(summary.days.filter(day => day.kcalComplete).map(day => [day.date,day.totals.kcal])), summary.from, summary.to));
+    else {
+      const energy = globalThis.MojBilansEnergy;
+      const model = energy.report(state.energyExpenditure ?? [], summary, state.dayConfirmations ?? [], today);
+      const prevEnd = toDate(summary.from); prevEnd.setDate(prevEnd.getDate() - 1);
+      const prevStart = new Date(prevEnd); prevStart.setDate(prevStart.getDate() - 6);
+      if (historyPeriod === 'lastWeek') model.previousWeek = energy.report(state.energyExpenditure ?? [],
+        stats.historySummary(state.entries, dateKey(prevStart), dateKey(prevEnd)), state.dayConfirmations ?? [], today);
+      model.weight = window.NPBody25.periodProgress(state.weights, summary.from, summary.to, state.weightGoal);
+      model.tdee = estimateCurrentTdee(today);
+      globalThis.MojBilansEnergyUI.render(model.recorded, model);
+    }
     const average = summary.averages;
     $('#historyAverage').textContent = Number.isFinite(average?.kcal) ? nf.format(Math.round(average.kcal)) : '—';
     $('#historyProtein').textContent = Number.isFinite(average?.protein) ? nf1.format(average.protein) : '—';
@@ -964,11 +996,13 @@
       const target = number(payload.weightGoal);
       const previous = state;
       const restored = { ...state, energyExpenditure: payload.energyExpenditure ?? state.energyExpenditure ?? [], goals, entries, custom: products(payload.custom), recent: products(payload.recent), favorites, recipes: validateRecipes(payload.recipes), productFavorites: Array.isArray(payload.productFavorites) ? payload.productFavorites.filter(x => typeof x === 'string' && x.length <= 220).slice(0, 500) : [], weights, water, measurements, portions, weightGoal: target !== null && target >= 20 && target <= 400 ? target : 90 };
+      if (payload.dayConfirmations !== undefined) restored.dayConfirmations = [...payload.dayConfirmations];
+      else delete restored.dayConfirmations;
       globalThis.MojBilansBackup.serialize(globalThis.MojBilansDiaryFormat.snapshot(restored));
       const comparison = 'Bieżące / importowane: posiłki ' + previous.entries.length + ' / ' + restored.entries.length +
         ', produkty ' + previous.custom.length + ' / ' + restored.custom.length +
         ', przepisy ' + previous.recipes.length + ' / ' + restored.recipes.length + '.';
-      if (!confirm('Przywrócenie zastąpi bieżące dane na telefonie. ' + comparison + ' Zostanie utworzony osobny punkt bezpieczeństwa. Kontynuować?')) return false;
+      if (!confirm('Przywrócenie zastąpi bieżące dane na telefonie. ' + comparison + ' Starsza kopia bez potwierdzeń przywróci dni jako niepotwierdzone. Zostanie utworzony osobny punkt bezpieczeństwa. Kontynuować?')) return false;
       await createRestoreCheckpoint(expectedRaw);
       if (writeGuard.assertCurrent() !== expectedRaw) throw Error('Dane zmieniły się podczas przygotowania kopii. Nie przywrócono.');
       state = restored;
@@ -1613,6 +1647,11 @@
   }
 
   function bind() {
+    $('#dayConfirmation').addEventListener('click', () => {
+      const date = state.selectedDate, confirmed = (state.dayConfirmations ?? []).includes(date);
+      if (!confirmed && !confirm('Czy wszystkie posiłki i napoje kaloryczne tego dnia zostały zapisane?')) return;
+      if (commitMutation(draft => { draft.dayConfirmations = globalThis.MojBilansEnergy.setConfirmation(draft.dayConfirmations, draft.entries, date, !confirmed, todayKey()); })) renderAll();
+    });
     globalThis.MojBilansEnergyUI.bind({read: () => storageFault ? [] : state.energyExpenditure ?? [], today: todayKey, refresh: renderHistory, write: rows => {
       return commitMutation(draft => { draft.energyExpenditure = rows; });
     }});
