@@ -7,7 +7,8 @@ const labels = { kcal: 'kcal', protein: 'Białko', fat: 'Tłuszcze', carbs: 'Wę
 const byId = id => document.getElementById(id);
 const makeId = () => crypto.randomUUID();
 const format = value => Number(value).toLocaleString('pl-PL', { maximumFractionDigits: 1 });
-const emptyIngredient = () => ({ id: makeId(), name: '', grams: 100, kcal: 0, protein: 0, fat: 0, carbs: 0 });
+const emptyIngredient = () => ({ id: makeId(), name: '', grams: 100, kcal: null, protein: null, fat: null, carbs: null });
+const known = value => value !== null && value !== undefined && String(value).trim() !== '' && Number.isFinite(Number(value)) && Number(value) >= 0;
 let ingredients = [emptyIngredient()];
 let editingId = null;
 const searchTimers = new Map();
@@ -46,6 +47,7 @@ function totals() {
 }
 function showTotals() {
   const yieldGrams = Number(byId('recipeYield').value);
+  if (ingredients.some(item => !fields.every(field => known(item[field])))) { byId('recipeTotals').textContent = 'Uzupełnij wszystkie wartości odżywcze; zero wpisz tylko wtedy, gdy jest znane.'; return; }
   const total = totals();
   byId('recipeTotals').textContent = yieldGrams > 0
     ? 'Całe danie: ' + format(total.kcal) + ' kcal | 100 g: ' +
@@ -99,7 +101,8 @@ function renderIngredients() {
           button.addEventListener('click', () => {
             item.name = product.name;
             item.productId = product.id || null;
-            for (const field of fields) item[field] = Number(product[field]) || 0;
+            for (const field of fields) item[field] = known(product[field]) ? Number(product[field]) : null;
+            item.isEstimate = true;
             renderIngredients(); showTotals();
           });
           results.append(button);
@@ -115,8 +118,8 @@ function renderIngredients() {
       wrapper.textContent = label;
       const input = document.createElement('input');
       input.type = 'number'; input.min = '0'; input.max = '100000'; input.step = 'any';
-      input.value = item[field];
-      input.addEventListener('input', () => { item[field] = Number(input.value); showTotals(); });
+      input.value = item[field] ?? '';
+      input.addEventListener('input', () => { item[field] = input.value.trim() === '' ? null : Number(input.value); showTotals(); });
       wrapper.append(input);
       grid.append(wrapper);
     }
@@ -203,11 +206,11 @@ byId('recipeSave').addEventListener('click', () => {
   const yieldGrams = Number(byId('recipeYield').value);
   const valid = name && yieldGrams > 0 && yieldGrams <= 100000 &&
     ingredients.every(item => item.name.trim() && ['grams', ...fields].every(field =>
-      Number.isFinite(Number(item[field])) && Number(item[field]) >= 0 && Number(item[field]) <= 100000)) &&
+      known(item[field]) && Number(item[field]) <= 100000)) &&
     ingredients.some(item => Number(item.grams) > 0);
   if (!valid) { byId('recipeMessage').textContent = 'Uzupełnij nazwę, masę gotowego dania i składniki.'; return; }
   const old = api.getRecipes().find(item => item.id === editingId);
-  const recipe = { id: editingId || makeId(), name, yieldGrams, ingredients: structuredClone(ingredients), favorite: Boolean(old?.favorite) };
+  const recipe = { id: editingId || makeId(), name, yieldGrams, ingredients: structuredClone(ingredients), favorite: Boolean(old?.favorite), verification: 'recipe-explicit-values' };
   if (!api.saveRecipe(recipe)) { byId('recipeMessage').textContent = 'Nie udało się zapisać przepisu.'; return; }
   reset(); editorVisible(false); renderList(); byId('recipeMessage').textContent = 'Przepis zapisany.';
 });
