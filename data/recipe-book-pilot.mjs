@@ -1170,5 +1170,355 @@ export const RECIPE_DRAFTS = [
       "review": "pending",
       "nutrition": "Existing local reference food catalog; estimated"
     }
+  },
+  {
+    "id": "owsianka-jablko",
+    "name": "Owsianka z jabłkiem i orzechami",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 365,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 15
+      }
+    ],
+    "instructions": [
+      "Ugotuj płatki w mleku. Dodaj starte jabłko i posiekane orzechy."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "owsianka-gruszka",
+    "name": "Owsianka z gruszką i miodem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 365,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Gotuj płatki w mleku do miękkości. Dodaj pokrojoną gruszkę i miód."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "skyr-borowki",
+    "name": "Skyr z borówkami i płatkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 335,
+    "ingredients": [
+      {
+        "productId": "base:skyr",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      }
+    ],
+    "instructions": [
+      "Wymieszaj skyr z płatkami. Dodaj umyte borówki."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "skyr-banan",
+    "name": "Skyr z bananem i masłem orzechowym",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 315,
+    "ingredients": [
+      {
+        "productId": "base:skyr",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:peanut-butter",
+        "grams": 15
+      }
+    ],
+    "instructions": [
+      "Pokrój banana. Wymieszaj skyr z masłem orzechowym i dodaj banana."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "omlet-pomidor",
+    "name": "Omlet z pomidorem i mozzarellą",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 245,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój pomidora i mozzarellę. Podsmaż pomidora na oleju, wlej roztrzepane jajka, dodaj ser i smaż pod przykryciem do pełnego ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "twarog-truskawki",
+    "name": "Twaróg z truskawkami i miodem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 340,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 30
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Rozetrzyj twaróg z mlekiem. Dodaj pokrojone truskawki i miód."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "kanapki-jajko-ogorek",
+    "name": "Kanapki z jajkiem i ogórkiem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 300,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:butter",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo i obierz. Posmaruj chleb masłem, dodaj plastry jajek i ogórka."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "kefir-banan",
+    "name": "Koktajl kefirowy z bananem i płatkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 400,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 250
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 120
+      },
+      {
+        "productId": "base:oats",
+        "grams": 30
+      }
+    ],
+    "instructions": [
+      "Zmiksuj kefir z obranym bananem i płatkami do uzyskania gładkiej konsystencji."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "tost-mozzarella",
+    "name": "Tosty z mozzarellą i pomidorem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 225,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 60
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ułóż plastry pomidora i sera na chlebie. Zapiekaj w 190°C do roztopienia sera."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "musli-gruszka",
+    "name": "Musli z kefirem i gruszką",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 400,
+    "ingredients": [
+      {
+        "productId": "polish-staple:muesli",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 150
+      }
+    ],
+    "instructions": [
+      "Pokrój gruszkę. Zalej musli kefirem i dodaj owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
   }
 ];
