@@ -82,7 +82,7 @@
     return {
       from: history.from, to: history.to, recorded, confirmed,
       coverage: {periodDays: recorded.periodDays, loggedCount, confirmedCount, recordedPairs: recorded.completeDays,
-        confirmedPairs: confirmed.completeDays, missingIntake: recorded.periodDays - loggedCount,
+        confirmedPairs: confirmed.completeDays, unconfirmedCount: loggedCount-confirmedCount, missingIntake: recorded.periodDays - loggedCount,
         missingBurn: recorded.periodDays - recorded.recordedDays},
       days: recorded.days.map(d => ({...d, confirmed: Object.hasOwn(confirmedIntake,d.date)}))
     };
@@ -117,7 +117,7 @@
     return {value:rounded,low:Math.floor((estimate-margin)/50)*50,high:Math.ceil((estimate+margin)/50)*50,
       reason:null,method:'historical-energy-equivalent-v1',days:28,measurements:weights.length};
   }
-  function nutritionContext(historyDay, goals, date, confirmed, trend, estimate) {
+  function nutritionContext(historyDay, goals, date, confirmed, trend, estimate, weightGoal) {
     const keys=['kcal','protein','carbs','fat'];
     const targets={}, consumed={}, remaining={}, complete={};
     for(const key of keys){
@@ -130,7 +130,7 @@
     return Object.freeze({version:1,date,loggedItems:historyDay?.items??0,confirmed:!!confirmed,
       targets:Object.freeze(targets),consumed:Object.freeze(consumed),remaining:Object.freeze(remaining),
       complete:Object.freeze(complete),weightTrendKgPerWeek:trend?.weeklyRate??null,
-      estimatedTdee:estimate?.value??null});
+      weightGoalKg:Number.isFinite(weightGoal)?weightGoal:null, estimatedTdee:estimate?.value??null});
   }
   globalThis.MojBilansEnergy = Object.freeze({ validDate, validate, upsert, summarize, validateConfirmations, invalidateConfirmations, setConfirmation, report, estimateTdee, nutritionContext });
 })();

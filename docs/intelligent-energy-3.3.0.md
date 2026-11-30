@@ -18,3 +18,5 @@ Retrospective TDEE heuristic only for the last 28 completed calendar days, all 2
 
 ## LLD stage 5 — release and rollback
 Use a temporary archive of the exact 3.2.1 production commit with a minimal schema-7 compatibility adapter: existing write coordinator remains, confirmation metadata is serialized/validated and invalidated on food mutation; restore understands v7. Fresh rollback cache. Never downgrade to unmodified 3.2.1 after schema 7 exists. Build and verify with release-tests/build-energy-rollback.mjs and stability browser; actual deployment would need separate authorization. Matrix includes direct unit and browser cases plus pending physical and public qualification.
+
+Confirmed-pair summary displays separate mean intake/expenditure, balance and count; legacy unconfirmed days remain provisional. Context also exposes the existing weight target, with no hard-coded user values. Legacy cache assertions use exact HTML/SW reference parity instead of stale fixed version strings.

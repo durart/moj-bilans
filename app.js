@@ -278,7 +278,7 @@
     const day=stats.historySummary(state.entries,today,today).days[0];
     const range=stats.periodRange('28d');
     const trend=window.NPBody25.periodProgress(state.weights,range.from,range.to,state.weightGoal);
-    return globalThis.MojBilansEnergy.nutritionContext(day,state.goals,today,(state.dayConfirmations??[]).includes(today),trend,estimateCurrentTdee(today));
+    return globalThis.MojBilansEnergy.nutritionContext(day,state.goals,today,(state.dayConfirmations??[]).includes(today),trend,estimateCurrentTdee(today),state.weightGoal);
   }
   Object.defineProperty(globalThis,'MojBilansNutritionContext',{value:Object.freeze({read:currentNutritionContext}),writable:false});
   function renderHistory() {

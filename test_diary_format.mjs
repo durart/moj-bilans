@@ -1,4 +1,4 @@
-import { releaseVersion } from './release-tests/release-contract.mjs';
+import { releaseVersion, requireCachedAsset } from './release-tests/release-contract.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import './domain/diary-format.js';
@@ -24,5 +24,5 @@ assert.equal(format.snapshot(state, '2026-11-22T12:00:00.000Z').recipes[0].id, '
 const html = readFileSync('index.html', 'utf8');
 const sw = readFileSync('sw.js', 'utf8');
 assert.ok(html.indexOf('domain/diary-format.js') < html.indexOf('app.js?v=' + releaseVersion + ''));
-assert.match(sw, /domain\/diary-format\.js\?v=2\.8\.0/);
+requireCachedAsset(html, sw, 'domain/diary-format.js');
 console.log('Legacy diary serialization and backup format are unchanged.');

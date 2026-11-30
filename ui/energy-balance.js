@@ -68,8 +68,8 @@
     if (model) {
       const c = model.confirmed, r = model.coverage;
       get('energyConfirmed').textContent = 'Potwierdzone dni ze spalaniem: ' + r.confirmedPairs + '/' + r.periodDays +
-        '. Średni bilans: ' + format(c.averageBalance) + ' · suma: ' + format(c.totalBalance) +
-        '. Dni bez wpisów: ' + r.missingIntake + '; bez spalania: ' + r.missingBurn + '.';
+        '. Średnie spożycie: ' + format(c.averageEaten) + ' · spalanie: ' + format(c.averageBurned) + ' · bilans: ' + format(c.averageBalance) + ' · suma: ' + format(c.totalBalance) +
+        '. Dni z wpisami, niepotwierdzone: ' + r.unconfirmedCount + '; bez wpisów: ' + r.missingIntake + '; bez spalania: ' + r.missingBurn + '.';
       if (model.weight) {
         const w=model.weight;
         const kg=value=>value===null?'—':(value>0?'+':'')+value.toLocaleString('pl-PL',{maximumFractionDigits:2})+' kg';
