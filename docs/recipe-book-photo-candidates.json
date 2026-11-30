@@ -1,0 +1,26 @@
+[
+  {
+    "recipeId": "banana-oats",
+    "source": "https://commons.wikimedia.org/wiki/File:Banana_oatmeal.jpg",
+    "author": "Shisma",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "review": "license-and-description-reviewed; binary and visual fit pending"
+  },
+  {
+    "recipeId": "tomato-eggs",
+    "source": "https://commons.wikimedia.org/wiki/File:Scrambled_Egg.jpg",
+    "author": "Anshuanshu333",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "review": "license-and-description-reviewed; binary and visual fit pending"
+  },
+  {
+    "recipeId": "caprese",
+    "source": "https://commons.wikimedia.org/wiki/File:Caprese_Salad.jpg",
+    "author": "Popo le Chien",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "review": "license-and-description-reviewed; photo shows salad, bread not depicted; binary and visual fit pending"
+  }
+]

@@ -11,3 +11,6 @@ Root starts from current main tree, selectively carries v7 import validation, fu
 
 ## Stage 2 pilot
 30 independently authored Polish drafts (10 breakfast, 12 lunch, 8 dinner), 25 easy and 5 medium (counts checked by tests rather than assumed). Uses existing stable ingredient IDs and existing orientative values, no copied external recipe text. Recipe times, estimated yield and culinary suitability require editorial review; photos are null and not counted. Direct HTTP access to external files unavailable in this environment (DNS). Do not publish this partial catalog.
+
+## Stage 3 — media rights register
+Three individual Wikimedia Commons source pages reviewed for author, license and depicted dish description; no files downloaded. Candidate register is separate from runtime catalog; none qualifies as a verified local image. Rights must be rechecked at acquisition, record SHA-256, attribution, modification (resize/format) and local path. For CC BY-SA retain compatible license on modified image, not blanket license for application. Download, decode, inspect visual fit, then admit. No hotlinks or placeholder counted. Optional offline pack must be versioned and environment-scoped; not yet implemented.
