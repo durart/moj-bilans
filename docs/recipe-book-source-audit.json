@@ -1,0 +1,39 @@
+{
+  "revision": "86102603bac07d79b94bc35cba5b50346798cc09",
+  "source": "https://github.com/Rippy1911/open-recipe-corpus",
+  "license": "CC BY-SA 4.0",
+  "counts": {
+    "polish_joined": 3013,
+    "time_incomplete_or_over_60": 2083,
+    "too_complex_or_incomplete": 176,
+    "fully_metric": 44,
+    "duplicate_name": 7,
+    "mechanically_screened": 747
+  },
+  "category_counts": {
+    "dinner": 1113,
+    "snack": 160,
+    "lunch": 314,
+    "dessert": 833,
+    "other": 395,
+    "drink": 119,
+    "breakfast": 79
+  },
+  "units": {
+    "g": 4781,
+    "ml": 3279,
+    "to_taste": 5863,
+    "pcs": 5959,
+    "tbsp": 2261,
+    "l": 675,
+    "slice": 51,
+    "kg": 442,
+    "clove": 198,
+    "pinch": 252,
+    "tsp": 748,
+    "bunch": 171
+  },
+  "workflow": 46500586570,
+  "job": 142137195943,
+  "note": "Mechanical pre-screen, all categories included. No recipe import, nutritional mapping or editorial approval."
+}

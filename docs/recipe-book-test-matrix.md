@@ -31,7 +31,7 @@
 | RB-25 | portion arbitrary fraction rejected | Unit |
 | RB-26 | nutrition reuses existing calculation | Unit |
 | RB-27 | all macros finite | Unit |
-| RB-28 | no fake images | Unit |
+| RB-28 | only actual reviewed image metadata | Unit |
 | RB-29 | remote image rejected | Unit |
 | RB-30 | traversal rejected | Unit |
 | RB-31 | unreviewed photo rejected | Unit |
@@ -52,3 +52,5 @@
 | RB-46 | Image decoding and visual fit | Pending qualification |
 | RB-47 | Optional offline image pack | Pending qualification |
 | RB-48 | Physical Android acceptance | Pending qualification |
+
+Expanded browser qualification: exact 3.3 update and rollback; explicit repair of old future flags; strict v7 invalid import; local photo decoding, displayed attribution and offline on-demand cache. Content gate independently checks photo SHA-256 and exact quantity. Full release intentionally blocked; optional offline bulk pack and actual public mixed-version candidate remain pending. Initial two historic browser assertions expected five tabs/icons and were changed to exact six route identifiers; no suppression of old navigation coverage.

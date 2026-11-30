@@ -13,3 +13,5 @@
 
 ## Additional source intake
 Open Recipe Corpus (https://github.com/Rippy1911/open-recipe-corpus), pinned 86102603bac07d79b94bc35cba5b50346798cc09; manifest reports 3013 Polish records, 75 illustrated recipes. Data CC BY-SA 4.0 per LICENSE-DATA.md and ATTRIBUTION.md; each source credit, revision/history, changes and share-alike must remain. AI illustration CC0 separately, not photography. Read-only audit of raw data, no external code execution. Source entries are not yet imported into runtime; source counts are not delivered recipe counts.
+
+Audit evidence: `docs/recipe-book-source-audit.json` and workflow 46500586570, source artifact `recipe-source-audit`. All 747 are prospective candidates across all categories, not qualified recipes. Only 44 use positive numeric g/kg/ml/l for every ingredient. A large editorial/measure conversion, nutrition mapping, category review and photo matching step is required. No fabricated measures.

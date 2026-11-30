@@ -36,7 +36,8 @@ try{
     assert.equal(await page.locator('.df-hero #calorieRing').count(),1);
     assert.equal(await page.locator('.df-hero .df-macro').count(),3);
     assert.equal(await page.locator('.df-meal-card').count(),4);
-    assert.equal(await page.locator('.df-nav-icon').count(),5);
+    assert.equal(await page.locator('.df-nav-icon').count(),6);
+    assert.deepEqual(await page.locator('.df-bottom-nav .nav-item').evaluateAll(nodes=>nodes.map(n=>n.dataset.page)),['journal','products','recipes','history','weight','settings']);
     assert.match((await page.locator('#goalInline').innerText()).replace(/\s/g,''),/2.?300|2300/);
     const cal=await page.locator('#caloriesUsed').innerText();
     assert.notEqual(cal,'0');
