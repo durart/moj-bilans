@@ -5612,7 +5612,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
     "photo": null,
@@ -5654,7 +5654,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
@@ -5693,7 +5693,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
     "photo": null,
@@ -5735,7 +5735,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
@@ -5774,7 +5774,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
     "photo": null,
@@ -5816,7 +5816,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
@@ -5855,7 +5855,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
     "photo": null,
@@ -5897,7 +5897,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
@@ -5936,7 +5936,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
     "photo": null,
@@ -5978,7 +5978,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
@@ -29518,7 +29518,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -29558,7 +29558,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -29598,7 +29598,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -29638,7 +29638,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -29678,7 +29678,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Pokrój pieczarki i podduś do miękkości.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -31118,7 +31118,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -31158,7 +31158,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -31198,7 +31198,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -31238,7 +31238,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -31278,7 +31278,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Pokrój pieczarki i podduś do miękkości.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32718,7 +32718,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ostudź ugotowaną kaszę.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32758,7 +32758,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ostudź ugotowaną kaszę.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32798,7 +32798,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ostudź ugotowaną kaszę.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32838,7 +32838,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ostudź ugotowaną kaszę.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32878,7 +32878,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ostudź ugotowaną kaszę.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Pokrój pieczarki i podduś do miękkości.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -34318,7 +34318,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -34358,7 +34358,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -34398,7 +34398,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -34438,7 +34438,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -34478,7 +34478,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Pokrój pieczarki i podduś do miękkości.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -35918,7 +35918,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -35958,7 +35958,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -35998,7 +35998,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -36038,7 +36038,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -36078,7 +36078,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Pokrój pieczarki i podduś do miękkości.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37518,7 +37518,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37558,7 +37558,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37598,7 +37598,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37638,7 +37638,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37678,7 +37678,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Pokrój pieczarki i podduś do miękkości.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -39118,7 +39118,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -39158,7 +39158,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
@@ -39198,7 +39198,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -39238,7 +39238,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -39278,7 +39278,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój ugotowanego kurczaka.",
+      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
       "Pokrój pieczarki i podduś do miękkości.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
