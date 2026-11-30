@@ -6,11 +6,18 @@ const categories={breakfast:'Śniadanie',lunch:'Obiad',dinner:'Kolacja'};
 const levels={easy:'Łatwy',medium:'Średni'};
 let shown=24,selected=null;
 function filtered(){return filterRecipes({category:byId('recipeBookCategory').value,minutes:Number(byId('recipeBookTime').value),difficulty:byId('recipeBookDifficulty').value});}
+function photoNode(recipe){
+  if(!recipe.photo)return null;
+  const image=el('img');image.src='./'+recipe.photo.path;image.alt=recipe.name;image.loading='lazy';image.decoding='async';
+  image.addEventListener('error',()=>{image.replaceWith(el('p','Zdjęcie niedostępne offline.','help'));},{once:true});
+  return image;
+}
 function list(){
   const rows=filtered(),host=byId('recipeBookList');host.replaceChildren();
   byId('recipeBookCount').textContent=rows.length+' przepisów z '+catalog.length+' roboczych';
   for(const r of rows.slice(0,shown)){
     const p=portion(r,1),button=el('button',undefined,'rb-card');button.type='button';
+    const image=photoNode(r);if(image)button.append(image);
     button.append(el('strong',r.name),el('span',categories[r.category]+' · '+r.minutes+' min · '+levels[r.difficulty]),el('span',Math.round(p.totals.kcal)+' kcal / porcja · orientacyjnie'));
     button.addEventListener('click',()=>detail(r.id));host.append(button);
   }
@@ -22,7 +29,10 @@ function detail(id){
   byId('recipeBookResults').hidden=true;byId('recipeBookDetails').hidden=false;
   byId('recipeBookName').textContent=r.name;
   byId('recipeBookMeta').textContent=categories[r.category]+' · '+r.minutes+' min · '+levels[r.difficulty];
-  byId('recipeBookPhotoStatus').textContent='Zdjęcie w przygotowaniu — katalog roboczy.';
+  const host=byId('recipeBookPhotoStatus');host.replaceChildren();
+  const image=photoNode(r);if(image)host.append(image,el('small','Fot.: '+r.photo.author+' · '+r.photo.license+' · '+r.photo.source+' · '+r.photo.licenseUrl+' · '+r.photo.changes));
+  else host.textContent='Zdjęcie w przygotowaniu — katalog roboczy.';
+  byId('recipeBookStatus').textContent='';
   byId('recipeBookServings').value='1';
   byId('recipeBookMeal').value=r.category;
   const steps=byId('recipeBookSteps');steps.replaceChildren();r.instructions.forEach(s=>steps.append(el('li',s)));

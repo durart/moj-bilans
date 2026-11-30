@@ -1,6 +1,7 @@
 // Rebuild the existing preview using exactly the release code and local assets.
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
 import { dirname } from 'node:path';
+import { RECIPE_DRAFTS } from './data/recipe-book-pilot.mjs';
 import { releaseVersion, cacheRevision, previewRevision } from './release-tests/release-contract.mjs';
 const worker = readFileSync('sw.js', 'utf8');
 const assets = [...worker.matchAll(/'\.\/([^']+)'/g)].map(match => match[1].split('?')[0]);
@@ -9,6 +10,13 @@ for (const file of files) {
   if (!file || file.includes('preview/') || file.endsWith('/')) continue;
   mkdirSync(dirname('preview/' + file), { recursive: true });
   copyFileSync(file, 'preview/' + file);
+}
+// Photos are separate from the shell precache, but must be copied to preview.
+for (const recipe of RECIPE_DRAFTS) {
+  if (!recipe.photo) continue;
+  const file=recipe.photo.path;
+  if (file !== 'assets/recipes/'+recipe.id+'.webp' || !/^[-a-z0-9]+$/.test(recipe.id)) throw Error('Invalid photo path');
+  mkdirSync(dirname('preview/'+file),{recursive:true});copyFileSync(file,'preview/'+file);
 }
 // Bump only the preview Service Worker cache; production assets remain unchanged.
 const revision = cacheRevision(worker);

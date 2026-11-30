@@ -6,3 +6,5 @@
 .rb-card span{color:var(--muted);font-size:13px}
 .rb-detail li{margin:8px 0}
 #page-recipes [hidden]{display:none!important}
+
+.rb-card img,.rb-detail img{display:block;width:100%;max-width:640px;aspect-ratio:4/3;object-fit:contain;border-radius:10px}
