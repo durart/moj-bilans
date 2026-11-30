@@ -74,6 +74,8 @@ jobs:
         run: node release-tests/smart-barcode-browser.mjs
       - name: Data integrity 3.2.1 conflict and checkpoint acceptance
         run: node release-tests/data-integrity-browser.mjs
+      - name: Exact staging-only archive mixed-version qualification
+        run: node release-tests/data-integrity-mixed-staging.mjs
       - name: Existing diary and offline regression
         run: node release-tests/np-v2-production-acceptance.mjs
       - name: Daily Focus regression

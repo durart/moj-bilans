@@ -80,7 +80,7 @@
 | DI-75 | CI/CD | Production runtime version | Read-only validation or explicitly approved publication only | Release contract |
 | DI-76 | CI/CD | Fresh cache revision | Read-only validation or explicitly approved publication only | Cache transition script |
 | DI-77 | CI/CD | Preview asset byte parity | Read-only validation or explicitly approved publication only | Verify preview assets |
-| DI-78 | CI/CD | Preview-only PR actual artifact | Read-only validation or explicitly approved publication only | Separate approved staging PR |
+| DI-78 | CI/CD | Preview-only PR actual artifact | Read-only validation or explicitly approved publication only | Exact staging-only archive mixed-version qualification; public publication still requires approval |
 | DI-79 | CI/CD | Public staging hash | Read-only validation or explicitly approved publication only | Public staging after approval |
 | DI-80 | CI/CD | Public production hash | Read-only validation or explicitly approved publication only | Public production after approval |
 
