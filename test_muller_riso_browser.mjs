@@ -59,7 +59,7 @@ try {
   assert.match(await barcodeResult.innerText(), /101 kcal/);
   console.log('PASS mobile browser: offline EAN-8 lookup');
 
-  assert.equal(pageErrors.length, 0, 'Browser must not log uncaught JS exceptions');
+  assert.deepEqual(pageErrors, [], 'Browser must not log uncaught JS exceptions');
   console.log('PASS mobile browser: no uncaught JavaScript errors');
 } finally {
   if (browser) await browser.close();

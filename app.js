@@ -229,7 +229,7 @@
     $$('[data-addmeal]').forEach(b => b.addEventListener('click', () => openModal(b.dataset.addmeal)));
     $$('[data-viewentry]').forEach(b => b.addEventListener('click', () => openEntryDialog(b.dataset.viewentry)));
     $$('[data-favmeal]').forEach(b => b.addEventListener('click', () => saveFavoriteMeal(b.dataset.favmeal)));
-    $('[data-copymeal]').forEach(b => b.addEventListener('click', () => openCopyDialog(b.dataset.copymeal)));
+    $$('[data-copymeal]').forEach(b => b.addEventListener('click', () => openCopyDialog(b.dataset.copymeal)));
     globalThis.MojBilansNutritionAssistantUI.render();
   }
   const favoriteProductKey = p => productKey(p);

@@ -18,3 +18,5 @@ MealCandidates normalizes existing personal recipes (default min(200g,yield)), f
 
 ## Stage 5 LLD / rollback
 No new persisted schema. Recipe provenance is optional metadata already preserved by 3.3.0; older version does not understand new advice but retains entries and metadata. Exact 3.3.0 upgrade and rollback browser scenario preserves raw fixture, repairs old future confirmation flags explicitly, checks v7 invalid import, filters, scaled logging, offline and post-rollback write. Retain all previous regression suites, including earlier compatible 3.2.1 rollback. No publication. Review current CI logs before declaring readiness.
+
+First CI run: 79/79 new unit tests passed; browser detected accidental single-element selector for copy-meal controls. Restored collection selector, increased cache revision, preserved existing copy-meal behavior, and expanded browser diagnostic to print actual exceptions. Full rerun required.
