@@ -24,3 +24,6 @@ First CI run: 79/79 new unit tests passed; browser detected accidental single-el
 Additional qualification checks assistant-specific second-tab write rejection, imported name rendered as text, scaled favorite and recent meal writes and non-persistence of session filters. Catalog contract rejects booleans and numeric strings for ingredient quantities/nutrients; personal legacy records retain numeric-string compatibility. Cache revision incremented.
 
 Expanded browser run verified imported names, second-tab guard, favorite/recent logging. Offline recipe selector initially matched a recent meal containing that recipe name (three rows rather than one). Use exact card title and retain strict count assertion. No runtime edits in this test correction. Regenerated scenario IDs for matrix consistency.
+
+## Exact staging qualification
+Staging-only archive 2a4a5457de36b2178b316fd5a7cd76cae63c371e from main 5174ebe8599cb0b8b36f31088552491f5cfee5b8. Mixed origin 3.3.0 / 3.4.0, 64 root and 67 preview assets verified separately by SHA256. Test exercises unknown macro, allergy fail-closed, ingredient exclusion, cancellation, 150% and 50% portion, second writer, confirmed day, ten malformed imports, checkpoint, weekly/TDEE, v6/v7 compatibility, offline and independent writes. No runtime changes in this qualification commit.

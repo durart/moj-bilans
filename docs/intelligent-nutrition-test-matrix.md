@@ -102,3 +102,5 @@
 | NA-96 | Public staging parity | after explicit deployment approval |
 | NA-97 | Public production parity | after explicit deployment approval |
 | NA-98 | Physical production acceptance | after explicit deployment approval |
+
+Additional mixed-origin qualification: exact committed staging archive; independent 64/67 asset manifests; canceled add; partial macro display; 150% and offline 50% portions; second-tab guard; confirmed-day summary; ten invalid v7 imports; v6/v7 checkpoints and independent writes. These are grouped browser assertions, not additional independent unit tests.
