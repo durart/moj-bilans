@@ -76,10 +76,10 @@ Planned scenario count: 80. Tests not claimed passed until exact commit CI. Brow
 | IE-71 | Offline toggle | stability browser |
 | IE-72 | Compatible rollback PWA | stability browser |
 | IE-73 | Rollback preserves metadata on write | stability browser |
-| IE-74 | Invalid v7 import blocks | additional browser qualification planned |
-| IE-75 | Same-date edit invalidates in browser | additional browser qualification planned |
-| IE-76 | Staging isolated confirmation | additional browser qualification planned |
-| IE-77 | Full previous-week comparison | additional browser qualification planned |
+| IE-74 | Invalid v7 import blocks | stability browser (full-week incomplete comparison only) |
+| IE-75 | Same-date edit invalidates in browser | stability browser (full-week incomplete comparison only) |
+| IE-76 | Staging isolated confirmation | stability browser (full-week incomplete comparison only) |
+| IE-77 | Full previous-week comparison | stability browser (full-week incomplete comparison only) |
 | IE-78 | Public staging hashes | after approval |
 | IE-79 | Android physical acceptance | after approval |
 | IE-80 | Public production hashes | after approval |
