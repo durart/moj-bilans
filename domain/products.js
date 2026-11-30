@@ -8,6 +8,30 @@
       : `name:${String(product.name || '').trim().toLocaleLowerCase('pl')}|${String(product.brand || '').trim().toLocaleLowerCase('pl')}`;
   }
 
+  function normalizeBarcode(raw) {
+    if (typeof raw !== 'string') return null;
+    const value = raw.trim().replace(/\s/g, '');
+    return /^\d{8,14}$/.test(value) ? value : null;
+  }
+
+  function findOwnBarcode(products, raw) {
+    const code = normalizeBarcode(raw);
+    return code ? products.find(product => normalizeBarcode(product?.ean) === code) || null : null;
+  }
+
+  // Never silently replace a different package or discard a record at the capacity limit.
+  function ownProductUpdate(products, product, editing = null) {
+    const code = normalizeBarcode(product.ean);
+    if (product.ean && !code) return { error: 'invalid' };
+    const index = editing === null ? -1 : products.indexOf(editing);
+    if (editing !== null && index < 0) return { error: 'missing' };
+    const collision = products.findIndex((item, i) => i !== index &&
+      (code ? normalizeBarcode(item.ean) === code : !normalizeBarcode(item.ean) && productKey(item) === productKey(product)));
+    if (collision >= 0) return { error: 'duplicate' };
+    if (index < 0 && products.length >= 5000) return { error: 'capacity' };
+    return { products: index < 0 ? [product, ...products] : products.map((item, i) => i === index ? product : item) };
+  }
+
   function provenance(product) {
     const result = {};
     if (typeof product?.recipeId === 'string') result.recipeId = product.recipeId;
@@ -18,5 +42,5 @@
     return result;
   }
 
-  globalThis.MojBilansProducts = Object.freeze({ productKey, provenance });
+  globalThis.MojBilansProducts = Object.freeze({ productKey, provenance, normalizeBarcode, findOwnBarcode, ownProductUpdate });
 })();

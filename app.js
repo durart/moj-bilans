@@ -41,6 +41,9 @@
   let cameraStream = null;
   let scanLoop = 0;
   let lastDetect = 0;
+  let cameraGeneration = 0;
+  let lookupGeneration = 0;
+  let editingOwnProduct = null;
   let toastTimer;
   let copyTargetMeal = 'breakfast';
   let openEntryId = null;
@@ -105,7 +108,7 @@
   const plainNutrients = n => ({ kcal: number(n?.kcal), protein: number(n?.protein), carbs: number(n?.carbs), fat: number(n?.fat) });
   // Starsze wpisy zachowują swoją strukturę. Nowe mogą przenosić informację
   // o wiarygodności makro razem z wpisem, ulubionymi i kopią JSON.
-  const { productKey, provenance: productProvenance } = globalThis.MojBilansProducts;
+  const { productKey, provenance: productProvenance, normalizeBarcode, findOwnBarcode, ownProductUpdate } = globalThis.MojBilansProducts;
   const niceDate = date => date.toLocaleDateString('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' });
   const normalizedDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d || '') && dateKey(toDate(d)) === d;
   const mealName = id => MEALS.find(m => m.id === id)?.name || 'Posiłek';
@@ -219,13 +222,19 @@
       const product = products[Number(button.dataset.index)];
       if (product) toggleProductFavorite(product);
     }));
+    $$('[data-edit-custom]').forEach(button => button.addEventListener('click', () => {
+      const product = state.custom[Number(button.dataset.editCustom)];
+      if (!product) return;
+      openModal('breakfast');
+      selectProduct(product, { manually: true, editing: product });
+    }));
     $$('[data-product-group]:not([data-product-favorite])').forEach(b => b.addEventListener('click', () => {
       const products = b.dataset.productGroup === 'custom' ? state.custom : state.recent;
       if ($('#modalBackdrop').classList.contains('hidden')) openModal('breakfast');
       selectProduct(products[Number(b.dataset.index)]);
     }));
   }
-  function productRow(p, group, i) { const favorite = state.productFavorites.includes(favoriteProductKey(p)); return `<div class="compact-item"><div><strong>${safeText(p.name)}</strong><small>${nf1.format(p.nutrients?.kcal ?? 0)} kcal / 100 g${p.brand ? ` · ${safeText(p.brand)}` : ''}</small></div><div class="favorite-actions"><button type="button" data-product-favorite data-product-group="${group}" data-index="${i}" aria-pressed="${favorite}" aria-label="${favorite ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}: ${safeText(p.name)}">${favorite ? '★' : '☆'}</button><button type="button" data-product-group="${group}" data-index="${i}">+ Dodaj</button></div></div>`; }
+  function productRow(p, group, i) { const favorite = state.productFavorites.includes(favoriteProductKey(p)); return `<div class="compact-item"><div><strong>${safeText(p.name)}</strong><small>${nf1.format(p.nutrients?.kcal ?? 0)} kcal / 100 g${p.brand ? ` · ${safeText(p.brand)}` : ''}${p.ean ? ` · EAN ${safeText(p.ean)}` : ''}</small></div><div class="favorite-actions">${group === 'custom' ? `<button type="button" data-edit-custom="${i}">Edytuj</button>` : ''}<button type="button" data-product-favorite data-product-group="${group}" data-index="${i}" aria-pressed="${favorite}" aria-label="${favorite ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}: ${safeText(p.name)}">${favorite ? '★' : '☆'}</button><button type="button" data-product-group="${group}" data-index="${i}">+ Dodaj</button></div></div>`; }
   function renderHistory() {
     const stats = window.MojBilansHistory;
     const today = todayKey();
@@ -455,11 +464,13 @@
     if (mode === 'manual') selectProduct({ name: '', nutrients: { kcal: null, protein: null, carbs: null, fat: null }, source: 'Własny' }, { manually: true });
   }
   function closeModal() {
-    stopCamera(); $('#modalBackdrop').classList.add('hidden'); $('#modalBackdrop').setAttribute('aria-hidden', 'true'); document.body.style.overflow = '';
+    lookupGeneration++; stopCamera(); $('#modalBackdrop').classList.add('hidden'); $('#modalBackdrop').setAttribute('aria-hidden', 'true'); document.body.style.overflow = '';
     feedback('');
   }
   function switchMode(mode) {
-    stopCamera(); activeMode = mode;
+    lookupGeneration++; stopCamera(); activeMode = mode;
+    $('#eanCreateOwn').classList.add('hidden');
+    $('#eanResults').replaceChildren();
     $$('.mode-tab').forEach(b => b.classList.toggle('active', b.dataset.mode === mode));
     $$('.mode-pane').forEach(el => el.classList.toggle('hidden', el.id !== `mode-${mode}`));
     feedback('');
@@ -497,12 +508,22 @@
   }
   function selectProduct(product, opts = {}) {
     if (!product) return;
+    lookupGeneration++; stopCamera();
+    editingOwnProduct = opts.editing || null;
+    $('#eanCreateOwn').classList.add('hidden');
     activeProduct = { ...product, nutrients: plainNutrients(product.nutrients) };
     draftPer100 = plainNutrients(activeProduct.nutrients);
     $('#lookupArea').classList.add('hidden'); $('#productForm').classList.remove('hidden');
     $('#modalTitle').textContent = opts.manually ? 'Własny produkt' : 'Dodaj porcję';
     $('#productSource').textContent = opts.manually ? 'Produkt własny' : (product.source || 'Open Food Facts');
     $('#productName').value = activeProduct.name || '';
+    $('#ownBarcodeFields').classList.toggle('hidden', !opts.manually);
+    $('#ownBarcode').value = activeProduct.ean || '';
+    $('#ownBarcode').disabled = !opts.manually;
+    $('#saveOwnOnly').classList.toggle('hidden', !opts.manually);
+    $('#saveOwnProduct').disabled = Boolean(editingOwnProduct);
+    $('#pfsSubmit').classList.toggle('hidden', Boolean(editingOwnProduct));
+    $('#saveOwnOnly').textContent = editingOwnProduct ? 'Zapisz zmiany w bazie' : 'Zapisz w bazie bez dodawania posiłku';
     // Najpierw gramatura z konkretnego ostatniego wpisu, następnie ostatnia
     // zapisana porcja tego produktu. Nowy produkt rozpoczyna od 100 g.
     const initialGrams = Number(opts.initialGrams);
@@ -529,6 +550,7 @@
     // Na telefonie nie otwieramy klawiatury bez prośby użytkownika.
   }
   function backToLookup() {
+    lookupGeneration++; stopCamera();
     $('#productForm').classList.add('hidden'); $('#lookupArea').classList.remove('hidden');
     draftPer100 = null;
     $('#modalTitle').textContent = 'Dodaj produkt';
@@ -593,19 +615,42 @@
     }
     const warning=nutritionWarning(nutrients);
     if(warning && !confirm(`⚠️ Podejrzane dane żywieniowe: ${warning}\n\nCzy mimo to zapisać produkt?`)) return;
-    const p = { name, nutrients, source: activeProduct?.source || 'Własny', brand: activeProduct?.brand || '', ean: activeProduct?.ean || '', ...productProvenance(activeProduct) };
+    const ownOnly = evt.submitter?.id === 'saveOwnOnly' || Boolean(editingOwnProduct);
+    const rawBarcode = $('#ownBarcode').disabled ? activeProduct?.ean || '' : $('#ownBarcode').value;
+    const ean = normalizeBarcode(rawBarcode);
+    if (!$('#ownBarcode').disabled && rawBarcode.trim() && !ean) {
+      feedback('Kod musi zawierać 8–14 cyfr.'); $('#ownBarcode').focus(); return;
+    }
+    const p = { name, nutrients, source: activeProduct?.source || 'Własny', brand: activeProduct?.brand || '', ean: ean || ($('#ownBarcode').disabled ? rawBarcode : ''), ...productProvenance(activeProduct) };
+    const saveOwn = ownOnly || $('#saveOwnProduct').checked;
+    const edit = editingOwnProduct;
+    const editIndex = edit ? state.custom.indexOf(edit) : -1;
+    const update = saveOwn ? ownProductUpdate(state.custom, p, edit) : null;
+    if (update?.error) {
+      feedback({ duplicate: 'Ten kod lub produkt jest już w Moich produktach. Wybierz Edytuj przy zapisanym produkcie.', capacity: 'Osiągnięto limit własnej bazy. Nie usunięto żadnego produktu.', missing: 'Produkt zmienił się. Otwórz go ponownie.', invalid: 'Nieprawidłowy kod kreskowy.' }[update.error]);
+      return;
+    }
     if (!commitMutation(draft => {
-      draft.entries.push({ ...p, id: productId(), date: draft.selectedDate, meal: $('#productMeal').value, grams });
-      draft.portions[productKey(p)] = grams;
-      draft.recent = [p, ...draft.recent.filter(item => (p.ean && item.ean ? item.ean !== p.ean : item.name.toLocaleLowerCase('pl') !== p.name.toLocaleLowerCase('pl')))].slice(0, 25);
-      if ($('#saveOwnProduct').checked) {
-        draft.custom = [p, ...draft.custom.filter(item => item.name.toLocaleLowerCase('pl') !== p.name.toLocaleLowerCase('pl'))].slice(0, 100);
+      if (!ownOnly) {
+        draft.entries.push({ ...p, id: productId(), date: draft.selectedDate, meal: $('#productMeal').value, grams });
+        draft.portions[productKey(p)] = grams;
+        draft.recent = [p, ...draft.recent.filter(item => productKey(item) !== productKey(p))].slice(0, 25);
+      }
+      if (saveOwn) {
+        const previous = editIndex >= 0 ? draft.custom[editIndex] : null;
+        const oldKey = previous && productKey(previous);
+        const nextKey = productKey(p);
+        if (oldKey && oldKey !== nextKey) {
+          if (draft.productFavorites.includes(oldKey) && !draft.productFavorites.includes(nextKey)) draft.productFavorites.push(nextKey);
+          if (draft.portions[nextKey] === undefined && draft.portions[oldKey] !== undefined) draft.portions[nextKey] = draft.portions[oldKey];
+        }
+        draft.custom = update.products;
       }
     })) {
       feedback('Nie udało się zapisać. Produkt nie został dodany; sprawdź pamięć urządzenia i spróbuj ponownie.');
       return;
     }
-    closeModal(); showPage('journal'); toast(`${name} dodano do dziennika`);
+    closeModal(); showPage(ownOnly ? 'products' : 'journal'); toast(ownOnly ? `${name} zapisano w bazie` : `${name} dodano do dziennika`);
   }
   function offToProduct(p) {
     const n = p.nutriments || {};
@@ -641,78 +686,108 @@
       if (!products.length) feedback('Brak wyników — spróbuj innej nazwy albo dodaj własny produkt.');
     } catch (err) { list.innerHTML = ''; feedback('Nie udało się wyszukać. Sprawdź internet lub spróbuj później.'); }
   }
+  function createOwnFromBarcode(raw = '') {
+    selectProduct({ name: '', ean: normalizeBarcode(raw) || '', nutrients: { kcal: null, protein: null, carbs: null, fat: null }, source: 'Własny' }, { manually: true });
+  }
   async function lookupEan(raw) {
-    const ean = String(raw || '').trim().replace(/\s/g, '');
-    if (!/^\d{8,14}$/.test(ean)) { feedback('Kod musi zawierać 8–14 cyfr.'); return; }
+    const ean = normalizeBarcode(raw);
+    if (!ean) { feedback('Kod musi zawierać 8–14 cyfr.'); return; }
+    const request = ++lookupGeneration;
+    const current = () => request === lookupGeneration && activeMode === 'ean' && !$('#modalBackdrop').classList.contains('hidden');
+    const unavailable = message => {
+      if (!current()) return;
+      $('#eanResults').replaceChildren();
+      $('#eanCreateOwn').classList.remove('hidden');
+      feedback(message);
+    };
     $('#eanInput').value = ean;
-    $('#eanResults').innerHTML = '<div class="empty-list">Sprawdzam kod w Open Food Facts…</div>'; feedback('');
+    $('#eanCreateOwn').classList.add('hidden');
+    $('#eanResults').textContent = 'Sprawdzam kod w bazach produktów…'; feedback('');
     stopCamera();
+    const own = findOwnBarcode(state.custom, ean);
+    if (own) { selectProduct(own); return; }
     try {
-      // Najpierw lokalne, zweryfikowane etykiety. Skaner EAN musi działać
-      // również offline, bez zastępowania konkretnej receptury inną z OFF.
       const { searchBasicFoods, normalizeOffProduct } = await import('./wyszukiwarka.mjs');
+      if (!current()) return;
       const local = searchBasicFoods(ean, 5).find(p => p.code === ean);
-      if (local) {
-        $('#eanResults').innerHTML = '';
-        selectProduct({
-          name: local.name, brand: local.brand, ean: local.code,
-          source: local.verification === 'label-photo' ? 'Etykieta opakowania (baza lokalna)' : 'Baza podstawowa',
-          nutrients: {kcal: local.kcal, protein: local.protein, carbs: local.carbs, fat: local.fat},
-          ...productProvenance(local)
-        });
-        return;
-      }
+      const showLocal = item => selectProduct({
+        name: item.name, brand: item.brand, ean: item.code,
+        source: item.source || 'Baza podstawowa',
+        nutrients: { kcal: item.kcal, protein: item.protein, carbs: item.carbs, fat: item.fat },
+        ...productProvenance(item)
+      });
+      if (local) { showLocal(local); return; }
+      try {
+        const { searchExpandedFoodCatalog } = await import('./katalog-produktow.mjs');
+        const cached = (await searchExpandedFoodCatalog(ean, { limit: 1 })).find(p => p.code === ean);
+        if (!current()) return;
+        if (cached) { showLocal(cached); return; }
+      } catch { if (!current()) return; }
       const fields = 'code,product_name,product_name_pl,brands,nutriments,image_front_small_url';
       const data = await jsonFetch(`https://world.openfoodfacts.org/api/v3/product/${encodeURIComponent(ean)}?fields=${fields}`);
-      if (!data.product || !(data.product.product_name || data.product.product_name_pl)) { $('#eanResults').innerHTML = ''; feedback('Nie znalazłem tego produktu. Możesz dodać go ręcznie.'); return; }
-      data.product.code ||= ean;
-      // Normalizacja OFF dostępna z importu powyżej.
-      const checked = normalizeOffProduct(data.product,{allowIncomplete:true});
-      if (!checked || checked.isIncomplete || checked.isUnreliable) {
-        $('#eanResults').innerHTML = '';
-        feedback('Dane spod tego kodu są niepełne albo podejrzane. Sprawdź wartości na etykiecie i wybierz „Własny”, aby wpisać je ręcznie.');
-        return;
+      if (!current()) return;
+      if (!data.product || !(data.product.product_name || data.product.product_name_pl)) {
+        unavailable('Nie znaleziono produktu. Dodaj go z etykiety, zachowując kod.'); return;
       }
-      productResults([data.product], $('#eanResults'));
-      selectProduct({name:checked.name,brand:checked.brand,ean:checked.code,source:checked.source,
-        nutrients:{kcal:checked.kcal,protein:checked.protein,carbs:checked.carbs,fat:checked.fat},
-        ...productProvenance(checked)});
-    } catch { $('#eanResults').innerHTML = ''; feedback('Nie udało się pobrać produktu. Sprawdź połączenie lub spróbuj później.'); }
+      data.product.code ||= ean;
+      const checked = normalizeOffProduct(data.product, { allowIncomplete: true });
+      if (!checked || checked.code !== ean || checked.isIncomplete || checked.isUnreliable) {
+        unavailable('Dane spod tego kodu są niepełne albo podejrzane. Dodaj wartości z etykiety.'); return;
+      }
+      showLocal(checked);
+    } catch { unavailable('Nie udało się sprawdzić produktu online. Możesz dodać go z etykiety.'); }
   }
-  async function startCamera() {
+  async function startCamera(manual = false) {
+    stopCamera();
+    const generation = cameraGeneration;
+    const current = () => generation === cameraGeneration;
     feedback('');
     if (!('BarcodeDetector' in window)) { feedback('Ta przeglądarka nie obsługuje skanera kodów. Wpisz EAN ręcznie.'); return; }
     if (!navigator.mediaDevices?.getUserMedia) { feedback('Dostęp do aparatu wymaga HTTPS i zgody użytkownika.'); return; }
     try {
       const supports = await BarcodeDetector.getSupportedFormats();
+      if (!current()) return;
       const formats = ['ean_13', 'ean_8', 'upc_a', 'upc_e'].filter(f => supports.includes(f));
       if (!formats.length) { feedback('Skanowanie EAN nie jest dostępne. Wpisz kod ręcznie.'); return; }
       const detector = new BarcodeDetector({ formats });
-      stopCamera();
-      cameraStream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' }, width: { ideal: 1280 } }, audio: false });
-      const video = $('#cameraVideo'); video.srcObject = cameraStream; await video.play();
+      const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: { ideal: 'environment' }, width: { ideal: 1280 } }, audio: false });
+      if (!current()) { stream.getTracks().forEach(track => track.stop()); return; }
+      cameraStream = stream;
+      if (manual) $('#ownCameraSlot').append($('#cameraWrap'));
+      const video = $('#cameraVideo'); video.srcObject = stream; await video.play();
+      if (!current()) return;
       $('#cameraWrap').classList.remove('hidden');
+      lastDetect = 0;
       const tick = async timestamp => {
-        if (!cameraStream) return;
+        if (!current()) return;
         if (timestamp - lastDetect > 400 && video.readyState >= 2) {
           lastDetect = timestamp;
           try {
             const detected = await detector.detect(video);
-            if (!cameraStream) return;
-            const code = detected.find(d => /^\d{8,14}$/.test(d.rawValue));
-            if (code) { stopCamera(); await lookupEan(code.rawValue); return; }
-          } catch { /* wznów skanowanie */ }
+            if (!current()) return;
+            const code = detected.map(d => normalizeBarcode(d.rawValue)).find(Boolean);
+            if (code) {
+              stopCamera();
+              if (manual) { $('#ownBarcode').value = code; feedback('Kod zeskanowany. Uzupełnij lub sprawdź dane produktu.'); }
+              else await lookupEan(code);
+              return;
+            }
+          } catch { /* Continue scanning the current frame stream. */ }
         }
-        if (cameraStream) scanLoop = requestAnimationFrame(tick);
+        if (current()) scanLoop = requestAnimationFrame(tick);
       };
       scanLoop = requestAnimationFrame(tick);
-    } catch (err) { stopCamera(); feedback('Nie udało się uruchomić aparatu. Sprawdź uprawnienia lub wpisz EAN ręcznie.'); }
+    } catch {
+      if (current()) { stopCamera(); feedback('Nie udało się uruchomić aparatu. Sprawdź uprawnienia lub wpisz EAN ręcznie.'); }
+    }
   }
   function stopCamera() {
+    cameraGeneration++;
     cancelAnimationFrame(scanLoop); scanLoop = 0;
     if (cameraStream) { for (const track of cameraStream.getTracks()) track.stop(); cameraStream = null; }
     $('#cameraVideo').srcObject = null;
     $('#cameraWrap').classList.add('hidden');
+    $('#eanCameraSlot').append($('#cameraWrap'));
   }
   function onSaveGoals(event) {
     event.preventDefault(); const next = {};
@@ -1533,7 +1608,9 @@
       $('#foodSearchStatus').textContent = 'Baza podstawowa jest chwilowo niedostępna. Działa wyszukiwanie Open Food Facts.';
     });
     $('#eanForm').addEventListener('submit', e => { e.preventDefault(); lookupEan($('#eanInput').value); });
-    $('#scanButton').addEventListener('click', startCamera);
+    $('#scanButton').addEventListener('click', () => startCamera());
+    $('#ownScanButton').addEventListener('click', () => startCamera(true));
+    $('#eanCreateOwn').addEventListener('click', () => createOwnFromBarcode($('#eanInput').value));
     $('#stopScan').addEventListener('click', stopCamera);
     $('#productForm').addEventListener('submit', onAddProduct);
     $('#backToLookup').addEventListener('click', backToLookup);
