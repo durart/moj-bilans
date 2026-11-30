@@ -30,7 +30,7 @@ function detail(id){
   byId('recipeBookName').textContent=r.name;
   byId('recipeBookMeta').textContent=categories[r.category]+' · '+r.minutes+' min · '+levels[r.difficulty];
   const host=byId('recipeBookPhotoStatus');host.replaceChildren();
-  const image=photoNode(r);if(image)host.append(image,el('small','Fot.: '+r.photo.author+' · '+r.photo.license+' · '+r.photo.source+' · '+r.photo.licenseUrl+' · '+r.photo.changes));
+  const image=photoNode(r);if(image)host.append(image,el('small','Zdjęcie poglądowe. Fot.: '+r.photo.author+' · '+r.photo.license+' · '+r.photo.source+' · '+r.photo.licenseUrl+' · '+r.photo.changes));
   else host.textContent='Zdjęcie w przygotowaniu — katalog roboczy.';
   byId('recipeBookStatus').textContent='';
   byId('recipeBookServings').value='1';

@@ -1,4 +1,4 @@
-// Original draft recipes, not a released or rights-reviewed photo catalog.
+// Original draft recipes; editorial review pending. Photo rights recorded individually.
 export const RECIPE_DRAFTS = [
   {
     "id": "banana-oats",
@@ -26,7 +26,16 @@ export const RECIPE_DRAFTS = [
       "Płatki zalej mlekiem i gotuj 5–7 minut, mieszając.",
       "Pokrój banana i dodaj do owsianki."
     ],
-    "photo": null,
+    "photo": {
+      "path": "assets/recipes/banana-oats.webp",
+      "author": "Shisma",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Banana_oatmeal.jpg",
+      "changes": "Zmniejszenie rozdzielczości i konwersja do WebP; zdjęcie poglądowe potrawy, nie konkretnej porcji.",
+      "sha256": "df95b009a27fcd081bf6aaa0461fccc4ae15e548cf70834b1360c712a319fc0e",
+      "review": "verified"
+    },
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -905,7 +914,16 @@ export const RECIPE_DRAFTS = [
       "Pokrój pomidory i mozzarellę w plastry.",
       "Ułóż naprzemiennie, polej oliwą i podaj z chlebem."
     ],
-    "photo": null,
+    "photo": {
+      "path": "assets/recipes/caprese.webp",
+      "author": "Popo le Chien",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Caprese_Salad.jpg",
+      "changes": "Zmniejszenie rozdzielczości i konwersja do WebP; zdjęcie poglądowe potrawy, nie konkretnej porcji.",
+      "sha256": "64a2bbcfbe6c5183de8255c231b8bf2897a64fcaf2d94a5f5ec1da44e5d61aef",
+      "review": "verified"
+    },
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",

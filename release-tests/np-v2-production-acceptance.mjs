@@ -38,7 +38,7 @@ try{
   const manifest=await page.evaluate(async()=>await (await fetch(document.querySelector('link[rel=manifest]').href)).json());
   assert.equal(manifest.id,'./');assert.equal(manifest.start_url,'./');assert.equal(manifest.scope,'./');
   assert.equal(await page.locator('.np-env-banner').count(),0);
-  assert.equal(await page.locator('.bottom-nav .nav-item').count(),5);
+  assert.deepEqual(await page.locator('.bottom-nav .nav-item').evaluateAll(nodes=>nodes.map(n=>n.dataset.page)),['journal','products','recipes','history','weight','settings']);
  });
  await verify('Existing saved meal, goals, weights and measurements display',async()=>{
   assert.equal(await page.locator('#npFoodCount').innerText(),'1');

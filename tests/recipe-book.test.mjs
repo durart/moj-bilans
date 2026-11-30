@@ -33,7 +33,7 @@ const cases=[
 ['portion arbitrary fraction rejected',()=>assert.equal(portion(r,0.75),null)],
 ['nutrition reuses existing calculation',()=>assert.deepEqual(portion(r,1).nutrients,globalThis.MojBilansRecipesDomain.nutrientsPer100(r))],
 ['all macros finite',()=>assert.ok(catalog.every(x=>Object.values(portion(x,1).totals).every(Number.isFinite)))],
-['no fake images',()=>assert.ok(catalog.every(x=>x.photo===null))],
+['only actual reviewed image metadata',()=>assert.equal(catalog.filter(x=>validPhoto(x.photo,x.id)).length,2)],
 ['remote image rejected',()=>assert.equal(validPhoto({path:'https://example.com/a.webp'},r.id),false)],
 ['traversal rejected',()=>assert.equal(validPhoto({path:'assets/recipes/../a.webp'},r.id),false)],
 ['unreviewed photo rejected',()=>assert.equal(resolveRecipe({...recipe,photo:{path:'assets/recipes/'+r.id+'.webp'}}),null)],
