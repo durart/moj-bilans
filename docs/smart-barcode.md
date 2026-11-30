@@ -2,7 +2,7 @@
 
 ## Design
 
-Reuse the existing EAN field and scoped diary repository. Lookup order: own products, packaged local catalog, downloaded local catalog, OFF. On missing or unavailable online data, offer a manual form with the code retained. Manual scan uses the existing camera with a cancellable session. No private product data is sent to OFF. The barcode remains a string, including leading zeroes. The existing accepted 8–14 digit format is retained; no new checksum requirement is imposed on legacy codes.
+Reuse the existing EAN field and scoped diary repository. Lookup order: own products, packaged local catalog, downloaded local catalog, OFF. On missing or unavailable online data, offer a manual form with the code retained. Manual scan uses the existing camera with a cancellable session. Only the unresolved barcode may be sent to OFF for lookup; no private product names, nutrients or diary records are sent. Starting a new scan invalidates any earlier lookup. The barcode remains a string, including leading zeroes. The existing accepted 8–14 digit format is retained; no new checksum requirement is imposed on legacy codes.
 
 Own products can be saved without adding a meal or edited from the product list. Exact code collisions are blocked; distinct codes with the same name are retained. The capacity follows the existing backup limit of 5000 and never evicts older products. Existing duplicate codes are preserved on restore and flagged on lookup for manual resolution. History is not rewritten. Existing favorite and portion associations are copied when a code is assigned or changed.
 

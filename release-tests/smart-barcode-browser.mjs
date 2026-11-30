@@ -24,8 +24,11 @@ try {
   browser = await chromium.launch({ headless: true, executablePath: process.env.CHROMIUM_PATH || undefined });
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, acceptDownloads: true, serviceWorkers: 'allow' });
   let networkCalls = 0;
-  await context.route('https://world.openfoodfacts.org/**', route => {
+  let holdLookup = null;
+  let markLookupStarted = null;
+  await context.route('https://world.openfoodfacts.org/**', async route => {
     networkCalls++;
+    if (holdLookup) { markLookupStarted?.(); await holdLookup; }
     return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ status: 0 }) });
   });
   const page = await context.newPage();
@@ -81,6 +84,7 @@ try {
     await page.locator('#eanForm button[type="submit"]').click();
   };
   await ownForm();
+  assert.equal(await page.locator('#modalTitle').innerText(), 'Własny produkt');
   await page.locator('#ownScanButton').click();
   await page.waitForFunction(value => document.querySelector('#ownBarcode').value === value, code);
   assert.ok(await page.evaluate(() => window.testCameraStream.getTracks().every(t => t.readyState === 'ended')));
@@ -116,6 +120,22 @@ try {
   assert.equal((await stored()).entries[0].ean, code);
   await context.setOffline(false);
   console.log('PASS own EAN offline after reload and diary add');
+  // A stale network response must not supersede a newer camera session.
+  let releaseLookup;
+  holdLookup = new Promise(resolve => { releaseLookup = resolve; });
+  const lookupStarted = new Promise(resolve => { markLookupStarted = resolve; });
+  await lookup(unknown);
+  await lookupStarted;
+  await page.locator('#scanButton').click();
+  await page.waitForFunction(value => document.querySelector('#productName').value === value && !document.querySelector('#productForm').classList.contains('hidden'), 'Test variant');
+  releaseLookup();
+  holdLookup = null;
+  markLookupStarted = null;
+  await sleep(200);
+  assert.equal(await page.locator('#productName').inputValue(), 'Test variant');
+  assert.equal(await page.locator('#eanCreateOwn').isVisible(), false);
+  await page.locator('#modalClose').click();
+  console.log('PASS newer scan supersedes delayed online lookup');
   await lookup(unknown);
   await page.locator('#eanCreateOwn').click();
   assert.equal(await page.locator('#ownBarcode').inputValue(), unknown);

@@ -456,8 +456,8 @@
     $('#searchResults').innerHTML = ''; $('#eanResults').innerHTML = '';
     $('#recentTargetMeal').value = currentMeal;
     $('#productMeal').value = currentMeal;
-    feedback(''); switchMode(mode);
     $('#modalTitle').textContent = 'Dodaj produkt';
+    feedback(''); switchMode(mode);
     updatePfsContext();
     $('#modalBackdrop').classList.remove('hidden'); $('#modalBackdrop').setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
@@ -705,7 +705,7 @@
     stopCamera();
     const own = findOwnBarcode(state.custom, ean);
     if (own) { selectProduct(own); return; }
-    if (state.custom.filter(product => normalizeBarcode(product.ean) === ean).length > 1) {
+    if (state.custom.filter(product => normalizeBarcode(product?.ean) === ean).length > 1) {
       $('#eanResults').replaceChildren();
       feedback('Kilka własnych produktów ma ten sam kod. Użyj Edytuj w Moich produktach, aby poprawić kody.'); return;
     }
@@ -741,6 +741,11 @@
     } catch { unavailable('Nie udało się sprawdzić produktu online. Możesz dodać go z etykiety.'); }
   }
   async function startCamera(manual = false) {
+    lookupGeneration++;
+    if (!manual) {
+      $('#eanCreateOwn').classList.add('hidden');
+      $('#eanResults').replaceChildren();
+    }
     stopCamera();
     const generation = cameraGeneration;
     const current = () => generation === cameraGeneration;
