@@ -67,3 +67,7 @@ fresh.close(); isolated.close();
 const unsupported = createWriteGuard(storage, productionKey, storage.getItem(productionKey), undefined);
 unsupported.acquire(); assert.throws(() => unsupported.write(initial), /blokady/);
 console.log('PASS exclusive writer, stale writer, unsupported locks, independent staging and legacy external change');
+
+const denied = createWriteGuard(storage, productionKey, storage.getItem(productionKey), {request:()=>Promise.reject(Error('denied'))});
+denied.acquire(); await tick(); assert.ok(!denied.isWriter()); assert.throws(()=>denied.write(initial),/blokady/);
+console.log('PASS rejected Web Locks request fails closed');

@@ -37,6 +37,7 @@ try {
     await water(b);assert.equal(await read(a),initial);
     await water(a);const changed=await read(a);
     assert.equal(JSON.parse(changed).water.length,1);
+    await b.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('Dane zmieniono w innym oknie'));
     await water(b);assert.equal(await read(a),changed);
   });
   await check('DI-03 independent preview writer and storage',async()=>{
@@ -49,6 +50,15 @@ try {
   await check('DI-04 writer handover after reload retains changes',async()=>{
     await a.close();await b.reload();await writable(b);await water(b);
     assert.equal(JSON.parse(await read(b)).water.length,2);
+  });
+  await check('B14 two mutations in one tab and page lifecycle',async()=>{
+    const initial=JSON.parse(await read(b)).water.length;
+    await b.evaluate(()=>{const button=document.querySelector('[data-water="250"]');button.click();button.click();});
+    assert.equal(JSON.parse(await read(b)).water.length,initial+2);
+    await b.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pagehide',{persisted:true})));
+    const raw=await read(b);await water(b);assert.equal(await read(b),raw);
+    await b.evaluate(()=>window.dispatchEvent(new PageTransitionEvent('pageshow',{persisted:true})));
+    await writable(b);await water(b);assert.equal(JSON.parse(await read(b)).water.length,initial+3);
   });
   await check('DI-05 unsupported lock API is read-only',async()=>{
     const unsupported=await browser.newContext({serviceWorkers:'block'});
@@ -104,6 +114,60 @@ try {
     assert.equal(await read(b),original);
     await b.evaluate(()=>Storage.prototype.setItem=window.originalSet);
   });
+  await check('B15 normal mutation and parallel import are blocked while restore is pending',async()=>{
+    const payload=await backup(), originalWater=payload.water;
+    await b.evaluate(alternate=>{
+      window.originalConfirm=window.confirm;
+      window.confirm=()=>{
+        queueMicrotask(()=>{
+          document.querySelector('[data-water="250"]').click();
+          const input=document.querySelector('#importData');
+          const dt=new DataTransfer();
+          dt.items.add(new File([JSON.stringify(alternate)],'parallel.json',{type:'application/json'}));
+          input.files=dt.files;input.dispatchEvent(new Event('change'));
+        });
+        window.confirm=window.originalConfirm;return true;
+      };
+    },{...payload,goals:{...payload.goals,kcal:1990}});
+    await b.locator('#importData').setInputFiles(file({...payload,goals:{...payload.goals,kcal:2040}}));
+    await b.waitForFunction(k=>JSON.parse(localStorage.getItem(k)).goals.kcal===2040,prodKey);
+    await b.waitForFunction(()=>document.querySelector('#importData').value==='');
+    assert.deepEqual(JSON.parse(await read(b)).water,originalWater);
+    assert.equal(JSON.parse(await read(b)).goals.kcal,2040);
+  });
+  await check('B16 daily rotation preserves all pre-restore checkpoints',async()=>{
+    const checkpointIds=await b.evaluate(()=>new Promise((resolve,reject)=>{
+      const req=indexedDB.open('moj-bilans-kopie-lokalne-v1',1);req.onerror=()=>reject(req.error);req.onsuccess=()=>{
+        const db=req.result;const tx=db.transaction('copies','readwrite');const store=tx.objectStore('copies');const q=store.getAll();let ids=[];
+        q.onsuccess=()=>{ids=q.result.filter(x=>x.kind==='before-restore').map(x=>x.id);const point=q.result.find(x=>x.kind==='before-restore');
+          if(!point){tx.abort();return;}
+          for(let i=0;i<31;i++){const id='2000-01-'+String(i+1).padStart(2,'0');store.put({id,name:id+'.json',savedAt:id+'T12:00:00.000Z',bytes:point.bytes,json:point.json});}
+        };
+        tx.oncomplete=()=>{db.close();resolve(ids);};tx.onabort=()=>{db.close();reject(tx.error||Error('Cannot seed daily copies'));};tx.onerror=()=>{db.close();reject(tx.error);};
+      };
+    }));
+    assert.ok(checkpointIds.length>=2);assert.equal(new Set(checkpointIds).size,checkpointIds.length);
+    await b.locator('.nav-item[data-page="journal"]').click();await water(b);
+    await b.waitForFunction(ids=>new Promise(resolve=>{
+      const req=indexedDB.open('moj-bilans-kopie-lokalne-v1',1);req.onsuccess=()=>{
+        const db=req.result,q=db.transaction('copies').objectStore('copies').getAll();
+        q.onsuccess=()=>{const rows=q.result;resolve(rows.filter(x=>x.kind!=='before-restore').length===30&&ids.every(id=>rows.some(x=>x.id===id)));db.close();};
+      };
+    }),checkpointIds);
+    await settings(b);
+  });
+  await check('B17 untrusted imported text remains inert and prototype keys are rejected',async()=>{
+    const payload=await backup(), name='<img src=x onerror=window.__attackExecuted=1>';
+    await importFile({...payload,custom:[{name,nutrients:{kcal:100,protein:1,carbs:2,fat:3}}]});
+    await b.locator('.nav-item[data-page="products"]').click();
+    assert.ok((await b.locator('#customProductsList').innerText()).includes(name));
+    assert.equal(await b.locator('#customProductsList img').count(),0);
+    assert.equal(await b.evaluate(()=>window.__attackExecuted),undefined);
+    await settings(b);
+    const original=await read(b);
+    await importFile({...await backup(),portions:JSON.parse('{"__proto__":1}')});
+    assert.equal(await read(b),original);
+  });
   await check('DI-10 normal export is validated and preserves diary collections',async()=>{
     const event=b.waitForEvent('download');await b.locator('#exportData').click();const d=await event;
     const {readFile}=await import('node:fs/promises');const exported=JSON.parse(await readFile(await d.path(),'utf8'));
@@ -114,10 +178,22 @@ try {
     await context.setOffline(true);await b.goto(base+'?offline=1');await writable(b);
     const before=JSON.parse(await read(b)).water.length;await water(b);
     assert.equal(JSON.parse(await read(b)).water.length,before+1);
-    await context.setOffline(false);
+    await settings(b);
+    const payload=await backup();await importFile({...payload,goals:{...payload.goals,kcal:2060}});
+    assert.equal(JSON.parse(await read(b)).goals.kcal,2060);
+    await context.setOffline(false);await b.locator('.nav-item[data-page="journal"]').click();
   });
-  await check('DI-12 uncoordinated legacy write is detected before subsequent mutation',async()=>{
-    const changed=await b.evaluate(k=>{const s=JSON.parse(localStorage.getItem(k));s.goals.kcal=2100;const raw=JSON.stringify(s);localStorage.setItem(k,raw);return raw;},prodKey);
+  await check('DI-12 legacy external change during restore cannot be overwritten',async()=>{
+    await settings(b);const payload=await backup();
+    const changed=await b.evaluate(k=>{
+      const s=JSON.parse(localStorage.getItem(k));s.goals.kcal=2100;const raw=JSON.stringify(s);
+      window.originalConfirm=window.confirm;window.confirm=()=>{localStorage.setItem(k,raw);window.confirm=window.originalConfirm;return true;};return raw;
+    },prodKey);
+    await importFile({...payload,goals:{...payload.goals,kcal:1800}});
+    assert.equal(await read(b),changed);
+    await b.locator('#exportData').click();
+    assert.match(await b.locator('#downloadStatus').innerText(),/innym oknie/);
+    await b.locator('.nav-item[data-page="journal"]').click();
     await water(b);assert.equal(await read(b),changed);assert.match(await b.locator('#np21SaveStatus').innerText(),/innym oknie/);
   });
   await check('DI-13 corrupt stored bytes are downloadable without mutation',async()=>{
@@ -129,6 +205,23 @@ try {
     const {readFile}=await import('node:fs/promises');
     assert.equal(await readFile(await d.path(),'utf8'),'{"entries":[null]}');
     assert.equal(await read(p),'{"entries":[null]}');await rescue.close();
+  });
+  await check('B18 large valid diary round-trip preserves 10000 records',async()=>{
+    const large=await browser.newContext({serviceWorkers:'block',acceptDownloads:true});
+    await large.addInitScript(fixture=>{
+      const key='moj-bilans-v1';if(localStorage.getItem(key))return;
+      const entries=Array.from({length:10000},(_,i)=>({...fixture.entries[0],id:'large-'+i,date:new Date(Date.UTC(2020,0,1)+Math.floor(i/10)*86400000).toISOString().slice(0,10)}));
+      localStorage.setItem(key,JSON.stringify({...fixture,entries}));
+    },fixture);
+    const p=await large.newPage();p.on('dialog',d=>d.accept());await p.goto(base);await writable(p);
+    await water(p);assert.equal(JSON.parse(await read(p)).entries.length,10000);
+    await settings(p);const event=p.waitForEvent('download');await p.locator('#exportData').click();
+    const d=await event,{readFile}=await import('node:fs/promises');const exported=JSON.parse(await readFile(await d.path(),'utf8'));
+    assert.equal(exported.entries.length,10000);assert.equal(new Set(exported.entries.map(x=>x.id)).size,10000);
+    await p.locator('#importData').setInputFiles(file(exported));
+    await p.waitForFunction(()=>document.querySelector('#importData').value==='');
+    const restored=JSON.parse(await read(p));assert.deepEqual(restored.entries.map(x=>x.id),exported.entries.map(x=>x.id));
+    assert.equal(restored.water.length,1);await large.close();
   });
   assert.deepEqual(errors,[]);
   console.log(passed+' data integrity browser scenarios passed');

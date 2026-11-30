@@ -28,3 +28,5 @@ Run npm test, full existing browser regression, new data-integrity browser scena
 Storage health uses UTF-8 byte size of the persisted diary and writer status, not a purported localStorage quota. Exports compare exact baseline before generating a regular backup, including in read-only tabs. Daily backup rechecks writer and raw data after opening IndexedDB. Legacy 3.2.0 does not understand protected checkpoint retention; export critical checkpoints outside the browser before rollback.
 
 Browser rollback rehearsal serves the exact 3.2.0 Git archive with a fresh rollback cache revision on the local test origin, after writing data in 3.2.1. It must prove version, raw diary retention, offline restart and subsequent write in 3.2.0. It is not a live production rollback.
+
+Additional regression covers 10,000 synthetic diary entries, hostile imported text and prototype keys, offline import, stale export, parallel restore attempts, and retention of pre-restore checkpoints during daily rotation. The matrix maps each scenario to its intended evidence; actual BFCache and close-during-checkpoint are not directly measured by simulated page lifecycle tests.
