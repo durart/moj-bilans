@@ -6,13 +6,15 @@ import '../domain/energy-balance.js';
 import '../backup-validation.js';
 const recipe=RECIPE_DRAFTS[0],r=catalog[0];
 const cases=[
-['30 real drafts resolve',()=>assert.equal(catalog.length,30)],
-['unique stable IDs',()=>assert.equal(new Set(catalog.map(x=>x.id)).size,30)],
-['breakfast count',()=>assert.equal(filterRecipes({category:'breakfast'}).length,10)],
+['every draft resolves without loss',()=>assert.deepEqual(catalog.map(x=>x.id).sort(),RECIPE_DRAFTS.map(x=>x.id).sort())],
+['unique catalog titles',()=>assert.equal(new Set(RECIPE_DRAFTS.map(x=>x.name.trim().toLowerCase())).size,RECIPE_DRAFTS.length)],
+['120 real drafts resolve',()=>assert.equal(catalog.length,120)],
+['unique stable IDs',()=>assert.equal(new Set(catalog.map(x=>x.id)).size,catalog.length)],
+['breakfast count',()=>assert.equal(filterRecipes({category:'breakfast'}).length,100)],
 ['lunch count',()=>assert.equal(filterRecipes({category:'lunch'}).length,12)],
 ['dinner count',()=>assert.equal(filterRecipes({category:'dinner'}).length,8)],
-['easy count',()=>assert.equal(filterRecipes({difficulty:'easy'}).length,25)],
-['medium count',()=>assert.equal(filterRecipes({difficulty:'medium'}).length,5)],
+['easy count',()=>assert.equal(filterRecipes({difficulty:'easy'}).length,114)],
+['medium count',()=>assert.equal(filterRecipes({difficulty:'medium'}).length,6)],
 ['inclusive 10 minute boundary',()=>assert.ok(filterRecipes({minutes:10}).includes(r))],
 ['AND filters',()=>assert.ok(filterRecipes({category:'dinner',minutes:15,difficulty:'easy'}).every(x=>x.category==='dinner'&&x.minutes<=15&&x.difficulty==='easy'))],
 ['invalid category',()=>assert.deepEqual(filterRecipes({category:'snack'}),[])],
