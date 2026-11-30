@@ -65,6 +65,8 @@
   let entryPreviousFocus = null;
   let transferMode = 'copy';
   let autoBackupTimer = null;
+  let restoreInProgress = false;
+  let backupQueue = Promise.resolve();
   let historyPeriod = '14d';
   let historyVisible = 40;
   let historyCustomFrom = '';
@@ -102,6 +104,7 @@
   // Zmiany są przygotowane na kopii stanu, zanim nastąpi zapis.
   // Nieudany zapis nie może udawać sukcesu ani zmieniać danych w pamięci aplikacji.
   function commitMutation(change) {
+    if (restoreInProgress) { toast('Trwa przywracanie danych. Poczekaj na zakończenie operacji.'); return false; }
     if (storageFault) return save();
     const previous = state;
     let draft;
@@ -897,7 +900,11 @@
       setDownloadStatus(`Nie udało się zapisać kopii przez systemowy wybór folderu: ${error?.message || 'nieznany błąd'}. Możesz pobrać JSON na telefon.`, true);
     }
   }
-  function restorePayload(payload) {
+  async function restorePayload(payload) {
+    if (restoreInProgress) throw Error('Przywracanie już trwa.');
+    restoreInProgress = true;
+    try {
+      const expectedRaw = writeGuard.assertCurrent();
        if (storageFault) throw Error('Dziennik jest nieczytelny. Przywracanie zablokowane, aby nie nadpisać oryginalnej pamięci.');
       window.MojBilansBackup.serialize(payload);
       if (payload.app !== 'MojBilans' || !Array.isArray(payload.entries) || !Array.isArray(payload.custom) || !Array.isArray(payload.recent)) throw Error('To nie jest prawidłowy plik Mój Bilans.');
@@ -917,7 +924,7 @@
       }
       const entries = payload.entries.filter(e => validProduct(e) && /^\d{4}-\d{2}-\d{2}$/.test(e.date) && mealValid(e.meal) && isNumber(e.grams) && number(e.grams) > 0 && number(e.grams) <= 100000).map(e => ({ id: e.id || productId(), name: e.name, date: e.date, meal: e.meal, grams: number(e.grams), nutrients: plainNutrients(e.nutrients), source: String(e.source || 'Import').slice(0, 50), brand: String(e.brand || '').slice(0, 100), ean: String(e.ean || '').slice(0, 14), ...productProvenance(e) }));
       const products = arr => arr.filter(validProduct).map(p => ({ name: p.name, brand: String(p.brand || '').slice(0, 100), source: String(p.source || 'Import').slice(0, 50), ean: String(p.ean || '').slice(0, 14), nutrients: plainNutrients(p.nutrients), ...productProvenance(p) }));
-      if (!confirm('Przywrócenie zastąpi bieżące dane na telefonie. Przedtem zalecamy eksport lokalnej kopii JSON. Kontynuować?')) return false;
+
       const goals = {};
       for (const key of ['kcal', 'protein', 'carbs', 'fat', 'water']) { const val = number(payload.goals?.[key]); goals[key] = val !== null && val >= (key === 'water' ? 100 : 1) && val <= (key === 'kcal' || key === 'water' ? 10000 : 1000) ? Math.round(val) : DEFAULT_GOALS[key]; }
       const favs = Array.isArray(payload.favorites) ? payload.favorites.slice(0, 300) : [];
@@ -937,16 +944,25 @@
       if (payload.portions && typeof payload.portions === 'object' && !Array.isArray(payload.portions)) for (const [k, v] of Object.entries(payload.portions).slice(0, 5000)) { if (k.length <= 240 && isNumber(v) && number(v) > 0 && number(v) <= 100000 && !['__proto__','constructor','prototype'].includes(k)) Object.defineProperty(portions, k, { value: Number(v), enumerable: true, writable: true, configurable: true }); }
       const target = number(payload.weightGoal);
       const previous = state;
-      state = { ...state, energyExpenditure: payload.energyExpenditure ?? state.energyExpenditure ?? [], goals, entries, custom: products(payload.custom), recent: products(payload.recent), favorites, recipes: validateRecipes(payload.recipes), productFavorites: Array.isArray(payload.productFavorites) ? payload.productFavorites.filter(x => typeof x === 'string' && x.length <= 220).slice(0, 500) : [], weights, water, measurements, portions, weightGoal: target !== null && target >= 20 && target <= 400 ? target : 90 };
+      const restored = { ...state, energyExpenditure: payload.energyExpenditure ?? state.energyExpenditure ?? [], goals, entries, custom: products(payload.custom), recent: products(payload.recent), favorites, recipes: validateRecipes(payload.recipes), productFavorites: Array.isArray(payload.productFavorites) ? payload.productFavorites.filter(x => typeof x === 'string' && x.length <= 220).slice(0, 500) : [], weights, water, measurements, portions, weightGoal: target !== null && target >= 20 && target <= 400 ? target : 90 };
+      globalThis.MojBilansBackup.serialize(globalThis.MojBilansDiaryFormat.snapshot(restored));
+      const comparison = 'Bieżące / importowane: posiłki ' + previous.entries.length + ' / ' + restored.entries.length +
+        ', produkty ' + previous.custom.length + ' / ' + restored.custom.length +
+        ', przepisy ' + previous.recipes.length + ' / ' + restored.recipes.length + '.';
+      if (!confirm('Przywrócenie zastąpi bieżące dane na telefonie. ' + comparison + ' Zostanie utworzony osobny punkt bezpieczeństwa. Kontynuować?')) return false;
+      await createRestoreCheckpoint(expectedRaw);
+      if (writeGuard.assertCurrent() !== expectedRaw) throw Error('Dane zmieniły się podczas przygotowania kopii. Nie przywrócono.');
+      state = restored;
       if (!save()) { state = previous; return false; }
       renderAll(); window.dispatchEvent(new Event('moj-bilans:restored')); toast(`Przywrócono ${entries.length} wpisów`);
       return true;
+    } finally { restoreInProgress = false; }
   }
   async function importData(event) {
     const file = event.target.files?.[0]; if (!file) return;
     try {
       if (file.size > globalThis.MojBilansBackup.MAX_BYTES) throw Error('Za duży plik (maks. 5 MB).');
-      restorePayload(JSON.parse(await file.text()));
+      await restorePayload(JSON.parse(await file.text()));
     } catch (err) { toast(`Błąd importu: ${err.message}`); }
     finally { event.target.value = ''; }
   }
@@ -1430,11 +1446,35 @@
   }
   function queueAutomaticLocalCopy() {
     clearTimeout(autoBackupTimer);
-    autoBackupTimer = setTimeout(() => { saveAutomaticLocalCopy(); }, 1500);
+    autoBackupTimer = setTimeout(() => {
+      backupQueue = backupQueue.then(() => saveAutomaticLocalCopy()).catch(() => {});
+    }, 1500);
+  }
+  // Checkpoints are separate from rotating daily copies and keep the exact pre-import bytes.
+  async function createRestoreCheckpoint(expectedRaw) {
+    await backupQueue;
+    if (writeGuard.assertCurrent() !== expectedRaw) throw Error('Dane zmieniono przed utworzeniem punktu bezpieczeństwa.');
+    const json = globalThis.MojBilansBackup.serialize(snapshot());
+    const now = new Date();
+    const id = 'before-restore-' + productId();
+    const record = { id, kind: 'before-restore', name: 'moj-bilans-przed-importem-' + id + '.json',
+      savedAt: now.toISOString(), bytes: new Blob([json]).size, json, originalRaw: expectedRaw };
+    const db = await openLocalBackupDb();
+    try {
+      await dbOperation(db, 'readwrite', store => store.add(record));
+      const readback = await dbOperation(db, 'readonly', store => store.get(id));
+      if (!readback || readback.json !== json || readback.bytes !== record.bytes || readback.originalRaw !== expectedRaw)
+        throw Error('Nie potwierdzono punktu bezpieczeństwa. Import zablokowany.');
+      globalThis.MojBilansBackup.serialize(JSON.parse(readback.json));
+    } finally { db.close(); }
+    backupHealth('Zweryfikowano osobny punkt przed przywróceniem.');
+    return record;
   }
   async function saveAutomaticLocalCopy() {
     try {
-      const payload = JSON.stringify(snapshot());
+      if (storageFault || restoreInProgress || !writeGuard.isWriter()) return;
+      writeGuard.assertCurrent();
+      const payload = globalThis.MojBilansBackup.serialize(snapshot());
       const now = new Date();
       const record = {
         id: todayKey(), name: `moj-bilans-${todayKey()}.json`,
@@ -1450,7 +1490,7 @@
         // Zachowaj maksymalnie 30 ostatnich dni; nie usuwamy innych danych aplikacji.
         const rows = (await dbOperation(db, 'readonly', store => store.getAll()))
           .sort((a,b) => String(b.savedAt).localeCompare(String(a.savedAt)));
-        const old = rows.slice(30);
+        const old = rows.filter(row => row.kind !== 'before-restore').slice(30);
         for (const row of old) await dbOperation(db, 'readwrite', store => store.delete(row.id));
       } finally { db.close(); }
       localBackupStatus(`Automatyczny punkt przywracania na tym urządzeniu zapisany: ${formatTime(record.savedAt)} (${sizeLabel(record.bytes)}). Jest w pamięci przeglądarki, nie w folderze Pobrane.`);
@@ -1462,7 +1502,7 @@
     }
   }
   function validateBackupPreview(data) {
-    window.MojBilansBackup.validate(data);
+    window.MojBilansBackup.serialize(data);
     if (!data || data.app !== 'MojBilans' || !Array.isArray(data.entries) || !Array.isArray(data.custom) || !Array.isArray(data.recent)) {
       throw Error('To nie jest prawidłowy plik kopii Mój Bilans.');
     }
@@ -1473,7 +1513,7 @@
     if (!quiet) el.innerHTML = '<div class="empty-list">Wczytuję kopie z pamięci tego telefonu…</div>';
     try {
       const files = await readAllLocalCopies();
-      backupHealth(files.length ? 'Ostatnia kopia lokalna: '+formatTime(files[0].savedAt)+' • '+files.length+' dni dostępnych.' : 'Nie ma jeszcze lokalnej kopii na tym urządzeniu.');
+      backupHealth(files.length ? 'Ostatnia kopia lokalna: '+formatTime(files[0].savedAt)+' • '+files.length+' punktów dostępnych.' : 'Nie ma jeszcze lokalnej kopii na tym urządzeniu.');
       el.innerHTML = files.length ? files.map(f => `<div class="compact-item drive-files-item"><div><strong>${safeText(f.name)}</strong><small>${safeText(formatTime(f.savedAt))} · ${safeText(sizeLabel(f.bytes))} · punkt lokalny</small></div><div class="file-actions"><button type="button" data-local-preview="${safeText(f.id)}">Podgląd</button><button type="button" data-local-download="${safeText(f.id)}">Pobierz</button><button type="button" data-local-restore="${safeText(f.id)}">Przywróć</button></div></div>`).join('') : '<div class="empty-list">Brak lokalnych punktów przywracania. Zostaną utworzone po zapisaniu danych w aplikacji.</div>';
       $$('[data-local-preview]').forEach(b => b.addEventListener('click', () => previewLocalCopy(b.dataset.localPreview)));
       $$('[data-local-download]').forEach(b => b.addEventListener('click', () => downloadSavedLocalCopy(b.dataset.localDownload)));
@@ -1532,7 +1572,7 @@
       if (!row) throw Error('Nie znaleziono wybranej kopii.');
       const data = JSON.parse(row.json);
       validateBackupPreview(data);
-      const result = restorePayload(data);
+      const result = await restorePayload(data);
       if (result) localBackupStatus(`Przywrócono lokalny punkt z ${formatTime(row.savedAt)}. Dane w dzienniku zostały zastąpione.`);
       else localBackupStatus('Przywracanie anulowane; dane pozostają bez zmian.');
     } catch (err) { localBackupStatus(`Błąd przywracania: ${err.message}`, true); }
@@ -1684,6 +1724,7 @@
   window.addEventListener('pageshow', event => { if (event.persisted && !storageFault) writeGuard.acquire(); });
   window.addEventListener('storage', event => {
     if (event.key === STORAGE_KEY || event.key === null) {
+      clearTimeout(autoBackupTimer);
       saveStatus('Dane zmieniono w innym oknie. Odśwież aplikację przed zapisem.', true);
     }
   });
