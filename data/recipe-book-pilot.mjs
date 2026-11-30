@@ -12304,5 +12304,15845 @@ export const RECIPE_DRAFTS = [
       "review": "pending",
       "nutrition": "Existing local reference food catalog; estimated"
     }
+  },
+  {
+    "id": "lunch-b02-1-1-1",
+    "name": "Ryż z kurczakiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-1-2",
+    "name": "Ryż z kurczakiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-1-3",
+    "name": "Ryż z kurczakiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-1-4",
+    "name": "Ryż z kurczakiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-1-5",
+    "name": "Ryż z kurczakiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-2-1",
+    "name": "Ryż z indykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-2-2",
+    "name": "Ryż z indykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-2-3",
+    "name": "Ryż z indykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-2-4",
+    "name": "Ryż z indykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-2-5",
+    "name": "Ryż z indykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-3-1",
+    "name": "Ryż z łososiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-3-2",
+    "name": "Ryż z łososiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-3-3",
+    "name": "Ryż z łososiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-3-4",
+    "name": "Ryż z łososiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-3-5",
+    "name": "Ryż z łososiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-4-1",
+    "name": "Ryż z tofu i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-4-2",
+    "name": "Ryż z tofu i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-4-3",
+    "name": "Ryż z tofu i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-4-4",
+    "name": "Ryż z tofu i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-4-5",
+    "name": "Ryż z tofu i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-5-1",
+    "name": "Ryż z ciecierzycą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-5-2",
+    "name": "Ryż z ciecierzycą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-5-3",
+    "name": "Ryż z ciecierzycą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-5-4",
+    "name": "Ryż z ciecierzycą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-5-5",
+    "name": "Ryż z ciecierzycą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-6-1",
+    "name": "Ryż z białą fasolą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-6-2",
+    "name": "Ryż z białą fasolą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-6-3",
+    "name": "Ryż z białą fasolą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-6-4",
+    "name": "Ryż z białą fasolą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-6-5",
+    "name": "Ryż z białą fasolą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-7-1",
+    "name": "Ryż z tuńczykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 415,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-7-2",
+    "name": "Ryż z tuńczykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 415,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-7-3",
+    "name": "Ryż z tuńczykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 415,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-7-4",
+    "name": "Ryż z tuńczykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 415,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-7-5",
+    "name": "Ryż z tuńczykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 415,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-8-1",
+    "name": "Ryż z jajkiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-8-2",
+    "name": "Ryż z jajkiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-8-3",
+    "name": "Ryż z jajkiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-8-4",
+    "name": "Ryż z jajkiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-1-8-5",
+    "name": "Ryż z jajkiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-1-1",
+    "name": "Makaron z kurczakiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-1-2",
+    "name": "Makaron z kurczakiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-1-3",
+    "name": "Makaron z kurczakiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-1-4",
+    "name": "Makaron z kurczakiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-1-5",
+    "name": "Makaron z kurczakiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-2-1",
+    "name": "Makaron z indykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-2-2",
+    "name": "Makaron z indykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-2-3",
+    "name": "Makaron z indykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-2-4",
+    "name": "Makaron z indykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-2-5",
+    "name": "Makaron z indykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-3-1",
+    "name": "Makaron z łososiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 417,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-3-2",
+    "name": "Makaron z łososiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 417,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-3-3",
+    "name": "Makaron z łososiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 417,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-3-4",
+    "name": "Makaron z łososiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 417,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-3-5",
+    "name": "Makaron z łososiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 417,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-4-1",
+    "name": "Makaron z tofu i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-4-2",
+    "name": "Makaron z tofu i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-4-3",
+    "name": "Makaron z tofu i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-4-4",
+    "name": "Makaron z tofu i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-4-5",
+    "name": "Makaron z tofu i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-5-1",
+    "name": "Makaron z ciecierzycą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-5-2",
+    "name": "Makaron z ciecierzycą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-5-3",
+    "name": "Makaron z ciecierzycą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-5-4",
+    "name": "Makaron z ciecierzycą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-5-5",
+    "name": "Makaron z ciecierzycą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-6-1",
+    "name": "Makaron z białą fasolą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-6-2",
+    "name": "Makaron z białą fasolą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-6-3",
+    "name": "Makaron z białą fasolą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-6-4",
+    "name": "Makaron z białą fasolą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-6-5",
+    "name": "Makaron z białą fasolą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 427,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-7-1",
+    "name": "Makaron z tuńczykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 399,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-7-2",
+    "name": "Makaron z tuńczykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 399,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-7-3",
+    "name": "Makaron z tuńczykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 399,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-7-4",
+    "name": "Makaron z tuńczykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 399,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-7-5",
+    "name": "Makaron z tuńczykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 399,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-8-1",
+    "name": "Makaron z jajkiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 381,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-8-2",
+    "name": "Makaron z jajkiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 381,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-8-3",
+    "name": "Makaron z jajkiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 381,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-8-4",
+    "name": "Makaron z jajkiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 381,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-2-8-5",
+    "name": "Makaron z jajkiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 381,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 75
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-1-1",
+    "name": "Kasza gryczana z kurczakiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-1-2",
+    "name": "Kasza gryczana z kurczakiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-1-3",
+    "name": "Kasza gryczana z kurczakiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-1-4",
+    "name": "Kasza gryczana z kurczakiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-1-5",
+    "name": "Kasza gryczana z kurczakiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-2-1",
+    "name": "Kasza gryczana z indykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-2-3",
+    "name": "Kasza gryczana z indykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-2-4",
+    "name": "Kasza gryczana z indykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-2-5",
+    "name": "Kasza gryczana z indykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-3-1",
+    "name": "Kasza gryczana z łososiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 414,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-3-2",
+    "name": "Kasza gryczana z łososiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 414,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-3-3",
+    "name": "Kasza gryczana z łososiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 414,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-3-4",
+    "name": "Kasza gryczana z łososiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 414,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-3-5",
+    "name": "Kasza gryczana z łososiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 414,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-4-1",
+    "name": "Kasza gryczana z tofu i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-4-2",
+    "name": "Kasza gryczana z tofu i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-4-3",
+    "name": "Kasza gryczana z tofu i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-4-4",
+    "name": "Kasza gryczana z tofu i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-4-5",
+    "name": "Kasza gryczana z tofu i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-5-1",
+    "name": "Kasza gryczana z ciecierzycą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-5-2",
+    "name": "Kasza gryczana z ciecierzycą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-5-3",
+    "name": "Kasza gryczana z ciecierzycą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-5-4",
+    "name": "Kasza gryczana z ciecierzycą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-5-5",
+    "name": "Kasza gryczana z ciecierzycą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-6-1",
+    "name": "Kasza gryczana z białą fasolą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-6-2",
+    "name": "Kasza gryczana z białą fasolą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-6-3",
+    "name": "Kasza gryczana z białą fasolą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-6-4",
+    "name": "Kasza gryczana z białą fasolą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-6-5",
+    "name": "Kasza gryczana z białą fasolą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-7-1",
+    "name": "Kasza gryczana z tuńczykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-7-2",
+    "name": "Kasza gryczana z tuńczykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-7-3",
+    "name": "Kasza gryczana z tuńczykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-7-4",
+    "name": "Kasza gryczana z tuńczykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-7-5",
+    "name": "Kasza gryczana z tuńczykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-8-1",
+    "name": "Kasza gryczana z jajkiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 377,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-8-2",
+    "name": "Kasza gryczana z jajkiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 377,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-8-3",
+    "name": "Kasza gryczana z jajkiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 377,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-8-4",
+    "name": "Kasza gryczana z jajkiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 377,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-3-8-5",
+    "name": "Kasza gryczana z jajkiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 377,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-1-1",
+    "name": "Ziemniaki z kurczakiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-1-2",
+    "name": "Ziemniaki z kurczakiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-1-3",
+    "name": "Ziemniaki z kurczakiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-1-4",
+    "name": "Ziemniaki z kurczakiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-1-5",
+    "name": "Ziemniaki z kurczakiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-2-1",
+    "name": "Ziemniaki z indykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-2-2",
+    "name": "Ziemniaki z indykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-2-3",
+    "name": "Ziemniaki z indykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-2-4",
+    "name": "Ziemniaki z indykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-2-5",
+    "name": "Ziemniaki z indykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-3-1",
+    "name": "Ziemniaki z łososiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-3-2",
+    "name": "Ziemniaki z łososiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-3-3",
+    "name": "Ziemniaki z łososiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-3-4",
+    "name": "Ziemniaki z łososiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-3-5",
+    "name": "Ziemniaki z łososiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-4-1",
+    "name": "Ziemniaki z tofu i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-4-2",
+    "name": "Ziemniaki z tofu i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-4-3",
+    "name": "Ziemniaki z tofu i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-4-4",
+    "name": "Ziemniaki z tofu i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-4-5",
+    "name": "Ziemniaki z tofu i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-5-1",
+    "name": "Ziemniaki z ciecierzycą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-5-2",
+    "name": "Ziemniaki z ciecierzycą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-5-3",
+    "name": "Ziemniaki z ciecierzycą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-5-4",
+    "name": "Ziemniaki z ciecierzycą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-5-5",
+    "name": "Ziemniaki z ciecierzycą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-6-1",
+    "name": "Ziemniaki z białą fasolą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-6-2",
+    "name": "Ziemniaki z białą fasolą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-6-3",
+    "name": "Ziemniaki z białą fasolą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-6-4",
+    "name": "Ziemniaki z białą fasolą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-6-5",
+    "name": "Ziemniaki z białą fasolą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 488,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-7-1",
+    "name": "Ziemniaki z tuńczykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 460,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-7-2",
+    "name": "Ziemniaki z tuńczykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 460,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-7-3",
+    "name": "Ziemniaki z tuńczykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 460,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-7-4",
+    "name": "Ziemniaki z tuńczykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 460,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-7-5",
+    "name": "Ziemniaki z tuńczykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 460,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-8-1",
+    "name": "Ziemniaki z jajkiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-8-2",
+    "name": "Ziemniaki z jajkiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-8-3",
+    "name": "Ziemniaki z jajkiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-8-4",
+    "name": "Ziemniaki z jajkiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-4-8-5",
+    "name": "Ziemniaki z jajkiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 442,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-1-1",
+    "name": "Grzanki z kurczakiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-1-2",
+    "name": "Grzanki z kurczakiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-1-3",
+    "name": "Grzanki z kurczakiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-1-4",
+    "name": "Grzanki z kurczakiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-1-5",
+    "name": "Grzanki z kurczakiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-2-1",
+    "name": "Grzanki z indykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-2-2",
+    "name": "Grzanki z indykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-2-3",
+    "name": "Grzanki z indykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-2-4",
+    "name": "Grzanki z indykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-2-5",
+    "name": "Grzanki z indykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-3-1",
+    "name": "Grzanki z łososiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 340,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-3-2",
+    "name": "Grzanki z łososiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 340,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-3-3",
+    "name": "Grzanki z łososiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 340,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-3-4",
+    "name": "Grzanki z łososiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 340,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-3-5",
+    "name": "Grzanki z łososiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 340,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-4-1",
+    "name": "Grzanki z tofu i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-4-2",
+    "name": "Grzanki z tofu i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-4-3",
+    "name": "Grzanki z tofu i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-4-4",
+    "name": "Grzanki z tofu i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-4-5",
+    "name": "Grzanki z tofu i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-5-1",
+    "name": "Grzanki z ciecierzycą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-5-2",
+    "name": "Grzanki z ciecierzycą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-5-3",
+    "name": "Grzanki z ciecierzycą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-5-4",
+    "name": "Grzanki z ciecierzycą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-5-5",
+    "name": "Grzanki z ciecierzycą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-6-1",
+    "name": "Grzanki z białą fasolą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-6-2",
+    "name": "Grzanki z białą fasolą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-6-3",
+    "name": "Grzanki z białą fasolą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-6-4",
+    "name": "Grzanki z białą fasolą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-6-5",
+    "name": "Grzanki z białą fasolą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-7-1",
+    "name": "Grzanki z tuńczykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 322,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-7-2",
+    "name": "Grzanki z tuńczykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 322,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-7-3",
+    "name": "Grzanki z tuńczykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 322,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-7-4",
+    "name": "Grzanki z tuńczykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 322,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-7-5",
+    "name": "Grzanki z tuńczykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 322,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-8-1",
+    "name": "Grzanki z jajkiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 304,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-8-2",
+    "name": "Grzanki z jajkiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 304,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-8-3",
+    "name": "Grzanki z jajkiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 304,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-8-4",
+    "name": "Grzanki z jajkiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 304,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-5-8-5",
+    "name": "Grzanki z jajkiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 304,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 100
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Opiecz pieczywo na suchej patelni.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-1-1",
+    "name": "Zupa ziemniaczana z kurczakiem i brokułem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-1-2",
+    "name": "Zupa ziemniaczana z kurczakiem i marchewką",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-1-3",
+    "name": "Zupa ziemniaczana z kurczakiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-1-4",
+    "name": "Zupa ziemniaczana z kurczakiem i pomidorami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-1-5",
+    "name": "Zupa ziemniaczana z kurczakiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-2-1",
+    "name": "Zupa ziemniaczana z indykiem i brokułem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-2-2",
+    "name": "Zupa ziemniaczana z indykiem i marchewką",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-2-3",
+    "name": "Zupa ziemniaczana z indykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-2-4",
+    "name": "Zupa ziemniaczana z indykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-2-5",
+    "name": "Zupa ziemniaczana z indykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-3-1",
+    "name": "Zupa ziemniaczana z łososiem i brokułem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 644,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-3-2",
+    "name": "Zupa ziemniaczana z łososiem i marchewką",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 644,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-3-3",
+    "name": "Zupa ziemniaczana z łososiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 644,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-3-4",
+    "name": "Zupa ziemniaczana z łososiem i pomidorami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 644,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-3-5",
+    "name": "Zupa ziemniaczana z łososiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 644,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-4-1",
+    "name": "Zupa ziemniaczana z tofu i brokułem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-4-2",
+    "name": "Zupa ziemniaczana z tofu i marchewką",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-4-3",
+    "name": "Zupa ziemniaczana z tofu i pieczarkami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-4-4",
+    "name": "Zupa ziemniaczana z tofu i pomidorami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-4-5",
+    "name": "Zupa ziemniaczana z tofu i kalafiorem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-5-1",
+    "name": "Zupa ziemniaczana z ciecierzycą i brokułem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-5-2",
+    "name": "Zupa ziemniaczana z ciecierzycą i marchewką",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-5-3",
+    "name": "Zupa ziemniaczana z ciecierzycą i pieczarkami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-5-4",
+    "name": "Zupa ziemniaczana z ciecierzycą i pomidorami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-5-5",
+    "name": "Zupa ziemniaczana z ciecierzycą i kalafiorem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-6-1",
+    "name": "Zupa ziemniaczana z białą fasolą i brokułem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-6-2",
+    "name": "Zupa ziemniaczana z białą fasolą i marchewką",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-6-3",
+    "name": "Zupa ziemniaczana z białą fasolą i pieczarkami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-6-4",
+    "name": "Zupa ziemniaczana z białą fasolą i pomidorami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-6-5",
+    "name": "Zupa ziemniaczana z białą fasolą i kalafiorem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 653,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-7-1",
+    "name": "Zupa ziemniaczana z tuńczykiem i brokułem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 626,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-7-2",
+    "name": "Zupa ziemniaczana z tuńczykiem i marchewką",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 626,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-7-3",
+    "name": "Zupa ziemniaczana z tuńczykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 626,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-7-4",
+    "name": "Zupa ziemniaczana z tuńczykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 626,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-7-5",
+    "name": "Zupa ziemniaczana z tuńczykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 626,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-8-1",
+    "name": "Zupa ziemniaczana z jajkiem i brokułem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 607,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-8-2",
+    "name": "Zupa ziemniaczana z jajkiem i marchewką",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 607,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-8-3",
+    "name": "Zupa ziemniaczana z jajkiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 607,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-8-4",
+    "name": "Zupa ziemniaczana z jajkiem i pomidorami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 607,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-6-8-5",
+    "name": "Zupa ziemniaczana z jajkiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 607,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Dodaj przygotowane składniki do zupy i zagotuj."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-1-1",
+    "name": "Zapiekanka makaronowa z kurczakiem i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-1-2",
+    "name": "Zapiekanka makaronowa z kurczakiem i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-1-3",
+    "name": "Zapiekanka makaronowa z kurczakiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-1-4",
+    "name": "Zapiekanka makaronowa z kurczakiem i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-1-5",
+    "name": "Zapiekanka makaronowa z kurczakiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-2-1",
+    "name": "Zapiekanka makaronowa z indykiem i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-2-2",
+    "name": "Zapiekanka makaronowa z indykiem i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-2-3",
+    "name": "Zapiekanka makaronowa z indykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-2-4",
+    "name": "Zapiekanka makaronowa z indykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-2-5",
+    "name": "Zapiekanka makaronowa z indykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-3-1",
+    "name": "Zapiekanka makaronowa z łososiem i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 435,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-3-2",
+    "name": "Zapiekanka makaronowa z łososiem i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 435,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-3-3",
+    "name": "Zapiekanka makaronowa z łososiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 435,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-3-4",
+    "name": "Zapiekanka makaronowa z łososiem i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 435,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-3-5",
+    "name": "Zapiekanka makaronowa z łososiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 435,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-4-1",
+    "name": "Zapiekanka makaronowa z tofu i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-4-2",
+    "name": "Zapiekanka makaronowa z tofu i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-4-3",
+    "name": "Zapiekanka makaronowa z tofu i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-4-4",
+    "name": "Zapiekanka makaronowa z tofu i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-4-5",
+    "name": "Zapiekanka makaronowa z tofu i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-5-1",
+    "name": "Zapiekanka makaronowa z ciecierzycą i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-5-2",
+    "name": "Zapiekanka makaronowa z ciecierzycą i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-5-3",
+    "name": "Zapiekanka makaronowa z ciecierzycą i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-5-4",
+    "name": "Zapiekanka makaronowa z ciecierzycą i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-5-5",
+    "name": "Zapiekanka makaronowa z ciecierzycą i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-6-1",
+    "name": "Zapiekanka makaronowa z białą fasolą i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-6-2",
+    "name": "Zapiekanka makaronowa z białą fasolą i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-6-3",
+    "name": "Zapiekanka makaronowa z białą fasolą i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-6-4",
+    "name": "Zapiekanka makaronowa z białą fasolą i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-6-5",
+    "name": "Zapiekanka makaronowa z białą fasolą i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 444,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-7-1",
+    "name": "Zapiekanka makaronowa z tuńczykiem i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 417,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-7-2",
+    "name": "Zapiekanka makaronowa z tuńczykiem i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 417,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-7-3",
+    "name": "Zapiekanka makaronowa z tuńczykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 417,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-7-4",
+    "name": "Zapiekanka makaronowa z tuńczykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 417,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-7-5",
+    "name": "Zapiekanka makaronowa z tuńczykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 417,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-8-1",
+    "name": "Zapiekanka makaronowa z jajkiem i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 398,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-8-2",
+    "name": "Zapiekanka makaronowa z jajkiem i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 398,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-8-3",
+    "name": "Zapiekanka makaronowa z jajkiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 398,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-8-4",
+    "name": "Zapiekanka makaronowa z jajkiem i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 398,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-7-8-5",
+    "name": "Zapiekanka makaronowa z jajkiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 398,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 65
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron al dente i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-1-1",
+    "name": "Sałatka z kaszy gryczanej z kurczakiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-1-2",
+    "name": "Sałatka z kaszy gryczanej z kurczakiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-1-3",
+    "name": "Sałatka z kaszy gryczanej z kurczakiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-1-4",
+    "name": "Sałatka z kaszy gryczanej z kurczakiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-1-5",
+    "name": "Sałatka z kaszy gryczanej z kurczakiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-2-1",
+    "name": "Sałatka z kaszy gryczanej z indykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-2-2",
+    "name": "Sałatka z kaszy gryczanej z indykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-2-3",
+    "name": "Sałatka z kaszy gryczanej z indykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-2-4",
+    "name": "Sałatka z kaszy gryczanej z indykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-2-5",
+    "name": "Sałatka z kaszy gryczanej z indykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-3-1",
+    "name": "Sałatka z kaszy gryczanej z łososiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-3-2",
+    "name": "Sałatka z kaszy gryczanej z łososiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-3-3",
+    "name": "Sałatka z kaszy gryczanej z łososiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-3-4",
+    "name": "Sałatka z kaszy gryczanej z łososiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-3-5",
+    "name": "Sałatka z kaszy gryczanej z łososiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 396,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-4-1",
+    "name": "Sałatka z kaszy gryczanej z tofu i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-4-2",
+    "name": "Sałatka z kaszy gryczanej z tofu i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-4-3",
+    "name": "Sałatka z kaszy gryczanej z tofu i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-4-4",
+    "name": "Sałatka z kaszy gryczanej z tofu i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-4-5",
+    "name": "Sałatka z kaszy gryczanej z tofu i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-5-1",
+    "name": "Sałatka z kaszy gryczanej z ciecierzycą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-5-2",
+    "name": "Sałatka z kaszy gryczanej z ciecierzycą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-5-3",
+    "name": "Sałatka z kaszy gryczanej z ciecierzycą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-5-4",
+    "name": "Sałatka z kaszy gryczanej z ciecierzycą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-5-5",
+    "name": "Sałatka z kaszy gryczanej z ciecierzycą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-6-1",
+    "name": "Sałatka z kaszy gryczanej z białą fasolą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-6-2",
+    "name": "Sałatka z kaszy gryczanej z białą fasolą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-6-3",
+    "name": "Sałatka z kaszy gryczanej z białą fasolą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-6-4",
+    "name": "Sałatka z kaszy gryczanej z białą fasolą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-6-5",
+    "name": "Sałatka z kaszy gryczanej z białą fasolą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-7-1",
+    "name": "Sałatka z kaszy gryczanej z tuńczykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 377,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-7-2",
+    "name": "Sałatka z kaszy gryczanej z tuńczykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 377,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-7-3",
+    "name": "Sałatka z kaszy gryczanej z tuńczykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 377,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-7-4",
+    "name": "Sałatka z kaszy gryczanej z tuńczykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 377,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-7-5",
+    "name": "Sałatka z kaszy gryczanej z tuńczykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 377,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-8-1",
+    "name": "Sałatka z kaszy gryczanej z jajkiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 359,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-8-2",
+    "name": "Sałatka z kaszy gryczanej z jajkiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 359,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-8-3",
+    "name": "Sałatka z kaszy gryczanej z jajkiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 359,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-8-4",
+    "name": "Sałatka z kaszy gryczanej z jajkiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 359,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-8-8-5",
+    "name": "Sałatka z kaszy gryczanej z jajkiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 359,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotowaną kaszę ostudź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-1-1",
+    "name": "Miska ryżowa z kurczakiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-1-2",
+    "name": "Miska ryżowa z kurczakiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-1-3",
+    "name": "Miska ryżowa z kurczakiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-1-4",
+    "name": "Miska ryżowa z kurczakiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-1-5",
+    "name": "Miska ryżowa z kurczakiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-2-1",
+    "name": "Miska ryżowa z indykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-2-2",
+    "name": "Miska ryżowa z indykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-2-3",
+    "name": "Miska ryżowa z indykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-2-4",
+    "name": "Miska ryżowa z indykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-2-5",
+    "name": "Miska ryżowa z indykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-3-1",
+    "name": "Miska ryżowa z łososiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 424,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-3-2",
+    "name": "Miska ryżowa z łososiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 424,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-3-3",
+    "name": "Miska ryżowa z łososiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 424,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-3-4",
+    "name": "Miska ryżowa z łososiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 424,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-3-5",
+    "name": "Miska ryżowa z łososiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 424,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-4-1",
+    "name": "Miska ryżowa z tofu i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-4-2",
+    "name": "Miska ryżowa z tofu i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-4-3",
+    "name": "Miska ryżowa z tofu i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-4-4",
+    "name": "Miska ryżowa z tofu i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-4-5",
+    "name": "Miska ryżowa z tofu i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-5-1",
+    "name": "Miska ryżowa z ciecierzycą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-5-2",
+    "name": "Miska ryżowa z ciecierzycą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-5-3",
+    "name": "Miska ryżowa z ciecierzycą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-5-4",
+    "name": "Miska ryżowa z ciecierzycą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-5-5",
+    "name": "Miska ryżowa z ciecierzycą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-6-1",
+    "name": "Miska ryżowa z białą fasolą i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-6-2",
+    "name": "Miska ryżowa z białą fasolą i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-6-3",
+    "name": "Miska ryżowa z białą fasolą i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-6-4",
+    "name": "Miska ryżowa z białą fasolą i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-6-5",
+    "name": "Miska ryżowa z białą fasolą i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 433,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-7-1",
+    "name": "Miska ryżowa z tuńczykiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-7-2",
+    "name": "Miska ryżowa z tuńczykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-7-3",
+    "name": "Miska ryżowa z tuńczykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-7-4",
+    "name": "Miska ryżowa z tuńczykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-7-5",
+    "name": "Miska ryżowa z tuńczykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 405,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-8-1",
+    "name": "Miska ryżowa z jajkiem i brokułem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 387,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-8-2",
+    "name": "Miska ryżowa z jajkiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 387,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-8-3",
+    "name": "Miska ryżowa z jajkiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 387,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-8-4",
+    "name": "Miska ryżowa z jajkiem i pomidorami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 387,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-9-8-5",
+    "name": "Miska ryżowa z jajkiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 387,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 60
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-1-1",
+    "name": "Pieczone ziemniaki z kurczakiem i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-1-2",
+    "name": "Pieczone ziemniaki z kurczakiem i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-1-3",
+    "name": "Pieczone ziemniaki z kurczakiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-1-4",
+    "name": "Pieczone ziemniaki z kurczakiem i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-1-5",
+    "name": "Pieczone ziemniaki z kurczakiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-2-1",
+    "name": "Pieczone ziemniaki z indykiem i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-2-2",
+    "name": "Pieczone ziemniaki z indykiem i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-2-3",
+    "name": "Pieczone ziemniaki z indykiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-2-4",
+    "name": "Pieczone ziemniaki z indykiem i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-2-5",
+    "name": "Pieczone ziemniaki z indykiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-3-1",
+    "name": "Pieczone ziemniaki z łososiem i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 469,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-3-2",
+    "name": "Pieczone ziemniaki z łososiem i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 469,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-3-3",
+    "name": "Pieczone ziemniaki z łososiem i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 469,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-3-4",
+    "name": "Pieczone ziemniaki z łososiem i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 469,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-3-5",
+    "name": "Pieczone ziemniaki z łososiem i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 469,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "base:salmon",
+        "grams": 140
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-4-1",
+    "name": "Pieczone ziemniaki z tofu i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-4-2",
+    "name": "Pieczone ziemniaki z tofu i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-4-3",
+    "name": "Pieczone ziemniaki z tofu i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-4-4",
+    "name": "Pieczone ziemniaki z tofu i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-4-5",
+    "name": "Pieczone ziemniaki z tofu i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-5-1",
+    "name": "Pieczone ziemniaki z ciecierzycą i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-5-2",
+    "name": "Pieczone ziemniaki z ciecierzycą i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-5-3",
+    "name": "Pieczone ziemniaki z ciecierzycą i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-5-4",
+    "name": "Pieczone ziemniaki z ciecierzycą i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-5-5",
+    "name": "Pieczone ziemniaki z ciecierzycą i kalafiorem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podgrzej ugotowany kalafior.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-6-1",
+    "name": "Pieczone ziemniaki z białą fasolą i brokułem",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Podziel brokuł na różyczki i ugotuj do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-6-2",
+    "name": "Pieczone ziemniaki z białą fasolą i marchewką",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój marchew i duś do miękkości.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-6-3",
+    "name": "Pieczone ziemniaki z białą fasolą i pieczarkami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pieczarki i podsmaż do odparowania wody.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lunch-b02-10-6-4",
+    "name": "Pieczone ziemniaki z białą fasolą i pomidorami",
+    "category": "lunch",
+    "minutes": 50,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 478,
+    "ingredients": [
+      {
+        "productId": "base:potato-raw",
+        "grams": 240
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 150
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój pomidory i podduś kilka minut.",
+      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Podaj przygotowane składniki razem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
   }
 ];
