@@ -20241,7 +20241,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20285,7 +20285,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20329,7 +20329,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20373,7 +20373,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20417,7 +20417,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20461,7 +20461,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20505,7 +20505,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20549,7 +20549,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20593,7 +20593,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20637,7 +20637,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20681,7 +20681,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20725,7 +20725,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20769,7 +20769,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20813,7 +20813,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20857,7 +20857,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20901,7 +20901,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20945,7 +20945,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -20989,7 +20989,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21033,7 +21033,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21077,7 +21077,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21121,7 +21121,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21165,7 +21165,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21209,7 +21209,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21253,7 +21253,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21297,7 +21297,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21341,7 +21341,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21385,7 +21385,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21429,7 +21429,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21473,7 +21473,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21517,7 +21517,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21561,7 +21561,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21605,7 +21605,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21649,7 +21649,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21693,7 +21693,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21737,7 +21737,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21781,7 +21781,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21825,7 +21825,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21869,7 +21869,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21913,7 +21913,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -21957,7 +21957,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
+      "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
@@ -37760,7 +37760,7 @@ export const RECIPE_DRAFTS = [
       "Przygotuj pieczywo do zapiekania.",
       "Rozgnieć twaróg.",
       "Umyj i pokrój ogórka.",
-      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+      "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
     "photo": null,
     "provenance": {
@@ -37960,7 +37960,7 @@ export const RECIPE_DRAFTS = [
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz nadmiar płynu z serka.",
       "Umyj i pokrój ogórka.",
-      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+      "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
     "photo": null,
     "provenance": {
@@ -38160,7 +38160,7 @@ export const RECIPE_DRAFTS = [
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz tuńczyka.",
       "Umyj i pokrój ogórka.",
-      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+      "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
     "photo": null,
     "provenance": {
@@ -38360,7 +38360,7 @@ export const RECIPE_DRAFTS = [
       "Przygotuj pieczywo do zapiekania.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Umyj i pokrój ogórka.",
-      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+      "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
     "photo": null,
     "provenance": {
@@ -38560,7 +38560,7 @@ export const RECIPE_DRAFTS = [
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz ugotowaną ciecierzycę.",
       "Umyj i pokrój ogórka.",
-      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+      "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
     "photo": null,
     "provenance": {
@@ -38760,7 +38760,7 @@ export const RECIPE_DRAFTS = [
       "Przygotuj pieczywo do zapiekania.",
       "Pokrój tofu i podgrzej na patelni.",
       "Umyj i pokrój ogórka.",
-      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+      "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
     "photo": null,
     "provenance": {
@@ -38960,7 +38960,7 @@ export const RECIPE_DRAFTS = [
       "Przygotuj pieczywo do zapiekania.",
       "Pokrój mozzarellę.",
       "Umyj i pokrój ogórka.",
-      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+      "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
     "photo": null,
     "provenance": {
@@ -39160,7 +39160,7 @@ export const RECIPE_DRAFTS = [
       "Przygotuj pieczywo do zapiekania.",
       "Pokrój ugotowanego kurczaka.",
       "Umyj i pokrój ogórka.",
-      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+      "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
     "photo": null,
     "provenance": {
