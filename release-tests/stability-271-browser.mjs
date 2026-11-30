@@ -187,18 +187,19 @@ try {
     await test.waitForFunction(() => new Promise(resolve => {
       const request=indexedDB.open('moj-bilans-preview-copies-v27',1);
       request.onsuccess=() => { const db=request.result; const read=db.transaction('copies').objectStore('copies').getAll();
-        read.onsuccess=() => { resolve(read.result.some(row => JSON.parse(row.json).goals.kcal === 2100)); db.close(); };
+        read.onsuccess=() => { resolve(read.result.some(row => row.kind !== 'before-restore' && JSON.parse(row.json).goals.kcal === 2100)); db.close(); };
       };
     }));
     await test.locator('#localBackupRefresh').click();
-    await test.locator('[data-local-restore]').first().waitFor();
+    await test.locator('[data-local-restore="'+today+'"]').waitFor();
+    await test.waitForFunction(() => document.querySelector('#localBackupStatus').textContent.includes('Znaleziono'));
     await test.locator('#np21VerifyBackup').click();
     await test.waitForFunction(() => document.querySelector('#np21BackupHealth').textContent.includes('Sprawdzono kopię'));
     const promise = test.waitForEvent('download');
-    await test.locator('[data-local-download]').first().click();
+    await test.locator('[data-local-download="'+today+'"]').click();
     const copy = JSON.parse(await readFile(await (await promise).path(),'utf8'));
     assert.equal(copy.goals.kcal,2100);
-    await test.locator('[data-local-restore]').first().click();
+    await test.locator('[data-local-restore="'+today+'"]').click();
     await test.waitForFunction(() => document.querySelector('#localBackupStatus').textContent.includes('Przywrócono lokalny punkt'));
     assert.equal((await stored()).goals.kcal,2100);
   });
