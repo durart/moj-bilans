@@ -1,0 +1,23 @@
+name: Smart Barcode public staging verification
+on:
+  push:
+    branches: [verify/smart-barcode-live-3.2.0]
+permissions:
+  contents: read
+jobs:
+  public-preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify published assets and unchanged production controls
+        run: node release-tests/smart-barcode-live-assets.mjs
+      - name: Install browser test dependency
+        run: npm install --no-save --package-lock=false playwright@1.58.2 && npx playwright install --with-deps chromium
+      - name: Verify public staging offline and isolation with synthetic data
+        run: node release-tests/smart-barcode-live-browser.mjs
