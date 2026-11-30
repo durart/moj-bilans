@@ -1,0 +1,54 @@
+import './recipes.js';
+import { BASIC_FOODS } from '../produkty-podstawowe.mjs';
+import { RECIPE_DRAFTS } from '../data/recipe-book-pilot.mjs';
+const keys=['kcal','protein','fat','carbs'];
+const categories=['breakfast','lunch','dinner'];
+const difficulties=['easy','medium'];
+const foodMap=new Map(BASIC_FOODS.map(p=>[p.id,p]));
+const validNumber=(n,min,max)=>typeof n==='number'&&Number.isFinite(n)&&n>=min&&n<=max;
+export function resolveRecipe(record){
+  if(!record||typeof record.id!=='string'||!/^[-a-z0-9]{1,60}$/.test(record.id)||
+    typeof record.name!=='string'||!record.name.trim()||record.name.length>100||
+    !categories.includes(record.category)||!difficulties.includes(record.difficulty)||
+    !Number.isInteger(record.minutes)||!validNumber(record.minutes,1,1440)||
+    !Number.isInteger(record.servings)||!validNumber(record.servings,1,100)||
+    !validNumber(record.yieldGrams,1,100000)||!Array.isArray(record.ingredients)||!record.ingredients.length||
+    record.ingredients.length>100||!Array.isArray(record.instructions)||!record.instructions.length||
+    record.instructions.some(x=>typeof x!=='string'||!x.trim()||x.length>2000))return null;
+  const ingredients=[];
+  for(const item of record.ingredients){
+    const food=foodMap.get(item?.productId);
+    if(!food||!validNumber(item.grams,0.1,100000)||!keys.every(k=>validNumber(food[k],0,10000)))return null;
+    ingredients.push(Object.freeze({productId:item.productId,name:food.name,grams:item.grams,...Object.fromEntries(keys.map(k=>[k,food[k]]))}));
+  }
+  const resolved={...record,ingredients:Object.freeze(ingredients),instructions:Object.freeze([...record.instructions]),photo:null};
+  // Draft records may not claim a photo until a local rights-reviewed asset is delivered.
+  if(!globalThis.MojBilansRecipesDomain.validateRecipes([resolved]).length)return null;
+  return Object.freeze(resolved);
+}
+export function buildCatalog(records){
+  const ids=new Set(),names=new Set(),result=[];
+  for(const raw of records){
+    const r=resolveRecipe(raw),name=r?.name.normalize('NFC').trim().toLocaleLowerCase('pl');
+    if(!r||ids.has(r.id)||names.has(name))throw Error('Invalid or duplicate recipe: '+String(raw?.id));
+    ids.add(r.id);names.add(name);result.push(r);
+  }
+  return Object.freeze(result);
+}
+const catalog=buildCatalog(RECIPE_DRAFTS);
+export function filterRecipes({category='all',minutes=0,difficulty='all'}={}){
+  if(!['all',...categories].includes(category)||!['all',...difficulties].includes(difficulty)||
+    ![0,10,15,30,45,60].includes(minutes))return [];
+  return catalog.filter(r=>(category==='all'||r.category===category)&&(!minutes||r.minutes<=minutes)&&(difficulty==='all'||r.difficulty===difficulty));
+}
+export function findRecipe(id){return catalog.find(r=>r.id===id)??null;}
+export function portion(recipe,servings){
+  if(!recipe||!validNumber(servings,0.5,4)||!Number.isInteger(servings*2))return null;
+  const grams=recipe.yieldGrams/recipe.servings*servings;
+  if(!validNumber(grams,0.1,100000))return null;
+  const per100=globalThis.MojBilansRecipesDomain.nutrientsPer100(recipe);
+  const totals=Object.fromEntries(keys.map(k=>[k,per100[k]*grams/100]));
+  return Object.freeze({grams,nutrients:Object.freeze(per100),totals:Object.freeze(totals)});
+}
+globalThis.MojBilansRecipeBook=Object.freeze({findRecipe,portion});
+export {catalog};

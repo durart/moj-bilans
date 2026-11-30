@@ -413,6 +413,14 @@
     removeRecipe: id => commitMutation(draft => {
       draft.recipes = draft.recipes.filter(recipe => recipe.id !== id);
     }),
+    addCatalogPortion: ({id,servings,meal,date}) => {
+      if(storageFault||date!==state.selectedDate||!normalizedDate(date)||!mealValid(meal))return false;
+      const book=globalThis.MojBilansRecipeBook,recipe=book?.findRecipe(id),portion=book?.portion(recipe,servings);
+      if(!recipe||!portion)return false;
+      const entry={id:productId(),name:recipe.name,grams:portion.grams,nutrients:portion.nutrients,meal,date,source:'recipe',recipeId:'catalog:'+recipe.id,verification:'estimated-generic',isEstimate:true};
+      if(!commitMutation(draft=>draft.entries.push(entry)))return false;
+      renderAll();return true;
+    },
     addPortion: ({ recipeId, grams, meal, date }) => {
       const recipe = state.recipes.find(item => item.id === recipeId);
       const portion = Number(grams);

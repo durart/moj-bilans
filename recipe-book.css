@@ -1,0 +1,8 @@
+.df-bottom-nav .nav-item{width:auto;min-width:0;flex:1 1 0;max-width:138px;font-size:clamp(9px,2.7vw,12px)}
+.rb-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.rb-filters label:first-child{grid-column:1/-1}
+.rb-filters select,.rb-detail select{width:100%;min-width:0}
+.rb-card{display:flex;flex-direction:column;align-items:flex-start;gap:7px;width:100%;margin:8px 0;padding:14px;text-align:left;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:12px}
+.rb-card span{color:var(--muted);font-size:13px}
+.rb-detail li{margin:8px 0}
+#page-recipes [hidden]{display:none!important}
