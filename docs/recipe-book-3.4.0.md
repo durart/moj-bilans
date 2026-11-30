@@ -1,0 +1,10 @@
+# Recipe Book 3.4.0 — roadmap 2.3
+Baseline current main cf277f12731991629066ea32cce9c441468cf74a; production runtime 3.3.0, preview has superseded assistant. Previous candidate 73cb6a2155490b6110b8418414c2460075f2a19e retained in commit history. Reuse PR #41 and integrate main as a second parent; no force push, no merge to main, no publication.
+## HLD
+Existing navigation -> separate Recipes page -> read-only catalog + local images -> existing recipe arithmetic -> explicit portion confirmation -> existing guarded diary mutation. Own recipe editor and diary schema remain unchanged. No assistant, ingredient ranking, allergens filter, external runtime AI, or Smart Fridge.
+## LLD stage 1
+Root starts from current main tree, selectively carries v7 import validation, future-confirmation repair and recipe-editor quality improvements from prior candidate. Keep current preview tree byte-identical until separate approval. Restore baseline Nutrition Context; retain optional recipe provenance. Remove obsolete assistant files and assistant-specific tests from candidate by rebuilding from verified main (history preserved).
+## ADR
+01 local-first; 02 use existing navigation and recipe arithmetic; 03 separate immutable catalog from user recipes and backup; 04 guarded write with explicit portion; 05 no new schema; 06 exactly three filters; 07 source and photo rights per record; 08 no placeholder images counted; 09 lazy images and optional offline pack; 10 no release below 1000 reviewed distinct recipes + 1000 corresponding verified images; 11 reuse current PR; 12 exact 3.3 rollback.
+## Release gates
+90% overall AND 100% safety AND 1000 reviewed recipes and 1000 verified corresponding photos. Staging and production approvals separate. No synthetic duplicates or invented licenses.

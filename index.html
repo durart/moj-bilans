@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="./np-history-24.css?v=2.5.0" />
   <link rel="stylesheet" href="./np-body-25.css?v=2.5.0" />
   <link rel="stylesheet" href="./goal-calculator.css?v=2.6.2" />
-  <title>Mój Bilans 3.4.0 — Intelligent Nutrition Assistant</title>
+  <title>Mój Bilans 3.4.0 — Recipe Book</title>
 <style>
 .recipe-builder{margin:22px 0 32px}.recipe-card{background:var(--card,#17283a);border:1px solid rgba(130,160,185,.3);border-radius:16px;padding:16px;margin:12px 0}.recipe-ingredient{border:1px solid rgba(130,160,185,.25);padding:12px;border-radius:12px;margin:12px 0}.recipe-ingredient-heading,.recipe-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}.recipe-ingredient-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.recipe-ingredient-grid label{font-size:12px}.recipe-ingredient-grid input,.recipe-card input,.recipe-card select{display:block;width:100%;max-width:100%;min-width:0;padding:10px;margin:5px 0 10px;border-radius:9px;border:1px solid #607489;background:#102033;color:#fff}.recipe-search-results{display:grid;gap:5px}.recipe-search-option{padding:10px;text-align:left;border-radius:8px;background:#25415a;color:#fff;border:1px solid #526e86}.recipe-totals{padding:12px 0;line-height:1.8}.recipe-card>strong{display:block;margin-bottom:8px}
 </style>
@@ -78,17 +78,6 @@
           <p id="macroWarning" class="macro-warning hidden">≥ oznacza, że niektóre produkty nie mają pełnego makro. Suma może być wyższa.</p>
         </section>
 
-        <details id="nutritionAssistant" class="panel">
-          <summary><strong>Mój Asystent Żywieniowy</strong> · propozycje posiłków</summary>
-          <div id="assistantAdvice" aria-live="polite"></div>
-          <label class="field-label">Porcja<select id="assistantScale"><option value="0.5">½ porcji</option><option value="0.75">¾ porcji</option><option value="1" selected>1 porcja</option><option value="1.25">1¼ porcji</option><option value="1.5">1½ porcji</option></select></label>
-          <label class="field-label">Dodaj do<select id="assistantMeal"><option value="breakfast">Śniadanie</option><option value="lunch" selected>Obiad</option><option value="dinner">Kolacja</option><option value="snack">Przekąski</option></select></label>
-          <label class="field-label">Wyklucz nazwy składników (po przecinku)<input id="assistantExcluded" maxlength="200" placeholder="np. cebula, papryka"></label>
-          <label class="field-label">Alergie — wybierz z listy (opcjonalnie)<select id="assistantAllergies" multiple size="4"><option value="gluten">Zboża zawierające gluten</option><option value="crustaceans">Skorupiaki</option><option value="eggs">Jaja</option><option value="fish">Ryby</option><option value="peanuts">Orzeszki ziemne</option><option value="soy">Soja</option><option value="milk">Mleko</option><option value="nuts">Orzechy</option><option value="celery">Seler</option><option value="mustard">Gorczyca</option><option value="sesame">Sezam</option><option value="sulphites">Siarczyny</option><option value="lupin">Łubin</option><option value="molluscs">Mięczaki</option></select></label>
-          <p class="help">Filtry dotyczą tej sesji. Wykluczenia sprawdzają zapisane nazwy, nie pełne etykiety. Przy alergii nie pokazujemy posiłków bez deklaracji alergenów. Zawsze sprawdź etykiety i ryzyko kontaktu krzyżowego.</p>
-          <button type="button" class="secondary-button wide" id="assistantRefresh">Odśwież propozycje</button>
-          <p id="assistantStatus" role="status"></p><div id="assistantMeals"></div>
-        </details>
         <div class="section-title df-meals-heading"><div><h2>Dzisiejsze posiłki</h2><p>Dotknij posiłku, aby zobaczyć i edytować produkty</p></div><button class="text-button" id="addFast" type="button">+ Dodaj</button></div>
         <div id="mealsContainer" class="meals df-meals"></div>
 
@@ -438,9 +427,6 @@
   <script src="./ui/water.js?v=2.8.0" defer></script>
   <script src="./ui/settings.js?v=2.8.0" defer></script>
   <script src="./ui/energy-balance.js?v=3.3.0" defer></script>
-  <script src="./domain/nutrition-assistant.js?v=3.4.0" defer></script>
-  <script src="./domain/meal-candidates.js?v=3.4.0" defer></script>
-  <script src="./ui/nutrition-assistant.js?v=3.4.0" defer></script>
   <script src="./app.js?v=3.4.0" defer></script>
   <script type="module" src="./recipe-builder.mjs?v=3.4.0"></script>
   <script src="./np-ui.js?v=np2.1.0" defer></script>
