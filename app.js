@@ -67,6 +67,7 @@
   let transferMode = 'copy';
   let autoBackupTimer = null;
   let restoreInProgress = false;
+  let restoreRequested = false;
   let backupQueue = Promise.resolve();
   let historyPeriod = '14d';
   let historyVisible = 40;
@@ -106,7 +107,7 @@
   // Zmiany są przygotowane na kopii stanu, zanim nastąpi zapis.
   // Nieudany zapis nie może udawać sukcesu ani zmieniać danych w pamięci aplikacji.
   function commitMutation(change) {
-    if (restoreInProgress) { toast('Trwa przywracanie danych. Poczekaj na zakończenie operacji.'); return false; }
+    if (restoreRequested || restoreInProgress) { toast('Trwa przywracanie danych. Poczekaj na zakończenie operacji.'); return false; }
     if (storageFault) return save();
     const previous = state;
     let draft;
@@ -978,11 +979,13 @@
   }
   async function importData(event) {
     const file = event.target.files?.[0]; if (!file) return;
+    if (restoreRequested || restoreInProgress) { toast('Przywracanie już trwa.'); return; }
+    restoreRequested = true;
     try {
       if (file.size > globalThis.MojBilansBackup.MAX_BYTES) throw Error('Za duży plik (maks. 5 MB).');
       await restorePayload(JSON.parse(await file.text()));
     } catch (err) { toast(`Błąd importu: ${err.message}`); }
-    finally { event.target.value = ''; }
+    finally { restoreRequested = false; event.target.value = ''; }
   }
 
   // v0.2: gotowe posiłki, zachowujące porcje i wartości z dnia zapisania.
@@ -1490,7 +1493,7 @@
   }
   async function saveAutomaticLocalCopy() {
     try {
-      if (storageFault || restoreInProgress || !writeGuard.isWriter()) return;
+      if (storageFault || restoreRequested || restoreInProgress || !writeGuard.isWriter()) return;
       const expectedRaw = writeGuard.assertCurrent();
       const payload = globalThis.MojBilansBackup.serialize(snapshot());
       const now = new Date();
@@ -1586,6 +1589,8 @@
     } catch (err) { setDownloadStatus(`Nie można pobrać kopii: ${err.message}`, true); }
   }
   async function restoreLocalCopy(id) {
+    if (restoreRequested || restoreInProgress) { toast('Przywracanie już trwa.'); return; }
+    restoreRequested = true;
     try {
       const row = await getLocalCopy(id);
       if (!row) throw Error('Nie znaleziono wybranej kopii.');
@@ -1595,6 +1600,7 @@
       if (result) localBackupStatus(`Przywrócono lokalny punkt z ${formatTime(row.savedAt)}. Dane w dzienniku zostały zastąpione.`);
       else localBackupStatus('Przywracanie anulowane; dane pozostają bez zmian.');
     } catch (err) { localBackupStatus(`Błąd przywracania: ${err.message}`, true); }
+    finally { restoreRequested = false; }
   }
   async function inspectBackupFile(event) {
     const file = event.target.files?.[0]; if (!file) return;
