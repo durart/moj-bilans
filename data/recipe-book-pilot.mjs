@@ -4891,21 +4891,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-2-1-2",
-    "name": "Koktajl mleczny z twarogiem z jabłkiem i skyrem",
+    "name": "Krem ryżowy z jabłkiem",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 480,
+    "yieldGrams": 343,
     "ingredients": [
-      {
-        "productId": "base:milk-20",
-        "grams": 180
-      },
-      {
-        "productId": "base:quark-lean",
-        "grams": 100
-      },
       {
         "productId": "fruit:apple",
         "grams": 100
@@ -4913,12 +4905,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 55
       }
     ],
     "instructions": [
-      "Umyj owoce, usuń niejadalne części.",
-      "Zmiksuj owoce z mlekiem i twarogiem.",
-      "Podaj ze skyrem."
+      "Ugotuj ryż w wodzie do miękkości. Zmiksuj ciepły ryż ze skyrem i owocami."
     ],
     "photo": null,
     "provenance": {
@@ -4964,21 +4958,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-2-2-2",
-    "name": "Koktajl mleczny z twarogiem z gruszką i skyrem",
+    "name": "Krem ryżowy z gruszką",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 480,
+    "yieldGrams": 343,
     "ingredients": [
-      {
-        "productId": "base:milk-20",
-        "grams": 180
-      },
-      {
-        "productId": "base:quark-lean",
-        "grams": 100
-      },
       {
         "productId": "fruit:pear",
         "grams": 100
@@ -4986,12 +4972,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 55
       }
     ],
     "instructions": [
-      "Umyj owoce, usuń niejadalne części.",
-      "Zmiksuj owoce z mlekiem i twarogiem.",
-      "Podaj ze skyrem."
+      "Ugotuj ryż w wodzie do miękkości. Zmiksuj ciepły ryż ze skyrem i owocami."
     ],
     "photo": null,
     "provenance": {
@@ -5037,21 +5025,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-2-3-2",
-    "name": "Koktajl mleczny z twarogiem z bananem i skyrem",
+    "name": "Krem ryżowy z bananem",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 480,
+    "yieldGrams": 343,
     "ingredients": [
-      {
-        "productId": "base:milk-20",
-        "grams": 180
-      },
-      {
-        "productId": "base:quark-lean",
-        "grams": 100
-      },
       {
         "productId": "fruit:banana",
         "grams": 100
@@ -5059,12 +5039,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 55
       }
     ],
     "instructions": [
-      "Umyj owoce, usuń niejadalne części.",
-      "Zmiksuj owoce z mlekiem i twarogiem.",
-      "Podaj ze skyrem."
+      "Ugotuj ryż w wodzie do miękkości. Zmiksuj ciepły ryż ze skyrem i owocami."
     ],
     "photo": null,
     "provenance": {
@@ -5110,21 +5092,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-2-4-2",
-    "name": "Koktajl mleczny z twarogiem z borówkami i skyrem",
+    "name": "Krem ryżowy z borówkami",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 480,
+    "yieldGrams": 343,
     "ingredients": [
-      {
-        "productId": "base:milk-20",
-        "grams": 180
-      },
-      {
-        "productId": "base:quark-lean",
-        "grams": 100
-      },
       {
         "productId": "fruit:blueberry",
         "grams": 100
@@ -5132,12 +5106,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 55
       }
     ],
     "instructions": [
-      "Umyj owoce, usuń niejadalne części.",
-      "Zmiksuj owoce z mlekiem i twarogiem.",
-      "Podaj ze skyrem."
+      "Ugotuj ryż w wodzie do miękkości. Zmiksuj ciepły ryż ze skyrem i owocami."
     ],
     "photo": null,
     "provenance": {
@@ -5183,21 +5159,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-2-5-2",
-    "name": "Koktajl mleczny z twarogiem z truskawkami i skyrem",
+    "name": "Krem ryżowy z truskawkami",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 480,
+    "yieldGrams": 343,
     "ingredients": [
-      {
-        "productId": "base:milk-20",
-        "grams": 180
-      },
-      {
-        "productId": "base:quark-lean",
-        "grams": 100
-      },
       {
         "productId": "fruit:strawberry",
         "grams": 100
@@ -5205,12 +5173,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 55
       }
     ],
     "instructions": [
-      "Umyj owoce, usuń niejadalne części.",
-      "Zmiksuj owoce z mlekiem i twarogiem.",
-      "Podaj ze skyrem."
+      "Ugotuj ryż w wodzie do miękkości. Zmiksuj ciepły ryż ze skyrem i owocami."
     ],
     "photo": null,
     "provenance": {
@@ -5256,17 +5226,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-3-1-2",
-    "name": "Jogurt z orzechami z jabłkiem i skyrem",
+    "name": "Deser owsiany z jabłkiem",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 400,
+    "yieldGrams": 335,
     "ingredients": [
-      {
-        "productId": "polish-staple:yogurt-natural",
-        "grams": 180
-      },
       {
         "productId": "polish-staple:walnuts",
         "grams": 20
@@ -5278,12 +5244,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 45
       }
     ],
     "instructions": [
-      "Pokrój owoce.",
-      "Dodaj do jogurtu i posyp orzechami.",
-      "Podaj ze skyrem."
+      "Zalej płatki niewielką ilością wrzątku, odstaw na 10 minut. Dodaj skyr, owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
@@ -5329,17 +5297,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-3-2-2",
-    "name": "Jogurt z orzechami z gruszką i skyrem",
+    "name": "Deser owsiany z gruszką",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 400,
+    "yieldGrams": 335,
     "ingredients": [
-      {
-        "productId": "polish-staple:yogurt-natural",
-        "grams": 180
-      },
       {
         "productId": "polish-staple:walnuts",
         "grams": 20
@@ -5351,12 +5315,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 45
       }
     ],
     "instructions": [
-      "Pokrój owoce.",
-      "Dodaj do jogurtu i posyp orzechami.",
-      "Podaj ze skyrem."
+      "Zalej płatki niewielką ilością wrzątku, odstaw na 10 minut. Dodaj skyr, owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
@@ -5402,17 +5368,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-3-3-2",
-    "name": "Jogurt z orzechami z bananem i skyrem",
+    "name": "Deser owsiany z bananem",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 400,
+    "yieldGrams": 335,
     "ingredients": [
-      {
-        "productId": "polish-staple:yogurt-natural",
-        "grams": 180
-      },
       {
         "productId": "polish-staple:walnuts",
         "grams": 20
@@ -5424,12 +5386,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 45
       }
     ],
     "instructions": [
-      "Pokrój owoce.",
-      "Dodaj do jogurtu i posyp orzechami.",
-      "Podaj ze skyrem."
+      "Zalej płatki niewielką ilością wrzątku, odstaw na 10 minut. Dodaj skyr, owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
@@ -5475,17 +5439,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-3-4-2",
-    "name": "Jogurt z orzechami z borówkami i skyrem",
+    "name": "Deser owsiany z borówkami",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 400,
+    "yieldGrams": 335,
     "ingredients": [
-      {
-        "productId": "polish-staple:yogurt-natural",
-        "grams": 180
-      },
       {
         "productId": "polish-staple:walnuts",
         "grams": 20
@@ -5497,12 +5457,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 45
       }
     ],
     "instructions": [
-      "Pokrój owoce.",
-      "Dodaj do jogurtu i posyp orzechami.",
-      "Podaj ze skyrem."
+      "Zalej płatki niewielką ilością wrzątku, odstaw na 10 minut. Dodaj skyr, owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
@@ -5548,17 +5510,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-3-5-2",
-    "name": "Jogurt z orzechami z truskawkami i skyrem",
+    "name": "Deser owsiany z truskawkami",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 400,
+    "yieldGrams": 335,
     "ingredients": [
-      {
-        "productId": "polish-staple:yogurt-natural",
-        "grams": 180
-      },
       {
         "productId": "polish-staple:walnuts",
         "grams": 20
@@ -5570,12 +5528,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 45
       }
     ],
     "instructions": [
-      "Pokrój owoce.",
-      "Dodaj do jogurtu i posyp orzechami.",
-      "Podaj ze skyrem."
+      "Zalej płatki niewielką ilością wrzątku, odstaw na 10 minut. Dodaj skyr, owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
@@ -6471,17 +6431,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-6-1-2",
-    "name": "Kefir z orzechami z jabłkiem i skyrem",
+    "name": "Krem z kaszy gryczanej z jabłkiem",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 420,
+    "yieldGrams": 370,
     "ingredients": [
-      {
-        "productId": "polish-staple:kefir",
-        "grams": 200
-      },
       {
         "productId": "polish-staple:walnuts",
         "grams": 20
@@ -6493,12 +6449,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
       }
     ],
     "instructions": [
-      "Pokrój owoce i posiekaj orzechy.",
-      "Wymieszaj z kefirem.",
-      "Podaj ze skyrem."
+      "Zmiksuj ugotowaną kaszę ze skyrem, dodaj pokrojone owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
@@ -6544,17 +6502,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-6-2-2",
-    "name": "Kefir z orzechami z gruszką i skyrem",
+    "name": "Krem z kaszy gryczanej z gruszką",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 420,
+    "yieldGrams": 370,
     "ingredients": [
-      {
-        "productId": "polish-staple:kefir",
-        "grams": 200
-      },
       {
         "productId": "polish-staple:walnuts",
         "grams": 20
@@ -6566,12 +6520,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
       }
     ],
     "instructions": [
-      "Pokrój owoce i posiekaj orzechy.",
-      "Wymieszaj z kefirem.",
-      "Podaj ze skyrem."
+      "Zmiksuj ugotowaną kaszę ze skyrem, dodaj pokrojone owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
@@ -6617,17 +6573,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-6-3-2",
-    "name": "Kefir z orzechami z bananem i skyrem",
+    "name": "Krem z kaszy gryczanej z bananem",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 420,
+    "yieldGrams": 370,
     "ingredients": [
-      {
-        "productId": "polish-staple:kefir",
-        "grams": 200
-      },
       {
         "productId": "polish-staple:walnuts",
         "grams": 20
@@ -6639,12 +6591,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
       }
     ],
     "instructions": [
-      "Pokrój owoce i posiekaj orzechy.",
-      "Wymieszaj z kefirem.",
-      "Podaj ze skyrem."
+      "Zmiksuj ugotowaną kaszę ze skyrem, dodaj pokrojone owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
@@ -6690,17 +6644,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-6-4-2",
-    "name": "Kefir z orzechami z borówkami i skyrem",
+    "name": "Krem z kaszy gryczanej z borówkami",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 420,
+    "yieldGrams": 370,
     "ingredients": [
-      {
-        "productId": "polish-staple:kefir",
-        "grams": 200
-      },
       {
         "productId": "polish-staple:walnuts",
         "grams": 20
@@ -6712,12 +6662,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
       }
     ],
     "instructions": [
-      "Pokrój owoce i posiekaj orzechy.",
-      "Wymieszaj z kefirem.",
-      "Podaj ze skyrem."
+      "Zmiksuj ugotowaną kaszę ze skyrem, dodaj pokrojone owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
@@ -6763,17 +6715,13 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-6-5-2",
-    "name": "Kefir z orzechami z truskawkami i skyrem",
+    "name": "Krem z kaszy gryczanej z truskawkami",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 420,
+    "yieldGrams": 370,
     "ingredients": [
-      {
-        "productId": "polish-staple:kefir",
-        "grams": 200
-      },
       {
         "productId": "polish-staple:walnuts",
         "grams": 20
@@ -6785,12 +6733,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
       }
     ],
     "instructions": [
-      "Pokrój owoce i posiekaj orzechy.",
-      "Wymieszaj z kefirem.",
-      "Podaj ze skyrem."
+      "Zmiksuj ugotowaną kaszę ze skyrem, dodaj pokrojone owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
@@ -6836,20 +6786,16 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-7-1-2",
-    "name": "Mus owocowy z twarogiem z jabłkiem i skyrem",
+    "name": "Pudding ryżowy z jabłkiem",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 430,
+    "yieldGrams": 480,
     "ingredients": [
       {
         "productId": "base:quark-lean",
         "grams": 150
-      },
-      {
-        "productId": "polish-staple:yogurt-natural",
-        "grams": 80
       },
       {
         "productId": "fruit:apple",
@@ -6858,12 +6804,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
       }
     ],
     "instructions": [
-      "Umyj owoce i usuń niejadalne części.",
-      "Zmiksuj z twarogiem i jogurtem.",
-      "Podaj ze skyrem."
+      "Ugotuj ryż w wodzie, odcedź i krótko ostudź. Wymieszaj ze skyrem i twarogiem, podaj z owocami."
     ],
     "photo": null,
     "provenance": {
@@ -6909,20 +6857,16 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-7-2-2",
-    "name": "Mus owocowy z twarogiem z gruszką i skyrem",
+    "name": "Pudding ryżowy z gruszką",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 430,
+    "yieldGrams": 480,
     "ingredients": [
       {
         "productId": "base:quark-lean",
         "grams": 150
-      },
-      {
-        "productId": "polish-staple:yogurt-natural",
-        "grams": 80
       },
       {
         "productId": "fruit:pear",
@@ -6931,12 +6875,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
       }
     ],
     "instructions": [
-      "Umyj owoce i usuń niejadalne części.",
-      "Zmiksuj z twarogiem i jogurtem.",
-      "Podaj ze skyrem."
+      "Ugotuj ryż w wodzie, odcedź i krótko ostudź. Wymieszaj ze skyrem i twarogiem, podaj z owocami."
     ],
     "photo": null,
     "provenance": {
@@ -6982,20 +6928,16 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-7-3-2",
-    "name": "Mus owocowy z twarogiem z bananem i skyrem",
+    "name": "Pudding ryżowy z bananem",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 430,
+    "yieldGrams": 480,
     "ingredients": [
       {
         "productId": "base:quark-lean",
         "grams": 150
-      },
-      {
-        "productId": "polish-staple:yogurt-natural",
-        "grams": 80
       },
       {
         "productId": "fruit:banana",
@@ -7004,12 +6946,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
       }
     ],
     "instructions": [
-      "Umyj owoce i usuń niejadalne części.",
-      "Zmiksuj z twarogiem i jogurtem.",
-      "Podaj ze skyrem."
+      "Ugotuj ryż w wodzie, odcedź i krótko ostudź. Wymieszaj ze skyrem i twarogiem, podaj z owocami."
     ],
     "photo": null,
     "provenance": {
@@ -7055,20 +6999,16 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-7-4-2",
-    "name": "Mus owocowy z twarogiem z borówkami i skyrem",
+    "name": "Pudding ryżowy z borówkami",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 430,
+    "yieldGrams": 480,
     "ingredients": [
       {
         "productId": "base:quark-lean",
         "grams": 150
-      },
-      {
-        "productId": "polish-staple:yogurt-natural",
-        "grams": 80
       },
       {
         "productId": "fruit:blueberry",
@@ -7077,12 +7017,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
       }
     ],
     "instructions": [
-      "Umyj owoce i usuń niejadalne części.",
-      "Zmiksuj z twarogiem i jogurtem.",
-      "Podaj ze skyrem."
+      "Ugotuj ryż w wodzie, odcedź i krótko ostudź. Wymieszaj ze skyrem i twarogiem, podaj z owocami."
     ],
     "photo": null,
     "provenance": {
@@ -7128,20 +7070,16 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-7-5-2",
-    "name": "Mus owocowy z twarogiem z truskawkami i skyrem",
+    "name": "Pudding ryżowy z truskawkami",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 430,
+    "yieldGrams": 480,
     "ingredients": [
       {
         "productId": "base:quark-lean",
         "grams": 150
-      },
-      {
-        "productId": "polish-staple:yogurt-natural",
-        "grams": 80
       },
       {
         "productId": "fruit:strawberry",
@@ -7150,12 +7088,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
       }
     ],
     "instructions": [
-      "Umyj owoce i usuń niejadalne części.",
-      "Zmiksuj z twarogiem i jogurtem.",
-      "Podaj ze skyrem."
+      "Ugotuj ryż w wodzie, odcedź i krótko ostudź. Wymieszaj ze skyrem i twarogiem, podaj z owocami."
     ],
     "photo": null,
     "provenance": {
@@ -7931,12 +7871,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-10-1-2",
-    "name": "Twarogowy krem z miodem z jabłkiem i skyrem",
+    "name": "Tosty z kremem twarogowym z jabłkiem",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 360,
+    "yieldGrams": 440,
     "ingredients": [
       {
         "productId": "base:quark-lean",
@@ -7953,12 +7893,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
       }
     ],
     "instructions": [
-      "Rozgnieć twaróg z miodem.",
-      "Podaj z pokrojonymi owocami.",
-      "Podaj ze skyrem."
+      "Opiecz pieczywo. Rozetrzyj twaróg ze skyrem i miodem, rozsmaruj na grzankach i dodaj owoce."
     ],
     "photo": null,
     "provenance": {
@@ -8004,12 +7946,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-10-2-2",
-    "name": "Twarogowy krem z miodem z gruszką i skyrem",
+    "name": "Tosty z kremem twarogowym z gruszką",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 360,
+    "yieldGrams": 440,
     "ingredients": [
       {
         "productId": "base:quark-lean",
@@ -8026,12 +7968,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
       }
     ],
     "instructions": [
-      "Rozgnieć twaróg z miodem.",
-      "Podaj z pokrojonymi owocami.",
-      "Podaj ze skyrem."
+      "Opiecz pieczywo. Rozetrzyj twaróg ze skyrem i miodem, rozsmaruj na grzankach i dodaj owoce."
     ],
     "photo": null,
     "provenance": {
@@ -8077,12 +8021,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-10-3-2",
-    "name": "Twarogowy krem z miodem z bananem i skyrem",
+    "name": "Tosty z kremem twarogowym z bananem",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 360,
+    "yieldGrams": 440,
     "ingredients": [
       {
         "productId": "base:quark-lean",
@@ -8099,12 +8043,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
       }
     ],
     "instructions": [
-      "Rozgnieć twaróg z miodem.",
-      "Podaj z pokrojonymi owocami.",
-      "Podaj ze skyrem."
+      "Opiecz pieczywo. Rozetrzyj twaróg ze skyrem i miodem, rozsmaruj na grzankach i dodaj owoce."
     ],
     "photo": null,
     "provenance": {
@@ -8150,12 +8096,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-10-4-2",
-    "name": "Twarogowy krem z miodem z borówkami i skyrem",
+    "name": "Tosty z kremem twarogowym z borówkami",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 360,
+    "yieldGrams": 440,
     "ingredients": [
       {
         "productId": "base:quark-lean",
@@ -8172,12 +8118,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
       }
     ],
     "instructions": [
-      "Rozgnieć twaróg z miodem.",
-      "Podaj z pokrojonymi owocami.",
-      "Podaj ze skyrem."
+      "Opiecz pieczywo. Rozetrzyj twaróg ze skyrem i miodem, rozsmaruj na grzankach i dodaj owoce."
     ],
     "photo": null,
     "provenance": {
@@ -8223,12 +8171,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "breakfast-b02-10-5-2",
-    "name": "Twarogowy krem z miodem z truskawkami i skyrem",
+    "name": "Tosty z kremem twarogowym z truskawkami",
     "category": "breakfast",
-    "minutes": 5,
+    "minutes": 15,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 360,
+    "yieldGrams": 440,
     "ingredients": [
       {
         "productId": "base:quark-lean",
@@ -8245,12 +8193,14 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:skyr",
         "grams": 100
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
       }
     ],
     "instructions": [
-      "Rozgnieć twaróg z miodem.",
-      "Podaj z pokrojonymi owocami.",
-      "Podaj ze skyrem."
+      "Opiecz pieczywo. Rozetrzyj twaróg ze skyrem i miodem, rozsmaruj na grzankach i dodaj owoce."
     ],
     "photo": null,
     "provenance": {
