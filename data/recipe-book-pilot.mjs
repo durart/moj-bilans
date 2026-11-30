@@ -25332,12 +25332,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-1-1",
-    "name": "Miska ryżowa z kurczakiem i brokułem",
+    "name": "Miska ryżowa w sosie pomidorowym z kurczakiem i brokułem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25354,13 +25354,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25372,12 +25376,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-1-2",
-    "name": "Miska ryżowa z kurczakiem i marchewką",
+    "name": "Miska ryżowa w sosie pomidorowym z kurczakiem i marchewką",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25394,13 +25398,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25412,12 +25420,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-1-3",
-    "name": "Miska ryżowa z kurczakiem i pieczarkami",
+    "name": "Miska ryżowa w sosie pomidorowym z kurczakiem i pieczarkami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25434,13 +25442,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25452,12 +25464,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-1-4",
-    "name": "Miska ryżowa z kurczakiem i pomidorami",
+    "name": "Miska ryżowa w sosie pomidorowym z kurczakiem i pomidorami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25474,13 +25486,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25492,12 +25508,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-1-5",
-    "name": "Miska ryżowa z kurczakiem i kalafiorem",
+    "name": "Miska ryżowa w sosie pomidorowym z kurczakiem i kalafiorem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25514,13 +25530,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25532,12 +25552,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-2-1",
-    "name": "Miska ryżowa z indykiem i brokułem",
+    "name": "Miska ryżowa w sosie pomidorowym z indykiem i brokułem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25554,13 +25574,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25572,12 +25596,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-2-2",
-    "name": "Miska ryżowa z indykiem i marchewką",
+    "name": "Miska ryżowa w sosie pomidorowym z indykiem i marchewką",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25594,13 +25618,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25612,12 +25640,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-2-3",
-    "name": "Miska ryżowa z indykiem i pieczarkami",
+    "name": "Miska ryżowa w sosie pomidorowym z indykiem i pieczarkami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25634,13 +25662,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25652,12 +25684,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-2-4",
-    "name": "Miska ryżowa z indykiem i pomidorami",
+    "name": "Miska ryżowa w sosie pomidorowym z indykiem i pomidorami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25674,13 +25706,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25692,12 +25728,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-2-5",
-    "name": "Miska ryżowa z indykiem i kalafiorem",
+    "name": "Miska ryżowa w sosie pomidorowym z indykiem i kalafiorem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25714,13 +25750,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25732,12 +25772,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-3-1",
-    "name": "Miska ryżowa z łososiem i brokułem",
+    "name": "Miska ryżowa w sosie pomidorowym z łososiem i brokułem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 424,
+    "yieldGrams": 514,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25754,13 +25794,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25772,12 +25816,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-3-2",
-    "name": "Miska ryżowa z łososiem i marchewką",
+    "name": "Miska ryżowa w sosie pomidorowym z łososiem i marchewką",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 424,
+    "yieldGrams": 514,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25794,13 +25838,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25812,12 +25860,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-3-3",
-    "name": "Miska ryżowa z łososiem i pieczarkami",
+    "name": "Miska ryżowa w sosie pomidorowym z łososiem i pieczarkami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 424,
+    "yieldGrams": 514,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25834,13 +25882,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25852,12 +25904,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-3-4",
-    "name": "Miska ryżowa z łososiem i pomidorami",
+    "name": "Miska ryżowa w sosie pomidorowym z łososiem i pomidorami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 424,
+    "yieldGrams": 514,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25874,13 +25926,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25892,12 +25948,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-3-5",
-    "name": "Miska ryżowa z łososiem i kalafiorem",
+    "name": "Miska ryżowa w sosie pomidorowym z łososiem i kalafiorem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 424,
+    "yieldGrams": 514,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25914,13 +25970,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25932,12 +25992,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-4-1",
-    "name": "Miska ryżowa z tofu i brokułem",
+    "name": "Miska ryżowa w sosie pomidorowym z tofu i brokułem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25954,13 +26014,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -25972,12 +26036,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-4-2",
-    "name": "Miska ryżowa z tofu i marchewką",
+    "name": "Miska ryżowa w sosie pomidorowym z tofu i marchewką",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -25994,13 +26058,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26012,12 +26080,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-4-3",
-    "name": "Miska ryżowa z tofu i pieczarkami",
+    "name": "Miska ryżowa w sosie pomidorowym z tofu i pieczarkami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26034,13 +26102,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26052,12 +26124,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-4-4",
-    "name": "Miska ryżowa z tofu i pomidorami",
+    "name": "Miska ryżowa w sosie pomidorowym z tofu i pomidorami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26074,13 +26146,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26092,12 +26168,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-4-5",
-    "name": "Miska ryżowa z tofu i kalafiorem",
+    "name": "Miska ryżowa w sosie pomidorowym z tofu i kalafiorem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26114,13 +26190,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26132,12 +26212,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-5-1",
-    "name": "Miska ryżowa z ciecierzycą i brokułem",
+    "name": "Miska ryżowa w sosie pomidorowym z ciecierzycą i brokułem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26154,13 +26234,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26172,12 +26256,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-5-2",
-    "name": "Miska ryżowa z ciecierzycą i marchewką",
+    "name": "Miska ryżowa w sosie pomidorowym z ciecierzycą i marchewką",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26194,13 +26278,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26212,12 +26300,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-5-3",
-    "name": "Miska ryżowa z ciecierzycą i pieczarkami",
+    "name": "Miska ryżowa w sosie pomidorowym z ciecierzycą i pieczarkami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26234,13 +26322,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26252,12 +26344,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-5-4",
-    "name": "Miska ryżowa z ciecierzycą i pomidorami",
+    "name": "Miska ryżowa w sosie pomidorowym z ciecierzycą i pomidorami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26274,13 +26366,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26292,12 +26388,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-5-5",
-    "name": "Miska ryżowa z ciecierzycą i kalafiorem",
+    "name": "Miska ryżowa w sosie pomidorowym z ciecierzycą i kalafiorem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26314,13 +26410,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26332,12 +26432,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-6-1",
-    "name": "Miska ryżowa z białą fasolą i brokułem",
+    "name": "Miska ryżowa w sosie pomidorowym z białą fasolą i brokułem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26354,13 +26454,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26372,12 +26476,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-6-2",
-    "name": "Miska ryżowa z białą fasolą i marchewką",
+    "name": "Miska ryżowa w sosie pomidorowym z białą fasolą i marchewką",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26394,13 +26498,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26412,12 +26520,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-6-3",
-    "name": "Miska ryżowa z białą fasolą i pieczarkami",
+    "name": "Miska ryżowa w sosie pomidorowym z białą fasolą i pieczarkami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26434,13 +26542,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26452,12 +26564,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-6-4",
-    "name": "Miska ryżowa z białą fasolą i pomidorami",
+    "name": "Miska ryżowa w sosie pomidorowym z białą fasolą i pomidorami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26474,13 +26586,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26492,12 +26608,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-6-5",
-    "name": "Miska ryżowa z białą fasolą i kalafiorem",
+    "name": "Miska ryżowa w sosie pomidorowym z białą fasolą i kalafiorem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 433,
+    "yieldGrams": 523,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26514,13 +26630,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26532,12 +26652,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-7-1",
-    "name": "Miska ryżowa z tuńczykiem i brokułem",
+    "name": "Miska ryżowa w sosie pomidorowym z tuńczykiem i brokułem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 405,
+    "yieldGrams": 495,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26554,13 +26674,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26572,12 +26696,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-7-2",
-    "name": "Miska ryżowa z tuńczykiem i marchewką",
+    "name": "Miska ryżowa w sosie pomidorowym z tuńczykiem i marchewką",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 405,
+    "yieldGrams": 495,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26594,13 +26718,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26612,12 +26740,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-7-3",
-    "name": "Miska ryżowa z tuńczykiem i pieczarkami",
+    "name": "Miska ryżowa w sosie pomidorowym z tuńczykiem i pieczarkami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 405,
+    "yieldGrams": 495,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26634,13 +26762,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26652,12 +26784,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-7-4",
-    "name": "Miska ryżowa z tuńczykiem i pomidorami",
+    "name": "Miska ryżowa w sosie pomidorowym z tuńczykiem i pomidorami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 405,
+    "yieldGrams": 495,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26674,13 +26806,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26692,12 +26828,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-7-5",
-    "name": "Miska ryżowa z tuńczykiem i kalafiorem",
+    "name": "Miska ryżowa w sosie pomidorowym z tuńczykiem i kalafiorem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 405,
+    "yieldGrams": 495,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26714,13 +26850,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26732,12 +26872,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-8-1",
-    "name": "Miska ryżowa z jajkiem i brokułem",
+    "name": "Miska ryżowa w sosie pomidorowym z jajkiem i brokułem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 387,
+    "yieldGrams": 477,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26754,13 +26894,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26772,12 +26916,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-8-2",
-    "name": "Miska ryżowa z jajkiem i marchewką",
+    "name": "Miska ryżowa w sosie pomidorowym z jajkiem i marchewką",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 387,
+    "yieldGrams": 477,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26794,13 +26938,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26812,12 +26960,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-8-3",
-    "name": "Miska ryżowa z jajkiem i pieczarkami",
+    "name": "Miska ryżowa w sosie pomidorowym z jajkiem i pieczarkami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 387,
+    "yieldGrams": 477,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26834,13 +26982,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26852,12 +27004,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-8-4",
-    "name": "Miska ryżowa z jajkiem i pomidorami",
+    "name": "Miska ryżowa w sosie pomidorowym z jajkiem i pomidorami",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 387,
+    "yieldGrams": 477,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26874,13 +27026,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -26892,12 +27048,12 @@ export const RECIPE_DRAFTS = [
   },
   {
     "id": "lunch-b02-9-8-5",
-    "name": "Miska ryżowa z jajkiem i kalafiorem",
+    "name": "Miska ryżowa w sosie pomidorowym z jajkiem i kalafiorem",
     "category": "lunch",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 387,
+    "yieldGrams": 477,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -26914,13 +27070,17 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "base:oil-rapeseed",
         "grams": 10
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 100
       }
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Podaj przygotowane składniki razem."
+      "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
