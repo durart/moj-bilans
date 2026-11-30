@@ -13,6 +13,10 @@ const baseline = await mkdtemp(join(tmpdir(), 'bilans-baseline-'));
 const archive = join(baseline, 'baseline.tar');
 execFileSync('git', ['archive', '--output', archive, '56f3b86163eee9bde75674fd09e412f9d9403303']);
 execFileSync('tar', ['-xf', archive, '-C', baseline]);
+const rollbackRoot = await mkdtemp(join(tmpdir(), 'bilans-rollback-320-'));
+const rollbackArchive = join(rollbackRoot,'baseline.tar');
+execFileSync('git',['archive','--output',rollbackArchive,'d69e8ff18a9396858dcd3a3a0b2241b82ffca312']);
+execFileSync('tar',['-xf',rollbackArchive,'-C',rollbackRoot]);
 let serving = baseline;
 let brokenRequiredAsset = false;
 let workerRevision = '1';
@@ -27,6 +31,9 @@ const server = http.createServer(async (request, response) => {
     if (serving === root && file.endsWith('/sw.js')) {
       const cacheVersion = file.startsWith('/preview/') ? testRevision : rootRevision;
       bytes = Buffer.from(bytes.toString().replaceAll(cacheVersion, cacheVersion + '-rc' + workerRevision));
+    }
+    if (serving === rollbackRoot && file === '/sw.js') {
+      bytes = Buffer.from(bytes.toString().replace('v320-smart-barcode-2','v320-smart-barcode-rollback-1'));
     }
     response.writeHead(200, { 'Content-Type': mime[extname(file)] || 'application/octet-stream', 'Cache-Control':'no-store' });
     response.end(bytes);
@@ -187,18 +194,18 @@ try {
     await test.waitForFunction(() => new Promise(resolve => {
       const request=indexedDB.open('moj-bilans-preview-copies-v27',1);
       request.onsuccess=() => { const db=request.result; const read=db.transaction('copies').objectStore('copies').getAll();
-        read.onsuccess=() => { resolve(read.result.some(row => JSON.parse(row.json).goals.kcal === 2100)); db.close(); };
+        read.onsuccess=() => { resolve(read.result.some(row => row.kind !== 'before-restore' && JSON.parse(row.json).goals.kcal === 2100)); db.close(); };
       };
     }));
     await test.locator('#localBackupRefresh').click();
-    await test.locator('[data-local-restore]').first().waitFor();
+    await test.locator('[data-local-restore="'+today+'"]').waitFor();
     await test.locator('#np21VerifyBackup').click();
     await test.waitForFunction(() => document.querySelector('#np21BackupHealth').textContent.includes('Sprawdzono kopię'));
     const promise = test.waitForEvent('download');
-    await test.locator('[data-local-download]').first().click();
+    await test.locator('[data-local-download="'+today+'"]').click();
     const copy = JSON.parse(await readFile(await (await promise).path(),'utf8'));
     assert.equal(copy.goals.kcal,2100);
-    await test.locator('[data-local-restore]').first().click();
+    await test.locator('[data-local-restore="'+today+'"]').click();
     await test.waitForFunction(() => document.querySelector('#localBackupStatus').textContent.includes('Przywrócono lokalny punkt'));
     assert.equal((await stored()).goals.kcal,2100);
   });
@@ -304,6 +311,36 @@ try {
     assert.ok(failedAssetRequests > failuresBefore);
     assert.equal(await empty.evaluate(() => navigator.serviceWorker.controller),null);
     await incomplete.close(); brokenRequiredAsset=false;
+  });
+  await check('Rollback 3.2.1 to 3.2.0 with fresh cache preserves current data and offline access', async () => {
+    const rollbackContext = await browser.newContext({serviceWorkers:'allow'});
+    const p = await rollbackContext.newPage();
+    p.on('pageerror',error=>errors.push(error.stack||String(error)));
+    await p.addInitScript(fixture=>{if(!localStorage.getItem('moj-bilans-v1'))localStorage.setItem('moj-bilans-v1',JSON.stringify(fixture));},fixture);
+    await p.goto(base);
+    await p.evaluate(()=>navigator.serviceWorker.ready);
+    await p.reload();
+    await p.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('gotowy do bezpiecznego zapisu'));
+    await p.locator('[data-water="250"]').first().click();
+    const before=await p.evaluate(()=>localStorage.getItem('moj-bilans-v1'));
+    serving=rollbackRoot;
+    await p.locator('.nav-item[data-page="settings"]').click();
+    await p.locator('#np21CheckUpdate').click();
+    await p.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration())?.waiting);
+    const navigation=p.waitForNavigation();
+    await p.locator('#np21ReloadUpdate').click();
+    await navigation;
+    assert.match(await p.locator('#appVersion').innerText(),/3\.2\.0/);
+    assert.equal(await p.evaluate(()=>localStorage.getItem('moj-bilans-v1')),before);
+    assert.ok((await p.evaluate(()=>caches.keys())).includes('moj-bilans-cache-v320-smart-barcode-rollback-1'));
+    await rollbackContext.setOffline(true);
+    await p.goto(base+'?rollback=1');
+    assert.equal(await p.evaluate(()=>localStorage.getItem('moj-bilans-v1')),before);
+    await p.locator('[data-water="250"]').first().click();
+    const after=await p.evaluate(()=>JSON.parse(localStorage.getItem('moj-bilans-v1')));
+    assert.equal(after.water.length,JSON.parse(before).water.length+1);
+    await rollbackContext.close();
+    serving=root;
   });
   assert.deepEqual(errors,[]);
   console.log(`STABILITY 2.7.1: ${passed} browser scenarios passed; no page errors.`);

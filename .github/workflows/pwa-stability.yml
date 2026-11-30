@@ -32,7 +32,9 @@ jobs:
       - name: Run regression tests
         run: npm test
       - name: Validate backup records and staging parity
-        run: node test_backup_validation.mjs && node test_staging_parity.mjs && node preview/verify-staging.mjs
+        run: node test_backup_validation.mjs && node test_staging_parity.mjs && node preview/verify-staging.mjs && node release-tests/verify-preview-assets.mjs
+      - name: Verify backward data compatibility against rollback baseline
+        run: node release-tests/data-integrity-rollback.mjs
       - name: Negative release contract checks
         run: node --test tests/release-contract.test.mjs
       - name: Verify cache revision for changed runtime assets
@@ -46,7 +48,7 @@ jobs:
       - name: Package isolated staging for review
         uses: actions/upload-artifact@v4
         with:
-          name: moj-bilans-271-staging
+          name: moj-bilans-staging-${{ github.sha }}
           path: preview/
           if-no-files-found: error
           retention-days: 14
@@ -70,6 +72,10 @@ jobs:
         run: node release-tests/stage1-data-safety-browser.mjs
       - name: Smart Barcode browser acceptance
         run: node release-tests/smart-barcode-browser.mjs
+      - name: Data integrity 3.2.1 conflict and checkpoint acceptance
+        run: node release-tests/data-integrity-browser.mjs
+      - name: Exact staging-only archive mixed-version qualification
+        run: node release-tests/data-integrity-mixed-staging.mjs
       - name: Existing diary and offline regression
         run: node release-tests/np-v2-production-acceptance.mjs
       - name: Daily Focus regression
@@ -79,74 +85,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: stability-271-screenshots
+          name: pwa-regression-screenshots-${{ github.sha }}
           path: test-artifacts/
           if-no-files-found: ignore
 
-  publish-preview:
-    needs: [verify, browser]
-    if: github.event_name == 'pull_request' && github.event.pull_request.head.ref == 'feature/daily-energy-balance' && github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: ubuntu-24.04
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-          ref: ${{ github.sha }}
-      - name: Rebuild preview from tested refactor commit
-        run: node build-staging.mjs
-      - name: Publish only isolated preview directory to Pages branch
-        shell: bash
-        run: |
-          set -euo pipefail
-          git fetch origin main
-          git worktree add -B preview-release /tmp/moj-bilans-preview origin/main
-          mkdir -p /tmp/moj-bilans-preview/preview
-          echo "Source preview revision: $(git rev-parse HEAD)"
-          echo "Source preview version: $(grep -o 'TEST · Mój Bilans 3.1.0' preview/index.html | head -1)"
-          rsync -a --delete preview/ /tmp/moj-bilans-preview/preview/
-          sha256sum preview/index.html /tmp/moj-bilans-preview/preview/index.html
-          git -C /tmp/moj-bilans-preview ls-files -v preview/index.html
-          git -C /tmp/moj-bilans-preview diff --stat -- preview/index.html
-          git -C /tmp/moj-bilans-preview status --short -- preview/
-          cd /tmp/moj-bilans-preview
-          git add -A -- preview/
-          if git diff --cached --quiet; then
-            echo "Preview already up to date"
-            exit 0
-          fi
-          if git diff --cached --name-only | grep -v '^preview/'; then
-            echo "Refusing to modify production paths" >&2
-            exit 1
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "test(staging): publish isolated Mój Bilans 3.1.0 preview"
-          git push origin HEAD:main
-
-  live-preview:
-    needs: [publish-preview]
-    runs-on: ubuntu-24.04
-    steps:
-      - name: Verify public staging release and isolated worker
-        shell: bash
-        run: |
-          set -euo pipefail
-          URL="https://durart.github.io/moj-bilans/preview/"
-          for attempt in {1..12}; do
-            if curl --fail --silent --show-error --location "$URL" -o /tmp/bilans-preview.html &&
-               grep -q 'TEST · Mój Bilans 3.1.0' /tmp/bilans-preview.html &&
-               grep -q 'v310-resting-default-preview-1' <(curl --fail --silent --show-error --location "${URL}sw.js") &&
-               grep -q 'DEFAULT_RESTING_KCAL = 2318' <(curl --fail --silent --show-error --location "${URL}ui/energy-balance.js?v=3.1.0"); then
-              break
-            fi
-            sleep 10
-          done
-          grep -q 'TEST · Mój Bilans 3.1.0' /tmp/bilans-preview.html
-          grep -q 'moj-bilans-preview' <(curl --fail --silent --show-error --location "${URL}sw.js")
-          grep -q 'v310-resting-default-preview-1' <(curl --fail --silent --show-error --location "${URL}sw.js")
-          grep -q 'DEFAULT_RESTING_KCAL = 2318' <(curl --fail --silent --show-error --location "${URL}ui/energy-balance.js?v=3.1.0")
-          grep -q 'moj-bilans-preview' <(curl --fail --silent --show-error --location "${URL}app.js?v=3.1.0")
-          grep -q 'MojBilansBackup' <(curl --fail --silent --show-error --location "${URL}backup-validation.js?v=2.7.1")
-          echo "PASS public staging reachable with isolated PWA, diary and backup validator"
