@@ -46,6 +46,11 @@ try {
       ctx.fillRect(0, 0, 32, 32);
       const stream = canvas.captureStream(10);
       window.testCameraStream = stream;
+      const timer = setInterval(() => {
+        if (stream.getTracks().every(track => track.readyState === 'ended')) { clearInterval(timer); return; }
+        ctx.fillStyle = ctx.fillStyle === '#000000' ? '#ffffff' : '#000000';
+        ctx.fillRect(0, 0, 32, 32);
+      }, 100);
       return stream;
     } });
   }, { fixture, key, code });

@@ -34,6 +34,7 @@ assert.equal(ownProductUpdate(Array.from({ length: 5000 }, () => legacy), second
 assert.deepEqual(ownProductUpdate([legacy], second).products, [second, legacy]);
 const html = readFileSync('index.html', 'utf8');
 const sw = readFileSync('sw.js', 'utf8');
-assert.ok(html.indexOf('domain/products.js?v=3.2.0') < html.indexOf('app.js?v=' + releaseVersion + ''));
+assert.ok(html.indexOf('domain/products.js?v=3.2.0') >= 0);
+assert.ok(html.indexOf('domain/products.js?v=3.2.0') < html.indexOf('app.js?v=' + releaseVersion));
 assert.match(sw, /domain\/products\.js\?v=3\.2\.0/);
 console.log('Product identity and source provenance compatibility verified.');
