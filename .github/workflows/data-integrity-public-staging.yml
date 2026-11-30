@@ -1,0 +1,21 @@
+name: Data Integrity public staging verification
+on:
+  push:
+    branches: [verify/data-integrity-live-3.2.1]
+permissions:
+  contents: read
+jobs:
+  public-staging:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser test dependency
+        run: npm install --no-save --package-lock=false playwright@1.58.2 && npx playwright install --with-deps chromium
+      - name: Verify published assets and mixed-version PWA isolation
+        run: node release-tests/data-integrity-public-staging.mjs
