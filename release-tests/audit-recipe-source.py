@@ -20,6 +20,7 @@ cats=collections.Counter()
 units=collections.Counter()
 candidates=[]
 metric_records=[]
+meal_records=[]
 names=set()
 for row in records:
     text=by_id.get(row["id"])
@@ -51,6 +52,8 @@ for row in records:
         continue
     names.add(norm)
     has_metric=all(isinstance(i.get("qty"),(int,float)) and i["qty"]>0 and i.get("unit") in ("g","kg","ml","l") for i in ing)
+    if category in ("breakfast", "lunch", "dinner"):
+        meal_records.append({"id": row["id"], "source_record": row, "polish_record": text, "review": "pending", "nutrition_review": "pending", "photo_review": "pending"})
     if has_metric:
         stats["fully_metric"]+=1
         metric_records.append({"id": row["id"], "source_record": row, "polish_record": text, "review": "pending", "nutrition_review": "pending", "photo_review": "pending"})
@@ -77,3 +80,9 @@ for entry in metric_records:
             raise ValueError("Invalid metric quantity")
 (out/"metric-records.json").write_text(json.dumps(metric_records, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
 print("METRIC_EXPORT_VALIDATED " + str(len(metric_records)))
+
+if len(meal_records) != 372 or len({r["id"] for r in meal_records}) != 372:
+    raise ValueError("Pinned meal candidate count or uniqueness changed")
+meal_records.sort(key=lambda r: ({"breakfast": 0, "lunch": 1, "dinner": 2}[r["source_record"]["category"]], r["id"]))
+(out/"meal-records.json").write_text(json.dumps(meal_records, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
+print("MEAL_EXPORT_VALIDATED " + str(len(meal_records)))
