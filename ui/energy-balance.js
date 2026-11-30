@@ -63,6 +63,7 @@
     get('energyConfirmed').textContent = '';
     get('energyPreviousWeek').textContent = '';
     get('energyWeightTrend').textContent = '';
+    get('energyTdee').textContent = '';
     if (!summary) return;
     if (model) {
       const c = model.confirmed, r = model.coverage;
@@ -83,6 +84,12 @@
           message+=' Trend nie jest pomiarem tkanki tłuszczowej.';
         }
         get('energyWeightTrend').textContent=message;
+      }
+      if (model.tdee) {
+        const t=model.tdee;
+        const reasons={period:'potrzebny pełny okres 28 dni',intake:'potrzebne wszystkie 28 potwierdzonych dni',weights:'potrzebne min. 8 rozłożonych w czasie ważeń',unstable:'zbyt duże wahania lub tempo zmian masy',uncertain:'zbyt duża niepewność oszacowania'};
+        get('energyTdee').textContent=t.value===null?'Szacowane TDEE: brak wyniku — '+(reasons[t.reason]??'za mało danych')+'.':
+          'Orientacyjne TDEE z ostatnich 28 zakończonych dni: '+format(t.value)+' (zakres wrażliwości '+format(t.low)+' – '+format(t.high)+'). To przybliżenie, nie pomiar ani przedział ufności. Nie zmieniono celu.';
       }
       if (model.previousWeek) {
         const p = model.previousWeek.confirmed;

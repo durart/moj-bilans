@@ -265,6 +265,22 @@
     }));
   }
   function productRow(p, group, i) { const favorite = state.productFavorites.includes(favoriteProductKey(p)); return `<div class="compact-item"><div><strong>${safeText(p.name)}</strong><small>${nf1.format(p.nutrients?.kcal ?? 0)} kcal / 100 g${p.brand ? ` · ${safeText(p.brand)}` : ''}${p.ean ? ` · EAN ${safeText(p.ean)}` : ''}</small></div><div class="favorite-actions">${group === 'custom' ? `<button type="button" data-edit-custom="${i}">Edytuj</button>` : ''}<button type="button" data-product-favorite data-product-group="${group}" data-index="${i}" aria-pressed="${favorite}" aria-label="${favorite ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}: ${safeText(p.name)}">${favorite ? '★' : '☆'}</button><button type="button" data-product-group="${group}" data-index="${i}">+ Dodaj</button></div></div>`; }
+  function estimateCurrentTdee(today) {
+    const end=toDate(today); end.setDate(end.getDate()-1);
+    const range=window.MojBilansHistory.periodRange('28d',end);
+    const history=window.MojBilansHistory.historySummary(state.entries,range.from,range.to);
+    return globalThis.MojBilansEnergy.estimateTdee(history,state.dayConfirmations??[],window.NPBody25.normalizedWeights(state.weights),today);
+  }
+  // Internal read-only contract for future nutrition assistant and ingredient matching.
+  function currentNutritionContext() {
+    if(storageFault) return null;
+    const today=todayKey(), stats=window.MojBilansHistory;
+    const day=stats.historySummary(state.entries,today,today).days[0];
+    const range=stats.periodRange('28d');
+    const trend=window.NPBody25.periodProgress(state.weights,range.from,range.to,state.weightGoal);
+    return globalThis.MojBilansEnergy.nutritionContext(day,state.goals,today,(state.dayConfirmations??[]).includes(today),trend,estimateCurrentTdee(today));
+  }
+  Object.defineProperty(globalThis,'MojBilansNutritionContext',{value:Object.freeze({read:currentNutritionContext}),writable:false});
   function renderHistory() {
     const stats = window.MojBilansHistory;
     const today = todayKey();
@@ -311,6 +327,7 @@
       if (historyPeriod === 'lastWeek') model.previousWeek = energy.report(state.energyExpenditure ?? [],
         stats.historySummary(state.entries, dateKey(prevStart), dateKey(prevEnd)), state.dayConfirmations ?? [], today);
       model.weight = window.NPBody25.periodProgress(state.weights, summary.from, summary.to, state.weightGoal);
+      model.tdee = estimateCurrentTdee(today);
       globalThis.MojBilansEnergyUI.render(model.recorded, model);
     }
     const average = summary.averages;
