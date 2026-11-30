@@ -45,5 +45,35 @@
     }
     return candidates;
   }
-  globalThis.MojBilansMealCandidates=Object.freeze({collect,group,recipeCandidate});
+  // Contract for 3.4.1: catalog recipes use the existing recipe arithmetic and
+  // explicit ingredient identities. Ingredient availability is a separate concern.
+  function catalogCandidate(record){
+    if(!record||typeof record.id!=='string'||!/^[-a-z0-9_]{1,80}$/.test(record.id)||
+       !['breakfast','lunch','dinner','snack','dessert','smoothie'].includes(record.category)||
+       !Number.isInteger(record.minutes)||record.minutes<1||record.minutes>1440||
+       !Number.isInteger(record.servings)||record.servings<1||record.servings>100||
+       !Array.isArray(record.instructions)||!record.instructions.length||record.instructions.length>30||
+       record.instructions.some(s=>typeof s!=='string'||!s.trim()||s.length>2000)||
+       typeof record.image!=='string'||record.image!=='assets/recipes/'+record.id+'.webp'||
+       !Array.isArray(record.ingredients)||!record.ingredients.length||
+       record.ingredients.some(i=>!i||typeof i.productId!=='string'||!i.productId.trim()||i.productId.length>300||
+         !known(i.grams)||Number(i.grams)<=0||!keys.every(k=>known(i[k])))||
+       !['known','unknown'].includes(record.allergenStatus)||!Array.isArray(record.allergens)||
+       record.allergens.some(a=>!E.allergens.includes(a)))return null;
+    const candidate=recipeCandidate({...record,verification:'recipe-explicit-values'});
+    if(!candidate)return null;
+    const grams=Number(record.yieldGrams)/record.servings;
+    if(!Number.isFinite(grams)||grams<=0||grams>100000)return null;
+    const per100=globalThis.MojBilansRecipesDomain.nutrientsPer100(record);
+    const result={...candidate,id:'catalog:'+record.id,source:'catalog',grams,
+      nutrients:Object.fromEntries(keys.map(k=>[k,per100[k]*grams/100])),
+      allergenStatus:record.allergenStatus,allergens:[...new Set(record.allergens)],
+      estimated:true,signature:JSON.stringify(['catalog-recipe',record.id,grams,candidate.signature])};
+    return E.validCandidate(result)?result:null;
+  }
+  function evaluateCatalog(records,context,options={}){
+    if(!Array.isArray(records))return [];
+    return E.rank(records.map(catalogCandidate).filter(Boolean),context,options);
+  }
+  globalThis.MojBilansMealCandidates=Object.freeze({version:1,collect,group,recipeCandidate,catalogCandidate,evaluateCatalog});
 })();

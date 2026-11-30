@@ -210,7 +210,7 @@ byId('recipeSave').addEventListener('click', () => {
     ingredients.some(item => Number(item.grams) > 0);
   if (!valid) { byId('recipeMessage').textContent = 'Uzupełnij nazwę, masę gotowego dania i składniki.'; return; }
   const old = api.getRecipes().find(item => item.id === editingId);
-  const recipe = { id: editingId || makeId(), name, yieldGrams, ingredients: structuredClone(ingredients), favorite: Boolean(old?.favorite), verification: 'recipe-explicit-values' };
+  const recipe = { id: editingId || makeId(), name, yieldGrams, ingredients: structuredClone(ingredients), favorite: Boolean(old?.favorite), verification: old && old.verification !== 'recipe-explicit-values' ? 'recipe-unverified' : 'recipe-explicit-values' };
   if (!api.saveRecipe(recipe)) { byId('recipeMessage').textContent = 'Nie udało się zapisać przepisu.'; return; }
   reset(); editorVisible(false); renderList(); byId('recipeMessage').textContent = 'Przepis zapisany.';
 });

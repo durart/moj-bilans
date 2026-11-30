@@ -72,15 +72,17 @@
   }
   function rank(candidates,context,options={}){
     if(!Array.isArray(candidates)||!context||context.confirmed)return [];
-    const seen=new Set(), results=[];
+    const results=[];
     for(const candidate of candidates){
       const assessment=assess(candidate,context,options);
-      if(!assessment.eligible||seen.has(candidate.signature))continue;
-      seen.add(candidate.signature);results.push({candidate,assessment});
+      if(!assessment.eligible)continue;
+      results.push({candidate,assessment});
     }
-    return results.sort((a,b)=>(b.assessment.score??-Infinity)-(a.assessment.score??-Infinity)||
+    const sorted=results.sort((a,b)=>(b.assessment.score??-Infinity)-(a.assessment.score??-Infinity)||
       Number(b.assessment.reliable)-Number(a.assessment.reliable)||Number(Boolean(b.candidate.favorite))-Number(Boolean(a.candidate.favorite))||
       a.candidate.id.localeCompare(b.candidate.id));
+    const seen=new Set();
+    return sorted.filter(({candidate})=>{if(seen.has(candidate.signature))return false;seen.add(candidate.signature);return true;});
   }
   globalThis.MojBilansNutritionAssistant=Object.freeze({version:1,keys,allergens,known,normalize,validPortion,validCandidate,advice,assess,rank});
 })();
