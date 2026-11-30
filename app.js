@@ -229,7 +229,8 @@
     $$('[data-addmeal]').forEach(b => b.addEventListener('click', () => openModal(b.dataset.addmeal)));
     $$('[data-viewentry]').forEach(b => b.addEventListener('click', () => openEntryDialog(b.dataset.viewentry)));
     $$('[data-favmeal]').forEach(b => b.addEventListener('click', () => saveFavoriteMeal(b.dataset.favmeal)));
-    $$('[data-copymeal]').forEach(b => b.addEventListener('click', () => openCopyDialog(b.dataset.copymeal)));
+    $('[data-copymeal]').forEach(b => b.addEventListener('click', () => openCopyDialog(b.dataset.copymeal)));
+    globalThis.MojBilansNutritionAssistantUI.render();
   }
   const favoriteProductKey = p => productKey(p);
   function toggleProductFavorite(product) {
@@ -433,6 +434,28 @@
       return true;
     }
   };
+  function assistantCandidates() {
+    if(storageFault)return [];
+    return globalThis.MojBilansMealCandidates.collect(state.recipes,state.favorites,state.entries,
+      globalThis.MojBilansRecentDiary.recentDiary(state.entries),Object.fromEntries(MEALS.map(m=>[m.id,m.name])));
+  }
+  function addAssistantPortion(request) {
+    if(storageFault||state.selectedDate!==todayKey()||!mealValid(request.meal))return false;
+    const context=currentNutritionContext();
+    if(!context||context.confirmed)return false;
+    const candidate=assistantCandidates().find(c=>c.id===request.id&&c.signature===request.signature);
+    if(!candidate)return false;
+    const assessment=globalThis.MojBilansNutritionAssistant.assess(candidate,context,{...request.options,scale:request.scale});
+    if(!assessment.eligible||assessment.totals.kcal===null)return false;
+    if(candidate.source==='recipe')return globalThis.MojBilansRecipes.addPortion({recipeId:candidate.sourceId,grams:assessment.grams,meal:request.meal,date:todayKey()});
+    const items=candidate.source==='favorite'?state.favorites.find(f=>f.id===candidate.sourceId)?.items:
+      entriesFor(candidate.sourceId.slice(0,10),candidate.sourceId.slice(11));
+    if(!items?.length)return false;
+    const rows=items.map(e=>({...cloneProductEntry(e),grams:Number(e.grams)*request.scale,id:productId(),date:todayKey(),meal:request.meal}));
+    if(rows.some(e=>!Number.isFinite(e.grams)||e.grams<0.000001||e.grams>100000))return false;
+    if(!commitMutation(draft=>{draft.entries.push(...rows);rows.forEach(e=>{draft.portions[productKey(e)]=e.grams;});}))return false;
+    renderAll();return true;
+  }
   function renderAll() { renderJournal(); renderProducts(); renderHistory(); renderWeight(); renderMeasurements(); renderSettings(); }
   function showPage(page) { globalThis.MojBilansNavigation.showPage(page, renderAll); }
   // "Ostatnie" powstaje WYŁĄCZNIE z już zapisanych wpisów dziennika.
@@ -1657,6 +1680,7 @@
   }
 
   function bind() {
+    globalThis.MojBilansNutritionAssistantUI.bind({context:currentNutritionContext,candidates:assistantCandidates,add:addAssistantPortion,isToday:()=>state.selectedDate===todayKey()});
     $('#futureConfirmationRepair').addEventListener('click', () => {
       if (!confirm('Usunąć wyłącznie potwierdzenia przyszłych dni? Posiłki i inne dane pozostaną bez zmian.')) return;
       if (commitMutation(draft => { draft.dayConfirmations = (draft.dayConfirmations ?? []).filter(date => date <= todayKey()); })) renderAll();
