@@ -47,17 +47,20 @@
       generation++; pending = false; held = false;
       const done = release; release = null; done?.();
     }
+    function assertUnchanged() {
+      if (storage.getItem(key) !== baseline) throw Error('Dane zmieniono w innym oknie. Odśwież aplikację przed zapisem lub eksportem.');
+      return baseline;
+    }
     function assertCurrent() {
       if (!held) throw Error('Brak blokady zapisu. Zamknij inne okno i odśwież aplikację.');
-      if (storage.getItem(key) !== baseline) throw Error('Dane zmieniono w innym oknie. Odśwież aplikację przed zapisem.');
-      return baseline;
+      return assertUnchanged();
     }
     function guardedWrite(json) {
       assertCurrent();
       write(storage, key, json);
       baseline = json;
     }
-    return Object.freeze({ acquire, close, assertCurrent, write: guardedWrite, isWriter: () => held });
+    return Object.freeze({ acquire, close, assertCurrent, assertUnchanged, write: guardedWrite, isWriter: () => held });
   }
 
   globalThis.MojBilansStorage = Object.freeze({ read, write, createWriteGuard });

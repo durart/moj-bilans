@@ -82,6 +82,7 @@
   const writeGuard = globalThis.MojBilansStorage.createWriteGuard(localStorage, STORAGE_KEY, initialRaw, navigator.locks, message => {
     if (message) saveStatus(message, true);
     else if (!storageFault) saveStatus('Dziennik gotowy do bezpiecznego zapisu.');
+    renderStorageHealth();
   });
   const save = () => {
     if (storageFault) {
@@ -350,6 +351,18 @@
   }
   function renderSettings() {
     globalThis.MojBilansSettingsUI.render(state, $, goalField, normalizedDate, isNumber, window.NPGoalCalculatorUI);
+    renderStorageHealth();
+  }
+  function renderStorageHealth() {
+    const status = $('#np21DataHealth');
+    if (!status) return;
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      const bytes = new Blob([raw || '']).size;
+      status.textContent = 'Dziennik: ' + sizeLabel(bytes) + ' • ' +
+        (storageFault ? 'wymaga kontroli' : writeGuard.isWriter() ? 'blokada zapisu aktywna' : 'tylko odczyt') +
+        ' • limit pliku kopii: 5 MB (dostępna pamięć może być mniejsza).';
+    } catch { status.textContent = 'Nie można odczytać informacji o pamięci.'; }
   }
   const { validateRecipes, nutrientsPer100 } = globalThis.MojBilansRecipesDomain;
   window.MojBilansRecipes = {
@@ -841,13 +854,16 @@
   }
   function exportData() {
     if (storageFault) {
-      if (initialRaw !== null && confirm('Dane wymagają naprawy. Pobrać niezmienioną surową kopię ratunkową? Nie jest to zwykła kopia do importu.')) {
-        downloadJson(initialRaw, 'moj-bilans-ratunkowy-' + todayKey() + '.json');
-        setDownloadStatus('Pobrano surową kopię ratunkową. Dane urządzenia pozostały bez zmian.', true);
-      } else setDownloadStatus('Nie eksportowano zastępczego stanu. Zabezpiecz oryginalną pamięć.', true);
+      try {
+        if (initialRaw !== null && confirm('Dane wymagają naprawy. Pobrać niezmienioną surową kopię ratunkową? Nie jest to zwykła kopia do importu.')) {
+          downloadJson(initialRaw, 'moj-bilans-ratunkowy-' + todayKey() + '.json');
+          setDownloadStatus('Rozpoczęto pobieranie surowej kopii ratunkowej. Sprawdź plik w folderze Pobrane.', true);
+        } else setDownloadStatus('Nie eksportowano zastępczego stanu. Zabezpiecz oryginalną pamięć.', true);
+      } catch (error) { setDownloadStatus('Nie można pobrać kopii ratunkowej: ' + error.message, true); }
       return;
     }
     try {
+      writeGuard.assertUnchanged();
       const stamp = new Date();
       const time = [stamp.getHours(), stamp.getMinutes(), stamp.getSeconds()].map(v => String(v).padStart(2, '0')).join('-');
       const name = `moj-bilans-${todayKey()}_${time}.json`;
@@ -872,6 +888,7 @@
     const name = `moj-bilans-${todayKey()}_${time}.json`;
     let json;
     try {
+      writeGuard.assertUnchanged();
       const payload = snapshot();
       json = window.MojBilansBackup.serialize(payload);
     } catch (error) {
@@ -1474,7 +1491,7 @@
   async function saveAutomaticLocalCopy() {
     try {
       if (storageFault || restoreInProgress || !writeGuard.isWriter()) return;
-      writeGuard.assertCurrent();
+      const expectedRaw = writeGuard.assertCurrent();
       const payload = globalThis.MojBilansBackup.serialize(snapshot());
       const now = new Date();
       const record = {
@@ -1483,6 +1500,7 @@
       };
       const db = await openLocalBackupDb();
       try {
+        if (writeGuard.assertCurrent() !== expectedRaw) return;
         await dbOperation(db, 'readwrite', store => store.put(record));
         const readback = await dbOperation(db, 'readonly', store => store.get(record.id));
         if (!readback || readback.json !== record.json || readback.bytes !== record.bytes) {
@@ -1721,12 +1739,13 @@
   function changeDay(days) { const d = toDate(state.selectedDate); d.setDate(d.getDate() + days); state.selectedDate = dateKey(d); renderAll(); }
   bind(); renderAll();
   if (!storageFault) writeGuard.acquire();
-  window.addEventListener('pagehide', () => writeGuard.close());
+  window.addEventListener('pagehide', () => { clearTimeout(autoBackupTimer); writeGuard.close(); });
   window.addEventListener('pageshow', event => { if (event.persisted && !storageFault) writeGuard.acquire(); });
   window.addEventListener('storage', event => {
     if (event.key === STORAGE_KEY || event.key === null) {
       clearTimeout(autoBackupTimer);
       saveStatus('Dane zmieniono w innym oknie. Odśwież aplikację przed zapisem.', true);
+      renderStorageHealth();
     }
   });
   saveStatus(storageFault || (saved?.entries ? 'Wczytano zapisany dziennik z tego urządzenia.' : 'Dziennik jest pusty — nowe dane będą zapisywane na tym urządzeniu.'), !!storageFault);

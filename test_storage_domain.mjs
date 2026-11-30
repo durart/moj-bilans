@@ -62,6 +62,7 @@ const fresh = createWriteGuard(storage, productionKey, storage.getItem(productio
 fresh.acquire(); await tick(); assert.ok(fresh.isWriter());
 storage.setItem(productionKey, '{"entries":[]}');
 assert.throws(() => fresh.write(initial), /innym oknie/);
+assert.throws(() => fresh.assertUnchanged(), /innym oknie/);
 fresh.close(); isolated.close();
 const unsupported = createWriteGuard(storage, productionKey, storage.getItem(productionKey), undefined);
 unsupported.acquire(); assert.throws(() => unsupported.write(initial), /blokady/);
