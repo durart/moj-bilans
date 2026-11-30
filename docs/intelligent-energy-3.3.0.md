@@ -22,3 +22,6 @@ Use a temporary archive of the exact 3.2.1 production commit with a minimal sche
 Confirmed-pair summary displays separate mean intake/expenditure, balance and count; legacy unconfirmed days remain provisional. Context also exposes the existing weight target, with no hard-coded user values. Legacy cache assertions use exact HTML/SW reference parity instead of stale fixed version strings.
 
 Expanded browser qualification exercises exact 3.2.1 to 3.3.0 PWA update, malformed v7 rejection, same-date food edit invalidation, isolated preview confirmation and explicit unavailable comparison when full weekly data are missing.
+
+## Exact staging qualification
+Preview-only candidate 1edfa783a28f801f8bf5bab1a594542114353814 from runtime e45170fc6b584fae03f1dc1c8a96fbc8a7bba432. 241 non-preview blobs remain unchanged; 64 assets, 61 exact and three deterministic environment transformations. New browser test archives the exact candidate (never rebuilds its preview), serves 3.2.1 and 3.3.0 together, checks all 128 served assets by SHA-256, full-week comparison, eight invalid v7 imports, v6/v7 checkpoint compatibility, TDEE context, and offline confirmation isolation. Rollback browser test now exports/reimports v7 and checks food edit invalidation after compatibility downgrade. No runtime edits in this qualification.

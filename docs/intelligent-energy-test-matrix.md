@@ -79,7 +79,9 @@ Planned scenario count: 80. Tests not claimed passed until exact commit CI. Brow
 | IE-74 | Invalid v7 import blocks | stability browser (full-week incomplete comparison only) |
 | IE-75 | Same-date edit invalidates in browser | stability browser (full-week incomplete comparison only) |
 | IE-76 | Staging isolated confirmation | stability browser (full-week incomplete comparison only) |
-| IE-77 | Full previous-week comparison | stability browser (full-week incomplete comparison only) |
+| IE-77 | Full previous-week comparison | intelligent-energy-mixed-staging.mjs, exact committed archive |
 | IE-78 | Public staging hashes | after approval |
 | IE-79 | Android physical acceptance | after approval |
 | IE-80 | Public production hashes | after approval |
+
+Additional direct staging qualification: eight malformed v7 imports; v6 restore checkpoint retains original v7 confirmations; restored v7 preserves all dates; TDEE result and context without mutation; exact archived mixed versions and offline independent confirmation; rollback v7 export/import and invalidation on edit. These are additional evidence for existing safety criteria, not a claim that all 80 cases have passed.
