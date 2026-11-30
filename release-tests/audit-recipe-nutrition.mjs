@@ -11,6 +11,15 @@ const rows=catalog.map(r=>{
  return {id:r.id,category:r.category,grams:p.grams,...expected,flags};
 });
 const summary={count:rows.length,flagged:rows.filter(r=>r.flags.length).length,calculationFailures:rows.filter(r=>r.flags.some(f=>f.startsWith('calculation-'))).length,flags:Object.fromEntries([...new Set(rows.flatMap(r=>r.flags))].map(f=>[f,rows.filter(r=>r.flags.includes(f)).length])),source:'Local approximate food catalog; not independent nutritional verification'};
+const statistics=Object.fromEntries(['all','breakfast','lunch','dinner'].map(category=>{
+ const group=rows.filter(r=>category==='all'||r.category===category);
+ return [category,Object.fromEntries(keys.map(k=>{
+  const values=group.map(r=>r[k]).sort((a,b)=>a-b);
+  const round=n=>Math.round(n*10)/10;
+  return [k,{min:round(values[0]),max:round(values.at(-1)),mean:round(values.reduce((a,b)=>a+b,0)/values.length),median:round((values[Math.floor((values.length-1)/2)]+values[Math.floor(values.length/2)])/2)}];
+ }))];
+}));
+summary.statistics=statistics;
 console.log(JSON.stringify(summary));
 if(process.argv[2])writeFileSync(process.argv[2],JSON.stringify({...summary,rows},null,2)+'\n');
 if(summary.count!==1000||summary.calculationFailures)process.exitCode=1;
