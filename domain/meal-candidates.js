@@ -57,7 +57,7 @@
        typeof record.image!=='string'||record.image!=='assets/recipes/'+record.id+'.webp'||
        !Array.isArray(record.ingredients)||!record.ingredients.length||
        record.ingredients.some(i=>!i||typeof i.productId!=='string'||!i.productId.trim()||i.productId.length>300||
-         !known(i.grams)||Number(i.grams)<=0||!keys.every(k=>known(i[k])))||
+         !E.known(i.grams)||i.grams<=0||!keys.every(k=>E.known(i[k])))||
        !['known','unknown'].includes(record.allergenStatus)||!Array.isArray(record.allergens)||
        record.allergens.some(a=>!E.allergens.includes(a)))return null;
     const candidate=recipeCandidate({...record,verification:'recipe-explicit-values'});

@@ -1,6 +1,6 @@
 # Intelligent Nutrition Assistant test matrix
 
-91 planned/implemented scenarios, including unit cases, grouped browser assertions and deployment acceptance. Results require exact CI evidence.
+98 planned/implemented scenarios, including unit cases, grouped browser assertions and deployment acceptance. Results require exact CI evidence.
 
 | ID | Scenario | Evidence |
 |---|---|---|
@@ -95,3 +95,5 @@
 | NA-89 | Public staging parity | after explicit deployment approval |
 | NA-90 | Public production parity | after explicit deployment approval |
 | NA-91 | Physical production acceptance | after explicit deployment approval |
+
+Additional direct scenarios: NA-92 strict catalog boolean rejection, NA-93 strict catalog numeric-string rejection, NA-94 assistant untrusted-name rendering, NA-95 assistant second-tab guarded write, NA-96 favorite scaled write, NA-97 recent meal scaled write and NA-98 session filters not persisted. Unit case numbering in source order changed by two inserted catalog assertions; labels are the authoritative scenario descriptions.

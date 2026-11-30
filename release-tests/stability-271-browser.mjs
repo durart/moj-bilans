@@ -435,7 +435,11 @@ try {
     const c=await browser.newContext({serviceWorkers:'allow',acceptDownloads:true,viewport:{width:390,height:844},isMobile:true,hasTouch:true});
     const p=await c.newPage();p.on('pageerror',e=>errors.push(String(e)));p.on('dialog',d=>d.accept());
     const future=new Date(Date.parse(today)+86400000).toISOString().slice(0,10);
-    const original={...fixture,entries:[...fixture.entries,{...fixture.entries[0],id:'future',date:future}],dayConfirmations:[future]};
+    const yesterday=new Date(Date.parse(today)-86400000).toISOString().slice(0,10);
+    const maliciousName='<img src=x onerror="window.assistantXss=1">';
+    const original={...fixture,entries:[...fixture.entries,{...fixture.entries[0],id:'future',date:future},
+      {...fixture.entries[0],id:'recent-special',date:yesterday,meal:'breakfast',name:'Unique recent meal',grams:80}],
+      favorites:[...fixture.favorites,{id:'xss-favorite',name:maliciousName,meal:'lunch',items:[{...product,name:'Unique favorite ingredient',grams:120}]}],dayConfirmations:[future]};
     await p.addInitScript(f=>{if(!localStorage.getItem('moj-bilans-v1'))localStorage.setItem('moj-bilans-v1',JSON.stringify(f));},original);
     const raw=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('moj-bilans-v1')));
     const writable=()=>p.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('gotowy do bezpiecznego zapisu'));
@@ -450,8 +454,20 @@ try {
     assert.deepEqual((await raw()).entries,original.entries);
     await p.locator('#nutritionAssistant summary').click();await p.locator('#assistantMeals article').first().waitFor();
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    assert.equal(await p.locator('#assistantMeals img').count(),0);
+    assert.equal(await p.evaluate(()=>window.assistantXss),undefined);
+    assert.ok((await p.locator('#assistantMeals').innerText()).includes(maliciousName));
+    const readOnly=await c.newPage();readOnly.on('dialog',d=>d.accept());readOnly.on('pageerror',e=>errors.push(String(e)));
+    await readOnly.goto(base);await readOnly.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('Inne okno'));
+    await readOnly.locator('#nutritionAssistant summary').click();
+    const beforeBlocked=await raw();
+    await readOnly.locator('#assistantMeals article').filter({hasText:'Fixture recipe'}).first().locator('button').click();
+    assert.deepEqual(await raw(),beforeBlocked);
+    assert.match(await readOnly.locator('#assistantStatus').innerText(),/Nie zapisano/);
+    await readOnly.close();
+    console.log('PASS assistant renders imported names as text and second tab cannot write');
     await p.locator('#assistantAllergies').selectOption('milk');assert.equal(await p.locator('#assistantMeals article').count(),0);
-    await p.locator('#assistantAllergies').selectOption([]);await p.locator('#assistantExcluded').fill('Fixture');await p.locator('#assistantRefresh').click();
+    await p.locator('#assistantAllergies').selectOption([]);await p.locator('#assistantExcluded').fill('Fixture, Unique');await p.locator('#assistantRefresh').click();
     assert.equal(await p.locator('#assistantMeals article').count(),0);
     await p.locator('#assistantExcluded').fill('');await p.locator('#assistantRefresh').click();
     await p.locator('#assistantScale').selectOption('0.5');await p.locator('#assistantMeal').selectOption('dinner');
@@ -459,16 +475,26 @@ try {
     await card.locator('button').click();const after=await raw();
     assert.equal(after.entries.length,before.entries.length+1);assert.equal(after.entries.at(-1).grams,100);assert.equal(after.entries.at(-1).meal,'dinner');
     assert.deepEqual(after.goals,before.goals);
+    const fav=p.locator('#assistantMeals article').filter({hasText:maliciousName}).first();
+    await fav.locator('button').click();
+    const afterFav=await raw();assert.equal(afterFav.entries.length,after.entries.length+1);assert.equal(afterFav.entries.at(-1).grams,60);
+    const recent=p.locator('#assistantMeals article').filter({hasText:'Unique recent meal'}).first();
+    await recent.locator('button').click();
+    const afterGroup=await raw();assert.equal(afterGroup.entries.length,afterFav.entries.length+1);assert.equal(afterGroup.entries.at(-1).grams,40);
+    assert.equal(afterGroup.entries.at(-1).meal,'dinner');
+    assert.deepEqual(afterGroup.goals,before.goals);
+    assert.ok(!Object.hasOwn(afterGroup,'assistantExcluded')&&!Object.hasOwn(afterGroup,'assistantAllergies'));
+    console.log('PASS assistant scales favorite and recent meal through guarded diary write');
     await p.locator('.nav-item[data-page="settings"]').click();
-    const snapshot={app:'MojBilans',version:7,...after};const missing={...snapshot};delete missing.dayConfirmations;
+    const snapshot={app:'MojBilans',version:7,...afterGroup};const missing={...snapshot};delete missing.dayConfirmations;
     for(const invalid of [missing,{...snapshot,dayConfirmations:[future]}]){
       await p.locator('#importData').setInputFiles({name:'invalid.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(invalid))});
-      await p.waitForFunction(()=>document.querySelector('#importData').value==='');assert.deepEqual(await raw(),after);
+      await p.waitForFunction(()=>document.querySelector('#importData').value==='');assert.deepEqual(await raw(),afterGroup);
     }
     await c.setOffline(true);await p.goto(base+'?assistant-offline=1');await writable();
     await p.locator('#nutritionAssistant summary').click();await p.locator('#assistantMeals article').first().waitFor();
     await p.locator('#assistantMeals article').filter({hasText:'Fixture recipe'}).first().locator('button').click();
-    assert.equal((await raw()).entries.length,after.entries.length+1);
+    assert.equal((await raw()).entries.length,afterGroup.entries.length+1);
     await c.setOffline(false);const final=await raw();serving=nutritionBaseline;await update();
     assert.match(await p.locator('#appVersion').innerText(),/3\.3\.0/);assert.deepEqual(await raw(),final);
     await c.setOffline(true);await p.goto(base+'?nutrition-rollback=1');await writable();
