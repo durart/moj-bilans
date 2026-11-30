@@ -5589,7 +5589,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-4-1-1",
     "name": "Placuszki ryżowe z jabłkiem",
     "category": "breakfast",
-    "minutes": 35,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 328,
@@ -5612,7 +5612,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
     "photo": null,
@@ -5627,7 +5627,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-4-1-2",
     "name": "Placuszki ryżowe z jabłkiem i skyrem",
     "category": "breakfast",
-    "minutes": 35,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 423,
@@ -5654,7 +5654,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
@@ -5670,7 +5670,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-4-2-1",
     "name": "Placuszki ryżowe z gruszką",
     "category": "breakfast",
-    "minutes": 35,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 328,
@@ -5693,7 +5693,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
     "photo": null,
@@ -5708,7 +5708,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-4-2-2",
     "name": "Placuszki ryżowe z gruszką i skyrem",
     "category": "breakfast",
-    "minutes": 35,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 423,
@@ -5735,7 +5735,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
@@ -5751,7 +5751,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-4-3-1",
     "name": "Placuszki ryżowe z bananem",
     "category": "breakfast",
-    "minutes": 35,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 328,
@@ -5774,7 +5774,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
     "photo": null,
@@ -5789,7 +5789,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-4-3-2",
     "name": "Placuszki ryżowe z bananem i skyrem",
     "category": "breakfast",
-    "minutes": 35,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 423,
@@ -5816,7 +5816,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
@@ -5832,7 +5832,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-4-4-1",
     "name": "Placuszki ryżowe z borówkami",
     "category": "breakfast",
-    "minutes": 35,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 328,
@@ -5855,7 +5855,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
     "photo": null,
@@ -5870,7 +5870,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-4-4-2",
     "name": "Placuszki ryżowe z borówkami i skyrem",
     "category": "breakfast",
-    "minutes": 35,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 423,
@@ -5897,7 +5897,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
@@ -5913,7 +5913,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-4-5-1",
     "name": "Placuszki ryżowe z truskawkami",
     "category": "breakfast",
-    "minutes": 35,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 328,
@@ -5936,7 +5936,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
     "photo": null,
@@ -5951,7 +5951,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-4-5-2",
     "name": "Placuszki ryżowe z truskawkami i skyrem",
     "category": "breakfast",
-    "minutes": 35,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 423,
@@ -5978,7 +5978,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości, odcedź i rozgnieć część ziaren. Ostudź krótko, wymieszaj z jajkami i od razu smaż.",
+      "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
@@ -8264,7 +8264,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-11-1-1",
     "name": "Jajka zapiekane z pomidorem",
     "category": "breakfast",
-    "minutes": 25,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 204,
@@ -8302,7 +8302,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-11-1-2",
     "name": "Jajka zapiekane z pomidorem oraz pieczywem",
     "category": "breakfast",
-    "minutes": 25,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 252,
@@ -8345,7 +8345,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-11-2-1",
     "name": "Jajka zapiekane z pieczarkami",
     "category": "breakfast",
-    "minutes": 25,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 204,
@@ -8383,7 +8383,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-11-2-2",
     "name": "Jajka zapiekane z pieczarkami oraz pieczywem",
     "category": "breakfast",
-    "minutes": 25,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 252,
@@ -8426,7 +8426,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-11-3-1",
     "name": "Jajka zapiekane z brokułem",
     "category": "breakfast",
-    "minutes": 25,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 204,
@@ -8464,7 +8464,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-11-3-2",
     "name": "Jajka zapiekane z brokułem oraz pieczywem",
     "category": "breakfast",
-    "minutes": 25,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 252,
@@ -8507,7 +8507,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-11-4-1",
     "name": "Jajka zapiekane z marchewką",
     "category": "breakfast",
-    "minutes": 25,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 204,
@@ -8545,7 +8545,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-11-4-2",
     "name": "Jajka zapiekane z marchewką oraz pieczywem",
     "category": "breakfast",
-    "minutes": 25,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 252,
@@ -8588,7 +8588,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-11-5-1",
     "name": "Jajka zapiekane z szynką",
     "category": "breakfast",
-    "minutes": 25,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 204,
@@ -8626,7 +8626,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-11-5-2",
     "name": "Jajka zapiekane z szynką oraz pieczywem",
     "category": "breakfast",
-    "minutes": 25,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 252,
@@ -11059,7 +11059,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-18-1-1",
     "name": "Zapiekanka z kaszy gryczanej z pomidorem",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 342,
@@ -11097,7 +11097,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-18-1-2",
     "name": "Zapiekanka z kaszy gryczanej z pomidorem oraz pieczywem",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 390,
@@ -11140,7 +11140,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-18-2-1",
     "name": "Zapiekanka z kaszy gryczanej z pieczarkami",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 342,
@@ -11178,7 +11178,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-18-2-2",
     "name": "Zapiekanka z kaszy gryczanej z pieczarkami oraz pieczywem",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 390,
@@ -11221,7 +11221,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-18-3-1",
     "name": "Zapiekanka z kaszy gryczanej z brokułem",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 342,
@@ -11259,7 +11259,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-18-3-2",
     "name": "Zapiekanka z kaszy gryczanej z brokułem oraz pieczywem",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 390,
@@ -11302,7 +11302,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-18-4-1",
     "name": "Zapiekanka z kaszy gryczanej z marchewką",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 342,
@@ -11340,7 +11340,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-18-4-2",
     "name": "Zapiekanka z kaszy gryczanej z marchewką oraz pieczywem",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 390,
@@ -11383,7 +11383,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-18-5-1",
     "name": "Zapiekanka z kaszy gryczanej z szynką",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 342,
@@ -11421,7 +11421,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b02-18-5-2",
     "name": "Zapiekanka z kaszy gryczanej z szynką oraz pieczywem",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 35,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 390,
@@ -23760,7 +23760,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -23800,7 +23800,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -23840,7 +23840,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -23880,7 +23880,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -23920,7 +23920,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -23960,7 +23960,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24000,7 +24000,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24040,7 +24040,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24080,7 +24080,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24120,7 +24120,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24160,7 +24160,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24200,7 +24200,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24240,7 +24240,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24280,7 +24280,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24320,7 +24320,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24360,7 +24360,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24400,7 +24400,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24440,7 +24440,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24480,7 +24480,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24520,7 +24520,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24560,7 +24560,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24600,7 +24600,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24640,7 +24640,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24680,7 +24680,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24720,7 +24720,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24760,7 +24760,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24800,7 +24800,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24840,7 +24840,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24880,7 +24880,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24920,7 +24920,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -24960,7 +24960,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -25000,7 +25000,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -25040,7 +25040,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -25080,7 +25080,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -25120,7 +25120,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -25160,7 +25160,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -25200,7 +25200,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -25240,7 +25240,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -25280,7 +25280,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
@@ -25320,7 +25320,7 @@ export const RECIPE_DRAFTS = [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
       "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Ostudź przygotowane składniki, połącz z kaszą i olejem."
+      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
