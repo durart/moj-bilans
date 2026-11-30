@@ -8,3 +8,6 @@ Root starts from current main tree, selectively carries v7 import validation, fu
 01 local-first; 02 use existing navigation and recipe arithmetic; 03 separate immutable catalog from user recipes and backup; 04 guarded write with explicit portion; 05 no new schema; 06 exactly three filters; 07 source and photo rights per record; 08 no placeholder images counted; 09 lazy images and optional offline pack; 10 no release below 1000 reviewed distinct recipes + 1000 corresponding verified images; 11 reuse current PR; 12 exact 3.3 rollback.
 ## Release gates
 90% overall AND 100% safety AND 1000 reviewed recipes and 1000 verified corresponding photos. Staging and production approvals separate. No synthetic duplicates or invented licenses.
+
+## Stage 2 pilot
+30 independently authored Polish drafts (10 breakfast, 12 lunch, 8 dinner), 25 easy and 5 medium (counts checked by tests rather than assumed). Uses existing stable ingredient IDs and existing orientative values, no copied external recipe text. Recipe times, estimated yield and culinary suitability require editorial review; photos are null and not counted. Direct HTTP access to external files unavailable in this environment (DNS). Do not publish this partial catalog.

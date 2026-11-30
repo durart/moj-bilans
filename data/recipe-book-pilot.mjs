@@ -1,0 +1,1156 @@
+// Original draft recipes, not a released or rights-reviewed photo catalog.
+export const RECIPE_DRAFTS = [
+  {
+    "id": "banana-oats",
+    "name": "Owsianka z bananem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 340,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Płatki zalej mlekiem i gotuj 5–7 minut, mieszając.",
+      "Pokrój banana i dodaj do owsianki."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "apple-skyr",
+    "name": "Skyr z jabłkiem i orzechami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 370,
+    "ingredients": [
+      {
+        "productId": "base:skyr",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      }
+    ],
+    "instructions": [
+      "Umyj i pokrój jabłko.",
+      "Wymieszaj ze skyrem i posyp posiekanymi orzechami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "tomato-eggs",
+    "name": "Jajecznica z pomidorem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 295,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 120
+      },
+      {
+        "productId": "base:butter",
+        "grams": 5
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój pomidora i podsmaż na maśle.",
+      "Wbij jajka i mieszaj do ścięcia. Podaj z chlebem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "cottage-toast",
+    "name": "Kanapki z serkiem wiejskim i ogórkiem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 330,
+    "ingredients": [
+      {
+        "productId": "base:cottage",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      }
+    ],
+    "instructions": [
+      "Rozłóż serek na chlebie.",
+      "Umyj ogórek, pokrój i ułóż na kanapkach."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "berry-porridge",
+    "name": "Owsianka z borówkami i masłem orzechowym",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 325,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 45
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:peanut-butter",
+        "grams": 15
+      }
+    ],
+    "instructions": [
+      "Ugotuj płatki w mleku.",
+      "Dodaj masło orzechowe i umyte borówki."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "avocado-egg-toast",
+    "name": "Tost z awokado i jajkiem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 200,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:avocado",
+        "grams": 70
+      },
+      {
+        "productId": "base:egg",
+        "grams": 60
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo, obierz.",
+      "Podpiecz chleb, rozgnieć awokado, ułóż jajko w plastrach."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "banana-pancakes",
+    "name": "Placki bananowo-owsiane",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "medium",
+    "servings": 1,
+    "yieldGrams": 210,
+    "ingredients": [
+      {
+        "productId": "fruit:banana",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 60
+      },
+      {
+        "productId": "base:oats",
+        "grams": 45
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Rozgnieć banana, wymieszaj z jajkiem i płatkami.",
+      "Na rozgrzanej patelni z olejem smaż małe placki z obu stron do ścięcia środka."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "pear-curd",
+    "name": "Twaróg z gruszką i miodem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 340,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 30
+      }
+    ],
+    "instructions": [
+      "Rozetrzyj twaróg z mlekiem.",
+      "Dodaj pokrojoną gruszkę i polej miodem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "ham-roll",
+    "name": "Bułka z szynką i pomidorem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 235,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 70
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 60
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:butter",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę i posmaruj masłem.",
+      "Dodaj szynkę i plastry pomidora."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "muesli-kefir",
+    "name": "Musli z kefirem i truskawkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 420,
+    "ingredients": [
+      {
+        "productId": "polish-staple:muesli",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 250
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 120
+      }
+    ],
+    "instructions": [
+      "Umyj i pokrój truskawki.",
+      "Wsyp musli do miski, zalej kefirem i dodaj owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "chicken-rice-broccoli",
+    "name": "Kurczak z ryżem i brokułami",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 70
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 150
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż i brokuły w osobnych naczyniach.",
+      "Pokrój kurczaka i usmaż na oliwie do temperatury wewnętrznej 74°C.",
+      "Podaj z ryżem i brokułami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "tomato-pasta",
+    "name": "Makaron z sosem pomidorowym i mozzarellą",
+    "category": "lunch",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 90
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 60
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem.",
+      "Podgrzej passatę z oliwą, połącz z makaronem i dodaj mozzarellę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "salmon-potatoes",
+    "name": "Łosoś z pieca z ziemniakami",
+    "category": "lunch",
+    "minutes": 40,
+    "difficulty": "medium",
+    "servings": 1,
+    "yieldGrams": 360,
+    "ingredients": [
+      {
+        "productId": "base:salmon",
+        "grams": 150
+      },
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      },
+      {
+        "productId": "fruit:lemon",
+        "grams": 20
+      }
+    ],
+    "instructions": [
+      "Ziemniaki pokrój, wymieszaj z oliwą i piecz w 200°C około 30–35 minut.",
+      "Na ostatnie 15–20 minut dodaj łososia z cytryną; piecz do 63°C w środku."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "buckwheat-turkey",
+    "name": "Kasza gryczana z indykiem i marchewką",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 200
+      },
+      {
+        "productId": "base:turkey-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 150
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Odważ ugotowaną kaszę i podgrzej.",
+      "Pokrój indyka i marchew. Smaż mięso na oleju do 74°C w środku, marchew podduś do miękkości.",
+      "Wymieszaj z kaszą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "chickpea-stew",
+    "name": "Ciecierzyca w sosie pomidorowym",
+    "category": "lunch",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 440,
+    "ingredients": [
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 180
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Zetrzyj marchew i podsmaż na oliwie.",
+      "Dodaj odsączoną ugotowaną ciecierzycę oraz passatę. Duś 10 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "tuna-pasta",
+    "name": "Makaron z tuńczykiem",
+    "category": "lunch",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 440,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 180
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron.",
+      "Podgrzej passatę z oliwą, dodaj odsączonego tuńczyka.",
+      "Połącz z makaronem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "vegetable-soup",
+    "name": "Zupa jarzynowa z ziemniakami",
+    "category": "lunch",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 650,
+    "ingredients": [
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 350
+      },
+      {
+        "productId": "base:potato-raw",
+        "grams": 150
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Zagotuj bulion z pokrojonymi ziemniakami i marchewką.",
+      "Po 15 minutach dodaj różyczki brokułu. Gotuj do miękkości, dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "tofu-rice",
+    "name": "Tofu z ryżem i marchewką",
+    "category": "lunch",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 150
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 70
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż.",
+      "Tofu pokrój i podsmaż na oleju, dodaj cienko pokrojoną marchew i duś do miękkości.",
+      "Podaj z ryżem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "lentil-soup",
+    "name": "Zupa pomidorowa z soczewicą",
+    "category": "lunch",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 690,
+    "ingredients": [
+      {
+        "productId": "polish-staple:lentils-red",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:broth-veg",
+        "grams": 250
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podsmaż startą marchew na oliwie.",
+      "Dodaj bulion, passatę i ugotowaną soczewicę. Gotuj 10–15 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "cod-cauliflower",
+    "name": "Dorsz z kalafiorem i ziemniakami",
+    "category": "lunch",
+    "minutes": 35,
+    "difficulty": "medium",
+    "servings": 1,
+    "yieldGrams": 540,
+    "ingredients": [
+      {
+        "productId": "polish-staple:cod-baked",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cauliflower-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:potato-boiled",
+        "grams": 200
+      },
+      {
+        "productId": "base:butter",
+        "grams": 10
+      }
+    ],
+    "instructions": [
+      "Ugotuj ziemniaki i kalafior, odważ podane ilości po ugotowaniu.",
+      "Upiecz dorsza do 63°C w środku i odważ porcję.",
+      "Podaj z masłem na warzywach."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "turkey-meatballs",
+    "name": "Pulpeciki z indyka w pomidorach",
+    "category": "lunch",
+    "minutes": 35,
+    "difficulty": "medium",
+    "servings": 1,
+    "yieldGrams": 380,
+    "ingredients": [
+      {
+        "productId": "polish-staple:turkey-ground",
+        "grams": 160
+      },
+      {
+        "productId": "base:egg",
+        "grams": 30
+      },
+      {
+        "productId": "base:oats",
+        "grams": 20
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 220
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Wymieszaj mięso, jajko i płatki, uformuj małe pulpeciki.",
+      "Obsmaż na oleju, zalej passatą i duś do temperatury 74°C w środku."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "potato-egg",
+    "name": "Ziemniaki z jajkiem sadzonym i kefirem",
+    "category": "lunch",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 560,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 250
+      },
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      }
+    ],
+    "instructions": [
+      "Ugotuj ziemniaki i odważ porcję.",
+      "Usmaż jajka na oleju do ścięcia białka i żółtka. Podaj z ziemniakami i kefirem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "tuna-salad",
+    "name": "Sałatka z tuńczykiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 438,
+    "ingredients": [
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 150
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 60
+      }
+    ],
+    "instructions": [
+      "Odsącz tuńczyka, pokrój warzywa.",
+      "Wymieszaj z oliwą i zjedz z chlebem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "caprese",
+    "name": "Sałatka caprese z pieczywem",
+    "category": "dinner",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 378,
+    "ingredients": [
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 200
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój pomidory i mozzarellę w plastry.",
+      "Ułóż naprzemiennie, polej oliwą i podaj z chlebem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "egg-spread",
+    "name": "Pasta jajeczna z jogurtem",
+    "category": "dinner",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 250,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 40
+      },
+      {
+        "productId": "polish-staple:mustard",
+        "grams": 5
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 90
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, obierz i rozgnieć.",
+      "Wymieszaj z jogurtem i musztardą, rozsmaruj na chlebie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "chickpea-salad",
+    "name": "Sałatka z ciecierzycą i fetą",
+    "category": "dinner",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 435,
+    "ingredients": [
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 60
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 150
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Odsącz ugotowaną ciecierzycę.",
+      "Pokrój warzywa, pokrusz fetę i wymieszaj z oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "mackerel-spread",
+    "name": "Pasta z makreli i twarogu",
+    "category": "dinner",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "polish-staple:mackerel-smoked",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 30
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      }
+    ],
+    "instructions": [
+      "Usuń ości z makreli i rozdrobnij mięso.",
+      "Wymieszaj z twarogiem i jogurtem, podaj na chlebie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "chicken-salad",
+    "name": "Sałatka z gotowanym kurczakiem",
+    "category": "dinner",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 510,
+    "ingredients": [
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 130
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 60
+      }
+    ],
+    "instructions": [
+      "Pokrój gotowaną pierś kurczaka i umyte warzywa.",
+      "Wymieszaj z jogurtem, podaj z pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "mushroom-omelette",
+    "name": "Omlet z pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "medium",
+    "servings": 1,
+    "yieldGrams": 280,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 120
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 60
+      }
+    ],
+    "instructions": [
+      "Podgrzej odważone duszone pieczarki na oleju.",
+      "Wlej roztrzepane jajka i smaż do pełnego ścięcia. Podaj z chlebem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "bean-spread",
+    "name": "Pasta z białej fasoli",
+    "category": "dinner",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 363,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 160
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      },
+      {
+        "productId": "fruit:lemon",
+        "grams": 15
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną i odsączoną fasolę z oliwą i cytryną.",
+      "Posmaruj chleb i podaj z ogórkiem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  }
+];
