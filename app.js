@@ -591,7 +591,7 @@
     if (per100warn || (grams===100 && warn)) $('#portionPreview').textContent += `  ⚠️ ${per100warn||warn}`;
   }
   const productId = () => globalThis.crypto?.randomUUID?.() || `id-${Date.now()}-${Math.floor(Math.random() * 1e6)}`;
-  function onAddProduct(evt) {
+  function onAddProduct(evt, saveOnly = false) {
     evt.preventDefault();
     const name = $('#productName').value.trim().slice(0, 100), grams = number($('#productGrams').value);
     if (!name || grams === null || grams <= 0 || grams > 100000) {
@@ -614,7 +614,7 @@
     }
     const warning=nutritionWarning(nutrients);
     if(warning && !confirm(`⚠️ Podejrzane dane żywieniowe: ${warning}\n\nCzy mimo to zapisać produkt?`)) return;
-    const ownOnly = evt.submitter?.id === 'saveOwnOnly' || Boolean(editingOwnProduct);
+    const ownOnly = saveOnly || Boolean(editingOwnProduct);
     const rawBarcode = $('#ownBarcode').disabled ? activeProduct?.ean || '' : $('#ownBarcode').value;
     const ean = normalizeBarcode(rawBarcode);
     if (!$('#ownBarcode').disabled && rawBarcode.trim() && !ean) {
@@ -1616,6 +1616,9 @@
     $('#eanCreateOwn').addEventListener('click', () => createOwnFromBarcode($('#eanInput').value));
     $('#stopScan').addEventListener('click', stopCamera);
     $('#productForm').addEventListener('submit', onAddProduct);
+    $('#saveOwnOnly').addEventListener('click', event => {
+      if ($('#productForm').reportValidity()) onAddProduct(event, true);
+    });
     $('#backToLookup').addEventListener('click', backToLookup);
     $('#productGrams').addEventListener('input', syncProductPortionFields);
     $('#productMeal').addEventListener('change', updatePfsContext);
