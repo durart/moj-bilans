@@ -60,7 +60,10 @@ const ui=fs.readFileSync('./interfejs-wyszukiwarki.mjs','utf8');
 const sw=fs.readFileSync('./sw.js','utf8');
 check('skaner EAN sprawdza katalog przed OFF',()=>{
   assert.ok(app.indexOf('searchBasicFoods(ean, 5)')<app.indexOf('https://world.openfoodfacts.org/api/v3/product/'));
-  assert.ok(app.includes('ean: local.code'));
+  assert.ok(app.includes('ean: item.code'));
+  assert.ok(app.includes('if (local) { showLocal('));
+  assert.ok(app.indexOf('findOwnBarcode(state.custom, ean)') < app.indexOf('searchBasicFoods(ean, 5)'));
+  assert.ok(app.indexOf('searchExpandedFoodCatalog(ean, { limit: 1 })') < app.indexOf('https://world.openfoodfacts.org/api/v3/product/'));
 });
 check('karta wskazuje źródło danych z etykiety',()=>{
   assert.ok(ui.includes("item.verification==='label-photo'"));

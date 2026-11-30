@@ -1,3 +1,4 @@
+import { releaseVersion } from './release-tests/release-contract.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
@@ -34,6 +35,6 @@ assert.equal(historyTab.getAttribute('aria-current'), 'page');
 assert.equal(renders, 2);
 assert.equal(scrolls, 2);
 const html = readFileSync('index.html', 'utf8');
-assert.ok(html.indexOf('ui/navigation.js?v=2.8.0') < html.indexOf('app.js?v=3.1.0'));
+assert.ok(html.indexOf('ui/navigation.js?v=2.8.0') < html.indexOf('app.js?v=' + releaseVersion + ''));
 assert.match(readFileSync('sw.js', 'utf8'), /ui\/navigation\.js\?v=2\.8\.0/);
 console.log('Page navigation, accessibility and render callback verified.');

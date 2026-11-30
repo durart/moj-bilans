@@ -1,3 +1,4 @@
+import { releaseVersion } from './release-tests/release-contract.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 await import('./domain/measurements.js');
@@ -15,6 +16,6 @@ assert.equal(value(301,numeric),null);
 assert.equal(value(null,numeric),null);
 assert.equal(value(101.5,numeric),101.5);
 const html=readFileSync('index.html','utf8');
-assert.ok(html.indexOf('domain/measurements.js?v=2.8.0') < html.indexOf('app.js?v=3.1.0'));
+assert.ok(html.indexOf('domain/measurements.js?v=2.8.0') < html.indexOf('app.js?v=' + releaseVersion + ''));
 assert.match(readFileSync('sw.js','utf8'),/domain\/measurements\.js\?v=2\.8\.0/);
 console.log('Measurements module compatibility tests passed.');

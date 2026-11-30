@@ -68,6 +68,8 @@ jobs:
         run: node release-tests/stability-271-browser.mjs
       - name: Existing data safety fault injection
         run: node release-tests/stage1-data-safety-browser.mjs
+      - name: Smart Barcode browser acceptance
+        run: node release-tests/smart-barcode-browser.mjs
       - name: Existing diary and offline regression
         run: node release-tests/np-v2-production-acceptance.mjs
       - name: Daily Focus regression
