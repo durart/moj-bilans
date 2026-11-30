@@ -382,7 +382,7 @@ try {
     await p.waitForFunction(()=>document.querySelector('#importData').value==='');assert.deepEqual(await raw(),good);
     await p.locator('.nav-item[data-page="journal"]').click();
     const meal=p.locator('[data-viewentry]').first();
-    if(!(await meal.isVisible()))await p.locator('[data-meal-toggle="lunch"]').first().click();
+    if(!(await meal.isVisible()))await p.locator('[data-meal-card="lunch"] button[aria-expanded]').first().click();
     await meal.click();await p.locator('#entryEdit').click();await p.locator('#entryGrams').fill('110');
     await p.locator('#entryEditForm button[type="submit"]').click();
     assert.deepEqual((await raw()).dayConfirmations,[]);
