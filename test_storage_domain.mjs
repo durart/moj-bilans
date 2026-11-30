@@ -37,3 +37,32 @@ assert.throws(() => write({
 assert.equal(records.get(productionKey), original);
 assert.equal(records.get(previewKey), preview);
 console.log('Guarded persistence and non-destructive failure behavior verified.');
+
+const { createWriteGuard } = globalThis.MojBilansStorage;
+const tick = () => new Promise(resolve => setImmediate(resolve));
+const held = new Set();
+const locks = { async request(name, options, callback) {
+  if (held.has(name)) return callback(null);
+  held.add(name);
+  try { return await callback({ name }); } finally { held.delete(name); }
+} };
+const initial = storage.getItem(productionKey);
+const first = createWriteGuard(storage, productionKey, initial, locks);
+const second = createWriteGuard(storage, productionKey, initial, locks);
+const isolated = createWriteGuard(storage, previewKey, storage.getItem(previewKey), locks);
+assert.throws(() => first.write('{}'), /blokady/);
+first.acquire(); await tick(); second.acquire(); isolated.acquire(); await tick();
+assert.ok(first.isWriter()); assert.ok(!second.isWriter()); assert.ok(isolated.isWriter());
+first.write('{"entries":[{"id":"new"}]}');
+assert.throws(() => second.write(initial), /blokady/);
+assert.equal(storage.getItem(productionKey), '{"entries":[{"id":"new"}]}');
+first.close(); await tick(); second.acquire(); await tick();
+assert.ok(!second.isWriter(), 'Stale second tab must reload before acquiring');
+const fresh = createWriteGuard(storage, productionKey, storage.getItem(productionKey), locks);
+fresh.acquire(); await tick(); assert.ok(fresh.isWriter());
+storage.setItem(productionKey, '{"entries":[]}');
+assert.throws(() => fresh.write(initial), /innym oknie/);
+fresh.close(); isolated.close();
+const unsupported = createWriteGuard(storage, productionKey, storage.getItem(productionKey), undefined);
+unsupported.acquire(); assert.throws(() => unsupported.write(initial), /blokady/);
+console.log('PASS exclusive writer, stale writer, unsupported locks, independent staging and legacy external change');

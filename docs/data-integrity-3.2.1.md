@@ -1,0 +1,14 @@
+# Data Integrity & Safety 3.2.1 — HLD / LLD / ADR
+Baseline: d69e8ff18a9396858dcd3a3a0b2241b82ffca312. Standard 1.5. Production and committed preview stay unchanged until separate approvals.
+
+## HLD
+Existing UI -> synchronous mutation coordinator -> shared validation -> scoped localStorage. IndexedDB retains local backups and food catalog. No backend, schema migration or new runtime dependency.
+
+## LLD — writer coordination
+An exclusive Web Locks session per storage key retains synchronous mutation API (recipe and UI callers depend on boolean results). A second tab or unsupported browser fails closed for writes. Capture exact original raw string in the initial read; compare before every write and read back after writing. Release on pagehide, reacquire on persisted pageshow. Reload after external changes. Legacy tabs that ignore Web Locks cannot be fully coordinated; close old instances before upgrading. No unsafe fallback.
+
+## ADR
+01 retain local-first; 02 retain keys and v6 schema; 03 exclusive writer session, no auto merge; 04 shared validation; 05 verified recovery point before restore; 06 fail closed on conflicts; 07 remove automatic main publisher; 08 rehearse rollback without restoring old data. No publication authorized.
+
+## Rollback
+Export current JSON outside browser, close old tabs, revert only approved production changes with fresh cache revision. Preserve diary key and IndexedDB. Test 3.2.0 reading current v6 data before approval. Do not clear origin data.

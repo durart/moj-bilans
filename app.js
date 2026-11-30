@@ -21,8 +21,12 @@
   const { todayKey, dateKey, toDate, isNumber, number } = globalThis.MojBilansValues;
   const mealValid = x => MEALS.some(meal => meal.id === x);
   let storageFault = '';
+  let initialRaw = null;
   const dataFromStorage = () => {
-    const result = globalThis.MojBilansStorage.read(localStorage, STORAGE_KEY);
+    const result = globalThis.MojBilansStorage.read({ getItem: key => {
+      initialRaw = localStorage.getItem(key);
+      return initialRaw;
+    } }, STORAGE_KEY);
     storageFault = result.error || '';
     return result.data;
   };
@@ -63,6 +67,10 @@
       if (el) { el.textContent=message; el.classList.toggle('np21-error',isError); }
     }
   };
+  const writeGuard = globalThis.MojBilansStorage.createWriteGuard(localStorage, STORAGE_KEY, initialRaw, navigator.locks, message => {
+    if (message) saveStatus(message, true);
+    else if (!storageFault) saveStatus('Dziennik gotowy do bezpiecznego zapisu.');
+  });
   const save = () => {
     if (storageFault) {
       saveStatus(storageFault, true);
@@ -71,7 +79,7 @@
     }
     try {
       const json = globalThis.MojBilansDiaryFormat.serialize(state);
-      globalThis.MojBilansStorage.write(localStorage, STORAGE_KEY, json);
+      writeGuard.write(json);
       saveStatus('Dziennik zapisany w tym urządzeniu o ' + new Date().toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit',second:'2-digit'}));
       queueAutomaticLocalCopy();
       return true;
@@ -1529,10 +1537,7 @@
 
   function bind() {
     globalThis.MojBilansEnergyUI.bind({read: () => storageFault ? [] : state.energyExpenditure ?? [], today: todayKey, refresh: renderHistory, write: rows => {
-      const previous = state;
-      state = {...state, energyExpenditure: rows};
-      if (!save()) { state = previous; return false; }
-      return true;
+      return commitMutation(draft => { draft.energyExpenditure = rows; });
     }});
     $$('.nav-item').forEach(el => el.addEventListener('click', () => showPage(el.dataset.page)));
     const defaultHistoryRange = window.MojBilansHistory.periodRange('1m');
@@ -1662,6 +1667,14 @@
   }
   function changeDay(days) { const d = toDate(state.selectedDate); d.setDate(d.getDate() + days); state.selectedDate = dateKey(d); renderAll(); }
   bind(); renderAll();
+  if (!storageFault) writeGuard.acquire();
+  window.addEventListener('pagehide', () => writeGuard.close());
+  window.addEventListener('pageshow', event => { if (event.persisted && !storageFault) writeGuard.acquire(); });
+  window.addEventListener('storage', event => {
+    if (event.key === STORAGE_KEY || event.key === null) {
+      saveStatus('Dane zmieniono w innym oknie. Odśwież aplikację przed zapisem.', true);
+    }
+  });
   saveStatus(storageFault || (saved?.entries ? 'Wczytano zapisany dziennik z tego urządzenia.' : 'Dziennik jest pusty — nowe dane będą zapisywane na tym urządzeniu.'), !!storageFault);
   // Rejestracja Service Workera i aktualizacje: pwa-updater.js (bez automatycznego przeładowania).
 })();
