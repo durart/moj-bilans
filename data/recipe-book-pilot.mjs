@@ -4444,5 +4444,7865 @@ export const RECIPE_DRAFTS = [
       "review": "pending",
       "nutrition": "Existing local reference food catalog; estimated"
     }
+  },
+  {
+    "id": "breakfast-b02-1-1-1",
+    "name": "Omlet owsiany z jabłkiem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 228,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
+      "Pokrój owoce i podaj na omlecie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-1-1-2",
+    "name": "Omlet owsiany z jabłkiem i skyrem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 323,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
+      "Pokrój owoce i podaj na omlecie.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-1-2-1",
+    "name": "Omlet owsiany z gruszką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 228,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
+      "Pokrój owoce i podaj na omlecie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-1-2-2",
+    "name": "Omlet owsiany z gruszką i skyrem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 323,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
+      "Pokrój owoce i podaj na omlecie.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-1-3-1",
+    "name": "Omlet owsiany z bananem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 228,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
+      "Pokrój owoce i podaj na omlecie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-1-3-2",
+    "name": "Omlet owsiany z bananem i skyrem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 323,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
+      "Pokrój owoce i podaj na omlecie.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-1-4-1",
+    "name": "Omlet owsiany z borówkami",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 228,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
+      "Pokrój owoce i podaj na omlecie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-1-4-2",
+    "name": "Omlet owsiany z borówkami i skyrem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 323,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
+      "Pokrój owoce i podaj na omlecie.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-1-5-1",
+    "name": "Omlet owsiany z truskawkami",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 228,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
+      "Pokrój owoce i podaj na omlecie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-1-5-2",
+    "name": "Omlet owsiany z truskawkami i skyrem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 323,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oats",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
+      "Pokrój owoce i podaj na omlecie.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-2-1-1",
+    "name": "Koktajl mleczny z twarogiem z jabłkiem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 380,
+    "ingredients": [
+      {
+        "productId": "base:milk-20",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce, usuń niejadalne części.",
+      "Zmiksuj owoce z mlekiem i twarogiem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-2-1-2",
+    "name": "Koktajl mleczny z twarogiem z jabłkiem i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 480,
+    "ingredients": [
+      {
+        "productId": "base:milk-20",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce, usuń niejadalne części.",
+      "Zmiksuj owoce z mlekiem i twarogiem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-2-2-1",
+    "name": "Koktajl mleczny z twarogiem z gruszką",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 380,
+    "ingredients": [
+      {
+        "productId": "base:milk-20",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce, usuń niejadalne części.",
+      "Zmiksuj owoce z mlekiem i twarogiem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-2-2-2",
+    "name": "Koktajl mleczny z twarogiem z gruszką i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 480,
+    "ingredients": [
+      {
+        "productId": "base:milk-20",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce, usuń niejadalne części.",
+      "Zmiksuj owoce z mlekiem i twarogiem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-2-3-1",
+    "name": "Koktajl mleczny z twarogiem z bananem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 380,
+    "ingredients": [
+      {
+        "productId": "base:milk-20",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce, usuń niejadalne części.",
+      "Zmiksuj owoce z mlekiem i twarogiem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-2-3-2",
+    "name": "Koktajl mleczny z twarogiem z bananem i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 480,
+    "ingredients": [
+      {
+        "productId": "base:milk-20",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce, usuń niejadalne części.",
+      "Zmiksuj owoce z mlekiem i twarogiem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-2-4-1",
+    "name": "Koktajl mleczny z twarogiem z borówkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 380,
+    "ingredients": [
+      {
+        "productId": "base:milk-20",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce, usuń niejadalne części.",
+      "Zmiksuj owoce z mlekiem i twarogiem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-2-4-2",
+    "name": "Koktajl mleczny z twarogiem z borówkami i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 480,
+    "ingredients": [
+      {
+        "productId": "base:milk-20",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce, usuń niejadalne części.",
+      "Zmiksuj owoce z mlekiem i twarogiem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-2-5-1",
+    "name": "Koktajl mleczny z twarogiem z truskawkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 380,
+    "ingredients": [
+      {
+        "productId": "base:milk-20",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce, usuń niejadalne części.",
+      "Zmiksuj owoce z mlekiem i twarogiem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-2-5-2",
+    "name": "Koktajl mleczny z twarogiem z truskawkami i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 480,
+    "ingredients": [
+      {
+        "productId": "base:milk-20",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce, usuń niejadalne części.",
+      "Zmiksuj owoce z mlekiem i twarogiem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-3-1-1",
+    "name": "Jogurt z orzechami z jabłkiem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 300,
+    "ingredients": [
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce.",
+      "Dodaj do jogurtu i posyp orzechami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-3-1-2",
+    "name": "Jogurt z orzechami z jabłkiem i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 400,
+    "ingredients": [
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce.",
+      "Dodaj do jogurtu i posyp orzechami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-3-2-1",
+    "name": "Jogurt z orzechami z gruszką",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 300,
+    "ingredients": [
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce.",
+      "Dodaj do jogurtu i posyp orzechami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-3-2-2",
+    "name": "Jogurt z orzechami z gruszką i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 400,
+    "ingredients": [
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce.",
+      "Dodaj do jogurtu i posyp orzechami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-3-3-1",
+    "name": "Jogurt z orzechami z bananem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 300,
+    "ingredients": [
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce.",
+      "Dodaj do jogurtu i posyp orzechami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-3-3-2",
+    "name": "Jogurt z orzechami z bananem i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 400,
+    "ingredients": [
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce.",
+      "Dodaj do jogurtu i posyp orzechami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-3-4-1",
+    "name": "Jogurt z orzechami z borówkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 300,
+    "ingredients": [
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce.",
+      "Dodaj do jogurtu i posyp orzechami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-3-4-2",
+    "name": "Jogurt z orzechami z borówkami i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 400,
+    "ingredients": [
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce.",
+      "Dodaj do jogurtu i posyp orzechami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-3-5-1",
+    "name": "Jogurt z orzechami z truskawkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 300,
+    "ingredients": [
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce.",
+      "Dodaj do jogurtu i posyp orzechami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-3-5-2",
+    "name": "Jogurt z orzechami z truskawkami i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 400,
+    "ingredients": [
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce.",
+      "Dodaj do jogurtu i posyp orzechami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-4-1-1",
+    "name": "Placuszki ryżowe z jabłkiem",
+    "category": "breakfast",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 328,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 45
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-4-1-2",
+    "name": "Placuszki ryżowe z jabłkiem i skyrem",
+    "category": "breakfast",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 45
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-4-2-1",
+    "name": "Placuszki ryżowe z gruszką",
+    "category": "breakfast",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 328,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 45
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-4-2-2",
+    "name": "Placuszki ryżowe z gruszką i skyrem",
+    "category": "breakfast",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 45
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-4-3-1",
+    "name": "Placuszki ryżowe z bananem",
+    "category": "breakfast",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 328,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 45
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-4-3-2",
+    "name": "Placuszki ryżowe z bananem i skyrem",
+    "category": "breakfast",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 45
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-4-4-1",
+    "name": "Placuszki ryżowe z borówkami",
+    "category": "breakfast",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 328,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 45
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-4-4-2",
+    "name": "Placuszki ryżowe z borówkami i skyrem",
+    "category": "breakfast",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 45
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-4-5-1",
+    "name": "Placuszki ryżowe z truskawkami",
+    "category": "breakfast",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 328,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 45
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-4-5-2",
+    "name": "Placuszki ryżowe z truskawkami i skyrem",
+    "category": "breakfast",
+    "minutes": 35,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 423,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 45
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie do miękkości, odcedź i ostudź. Wymieszaj z jajkami.",
+      "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-5-1-1",
+    "name": "Tosty francuskie z jabłkiem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 309,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z mlekiem, zanurz pieczywo.",
+      "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-5-1-2",
+    "name": "Tosty francuskie z jabłkiem i skyrem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 404,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z mlekiem, zanurz pieczywo.",
+      "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-5-2-1",
+    "name": "Tosty francuskie z gruszką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 309,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z mlekiem, zanurz pieczywo.",
+      "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-5-2-2",
+    "name": "Tosty francuskie z gruszką i skyrem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 404,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z mlekiem, zanurz pieczywo.",
+      "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-5-3-1",
+    "name": "Tosty francuskie z bananem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 309,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z mlekiem, zanurz pieczywo.",
+      "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-5-3-2",
+    "name": "Tosty francuskie z bananem i skyrem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 404,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z mlekiem, zanurz pieczywo.",
+      "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-5-4-1",
+    "name": "Tosty francuskie z borówkami",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 309,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z mlekiem, zanurz pieczywo.",
+      "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-5-4-2",
+    "name": "Tosty francuskie z borówkami i skyrem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 404,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z mlekiem, zanurz pieczywo.",
+      "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-5-5-1",
+    "name": "Tosty francuskie z truskawkami",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 309,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z mlekiem, zanurz pieczywo.",
+      "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-5-5-2",
+    "name": "Tosty francuskie z truskawkami i skyrem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 404,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Roztrzep jajka z mlekiem, zanurz pieczywo.",
+      "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-6-1-1",
+    "name": "Kefir z orzechami z jabłkiem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 320,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce i posiekaj orzechy.",
+      "Wymieszaj z kefirem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-6-1-2",
+    "name": "Kefir z orzechami z jabłkiem i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 420,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce i posiekaj orzechy.",
+      "Wymieszaj z kefirem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-6-2-1",
+    "name": "Kefir z orzechami z gruszką",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 320,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce i posiekaj orzechy.",
+      "Wymieszaj z kefirem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-6-2-2",
+    "name": "Kefir z orzechami z gruszką i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 420,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce i posiekaj orzechy.",
+      "Wymieszaj z kefirem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-6-3-1",
+    "name": "Kefir z orzechami z bananem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 320,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce i posiekaj orzechy.",
+      "Wymieszaj z kefirem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-6-3-2",
+    "name": "Kefir z orzechami z bananem i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 420,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce i posiekaj orzechy.",
+      "Wymieszaj z kefirem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-6-4-1",
+    "name": "Kefir z orzechami z borówkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 320,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce i posiekaj orzechy.",
+      "Wymieszaj z kefirem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-6-4-2",
+    "name": "Kefir z orzechami z borówkami i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 420,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce i posiekaj orzechy.",
+      "Wymieszaj z kefirem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-6-5-1",
+    "name": "Kefir z orzechami z truskawkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 320,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce i posiekaj orzechy.",
+      "Wymieszaj z kefirem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-6-5-2",
+    "name": "Kefir z orzechami z truskawkami i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 420,
+    "ingredients": [
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "polish-staple:walnuts",
+        "grams": 20
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Pokrój owoce i posiekaj orzechy.",
+      "Wymieszaj z kefirem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-7-1-1",
+    "name": "Mus owocowy z twarogiem z jabłkiem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 330,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce i usuń niejadalne części.",
+      "Zmiksuj z twarogiem i jogurtem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-7-1-2",
+    "name": "Mus owocowy z twarogiem z jabłkiem i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 430,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce i usuń niejadalne części.",
+      "Zmiksuj z twarogiem i jogurtem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-7-2-1",
+    "name": "Mus owocowy z twarogiem z gruszką",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 330,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce i usuń niejadalne części.",
+      "Zmiksuj z twarogiem i jogurtem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-7-2-2",
+    "name": "Mus owocowy z twarogiem z gruszką i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 430,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce i usuń niejadalne części.",
+      "Zmiksuj z twarogiem i jogurtem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-7-3-1",
+    "name": "Mus owocowy z twarogiem z bananem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 330,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce i usuń niejadalne części.",
+      "Zmiksuj z twarogiem i jogurtem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-7-3-2",
+    "name": "Mus owocowy z twarogiem z bananem i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 430,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce i usuń niejadalne części.",
+      "Zmiksuj z twarogiem i jogurtem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-7-4-1",
+    "name": "Mus owocowy z twarogiem z borówkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 330,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce i usuń niejadalne części.",
+      "Zmiksuj z twarogiem i jogurtem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-7-4-2",
+    "name": "Mus owocowy z twarogiem z borówkami i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 430,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce i usuń niejadalne części.",
+      "Zmiksuj z twarogiem i jogurtem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-7-5-1",
+    "name": "Mus owocowy z twarogiem z truskawkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 330,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce i usuń niejadalne części.",
+      "Zmiksuj z twarogiem i jogurtem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-7-5-2",
+    "name": "Mus owocowy z twarogiem z truskawkami i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 430,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 80
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Umyj owoce i usuń niejadalne części.",
+      "Zmiksuj z twarogiem i jogurtem.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-8-1-1",
+    "name": "Owsianka na zimno z jabłkiem",
+    "category": "breakfast",
+    "minutes": 480,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Przed podaniem dodaj pokrojone owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-8-1-2",
+    "name": "Owsianka na zimno z jabłkiem i skyrem",
+    "category": "breakfast",
+    "minutes": 480,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Przed podaniem dodaj pokrojone owoce.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-8-2-1",
+    "name": "Owsianka na zimno z gruszką",
+    "category": "breakfast",
+    "minutes": 480,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Przed podaniem dodaj pokrojone owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-8-2-2",
+    "name": "Owsianka na zimno z gruszką i skyrem",
+    "category": "breakfast",
+    "minutes": 480,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Przed podaniem dodaj pokrojone owoce.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-8-3-1",
+    "name": "Owsianka na zimno z bananem",
+    "category": "breakfast",
+    "minutes": 480,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Przed podaniem dodaj pokrojone owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-8-3-2",
+    "name": "Owsianka na zimno z bananem i skyrem",
+    "category": "breakfast",
+    "minutes": 480,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Przed podaniem dodaj pokrojone owoce.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-8-4-1",
+    "name": "Owsianka na zimno z borówkami",
+    "category": "breakfast",
+    "minutes": 480,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Przed podaniem dodaj pokrojone owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-8-4-2",
+    "name": "Owsianka na zimno z borówkami i skyrem",
+    "category": "breakfast",
+    "minutes": 480,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Przed podaniem dodaj pokrojone owoce.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-8-5-1",
+    "name": "Owsianka na zimno z truskawkami",
+    "category": "breakfast",
+    "minutes": 480,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Przed podaniem dodaj pokrojone owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-8-5-2",
+    "name": "Owsianka na zimno z truskawkami i skyrem",
+    "category": "breakfast",
+    "minutes": 480,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:oats",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:kefir",
+        "grams": 200
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Przed podaniem dodaj pokrojone owoce.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-9-1-1",
+    "name": "Kasza gryczana na słodko z jabłkiem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę z mlekiem.",
+      "Dodaj pokrojone owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-9-1-2",
+    "name": "Kasza gryczana na słodko z jabłkiem i skyrem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę z mlekiem.",
+      "Dodaj pokrojone owoce.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-9-2-1",
+    "name": "Kasza gryczana na słodko z gruszką",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę z mlekiem.",
+      "Dodaj pokrojone owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-9-2-2",
+    "name": "Kasza gryczana na słodko z gruszką i skyrem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę z mlekiem.",
+      "Dodaj pokrojone owoce.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-9-3-1",
+    "name": "Kasza gryczana na słodko z bananem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę z mlekiem.",
+      "Dodaj pokrojone owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-9-3-2",
+    "name": "Kasza gryczana na słodko z bananem i skyrem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę z mlekiem.",
+      "Dodaj pokrojone owoce.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-9-4-1",
+    "name": "Kasza gryczana na słodko z borówkami",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę z mlekiem.",
+      "Dodaj pokrojone owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-9-4-2",
+    "name": "Kasza gryczana na słodko z borówkami i skyrem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę z mlekiem.",
+      "Dodaj pokrojone owoce.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-9-5-1",
+    "name": "Kasza gryczana na słodko z truskawkami",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 350,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę z mlekiem.",
+      "Dodaj pokrojone owoce."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-9-5-2",
+    "name": "Kasza gryczana na słodko z truskawkami i skyrem",
+    "category": "breakfast",
+    "minutes": 10,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 450,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:milk-20",
+        "grams": 100
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę z mlekiem.",
+      "Dodaj pokrojone owoce.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-10-1-1",
+    "name": "Twarogowy krem z miodem z jabłkiem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 260,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć twaróg z miodem.",
+      "Podaj z pokrojonymi owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-10-1-2",
+    "name": "Twarogowy krem z miodem z jabłkiem i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 360,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "fruit:apple",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć twaróg z miodem.",
+      "Podaj z pokrojonymi owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-10-2-1",
+    "name": "Twarogowy krem z miodem z gruszką",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 260,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć twaróg z miodem.",
+      "Podaj z pokrojonymi owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-10-2-2",
+    "name": "Twarogowy krem z miodem z gruszką i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 360,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "fruit:pear",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć twaróg z miodem.",
+      "Podaj z pokrojonymi owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-10-3-1",
+    "name": "Twarogowy krem z miodem z bananem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 260,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć twaróg z miodem.",
+      "Podaj z pokrojonymi owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-10-3-2",
+    "name": "Twarogowy krem z miodem z bananem i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 360,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "fruit:banana",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć twaróg z miodem.",
+      "Podaj z pokrojonymi owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-10-4-1",
+    "name": "Twarogowy krem z miodem z borówkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 260,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć twaróg z miodem.",
+      "Podaj z pokrojonymi owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-10-4-2",
+    "name": "Twarogowy krem z miodem z borówkami i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 360,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "fruit:blueberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć twaróg z miodem.",
+      "Podaj z pokrojonymi owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-10-5-1",
+    "name": "Twarogowy krem z miodem z truskawkami",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 260,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć twaróg z miodem.",
+      "Podaj z pokrojonymi owocami."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-10-5-2",
+    "name": "Twarogowy krem z miodem z truskawkami i skyrem",
+    "category": "breakfast",
+    "minutes": 5,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 360,
+    "ingredients": [
+      {
+        "productId": "base:quark-lean",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:honey",
+        "grams": 10
+      },
+      {
+        "productId": "fruit:strawberry",
+        "grams": 100
+      },
+      {
+        "productId": "base:skyr",
+        "grams": 100
+      }
+    ],
+    "instructions": [
+      "Rozgnieć twaróg z miodem.",
+      "Podaj z pokrojonymi owocami.",
+      "Podaj ze skyrem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-11-1-1",
+    "name": "Jajka zapiekane z pomidorem",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 204,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
+      "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-11-1-2",
+    "name": "Jajka zapiekane z pomidorem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 252,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
+      "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-11-2-1",
+    "name": "Jajka zapiekane z pieczarkami",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 204,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
+      "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-11-2-2",
+    "name": "Jajka zapiekane z pieczarkami oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 252,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
+      "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-11-3-1",
+    "name": "Jajka zapiekane z brokułem",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 204,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
+      "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-11-3-2",
+    "name": "Jajka zapiekane z brokułem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 252,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
+      "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-11-4-1",
+    "name": "Jajka zapiekane z marchewką",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 204,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
+      "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-11-4-2",
+    "name": "Jajka zapiekane z marchewką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 252,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
+      "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-11-5-1",
+    "name": "Jajka zapiekane z szynką",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 204,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
+      "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-11-5-2",
+    "name": "Jajka zapiekane z szynką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 252,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
+      "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-12-1-1",
+    "name": "Omlet z fetą z pomidorem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 200,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-12-1-2",
+    "name": "Omlet z fetą z pomidorem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-12-2-1",
+    "name": "Omlet z fetą z pieczarkami",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 200,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-12-2-2",
+    "name": "Omlet z fetą z pieczarkami oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-12-3-1",
+    "name": "Omlet z fetą z brokułem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 200,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-12-3-2",
+    "name": "Omlet z fetą z brokułem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-12-4-1",
+    "name": "Omlet z fetą z marchewką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 200,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-12-4-2",
+    "name": "Omlet z fetą z marchewką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-12-5-1",
+    "name": "Omlet z fetą z szynką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 200,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-12-5-2",
+    "name": "Omlet z fetą z szynką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:feta",
+        "grams": 35
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-13-1-1",
+    "name": "Grzanki z hummusem z pomidorem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 10
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
+      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-13-1-2",
+    "name": "Grzanki z hummusem z pomidorem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 295,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 10
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
+      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-13-2-1",
+    "name": "Grzanki z hummusem z pieczarkami",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
+      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-13-2-2",
+    "name": "Grzanki z hummusem z pieczarkami oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 295,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
+      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-13-3-1",
+    "name": "Grzanki z hummusem z brokułem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 10
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
+      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-13-3-2",
+    "name": "Grzanki z hummusem z brokułem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 295,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 10
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
+      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-13-4-1",
+    "name": "Grzanki z hummusem z marchewką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 10
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
+      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-13-4-2",
+    "name": "Grzanki z hummusem z marchewką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 295,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 10
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
+      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-13-5-1",
+    "name": "Grzanki z hummusem z szynką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
+      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-13-5-2",
+    "name": "Grzanki z hummusem z szynką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 295,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 10
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
+      "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-14-1-1",
+    "name": "Sałatka ziemniaczana śniadaniowa z pomidorem",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 352,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, ostudź i obierz.",
+      "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-14-1-2",
+    "name": "Sałatka ziemniaczana śniadaniowa z pomidorem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 399,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, ostudź i obierz.",
+      "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-14-2-1",
+    "name": "Sałatka ziemniaczana śniadaniowa z pieczarkami",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 352,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, ostudź i obierz.",
+      "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-14-2-2",
+    "name": "Sałatka ziemniaczana śniadaniowa z pieczarkami oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 399,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, ostudź i obierz.",
+      "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-14-3-1",
+    "name": "Sałatka ziemniaczana śniadaniowa z brokułem",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 352,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, ostudź i obierz.",
+      "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-14-3-2",
+    "name": "Sałatka ziemniaczana śniadaniowa z brokułem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 399,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, ostudź i obierz.",
+      "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-14-4-1",
+    "name": "Sałatka ziemniaczana śniadaniowa z marchewką",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 352,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, ostudź i obierz.",
+      "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-14-4-2",
+    "name": "Sałatka ziemniaczana śniadaniowa z marchewką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 399,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, ostudź i obierz.",
+      "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-14-5-1",
+    "name": "Sałatka ziemniaczana śniadaniowa z szynką",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 352,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, ostudź i obierz.",
+      "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-14-5-2",
+    "name": "Sałatka ziemniaczana śniadaniowa z szynką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 399,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:yogurt-natural",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajka na twardo, ostudź i obierz.",
+      "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-15-1-1",
+    "name": "Tosty z pastą tofu z pomidorem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 242,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
+      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-15-1-2",
+    "name": "Tosty z pastą tofu z pomidorem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
+      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-15-2-1",
+    "name": "Tosty z pastą tofu z pieczarkami",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 242,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
+      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-15-2-2",
+    "name": "Tosty z pastą tofu z pieczarkami oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
+      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-15-3-1",
+    "name": "Tosty z pastą tofu z brokułem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 242,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
+      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-15-3-2",
+    "name": "Tosty z pastą tofu z brokułem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
+      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-15-4-1",
+    "name": "Tosty z pastą tofu z marchewką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 242,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
+      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-15-4-2",
+    "name": "Tosty z pastą tofu z marchewką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
+      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-15-5-1",
+    "name": "Tosty z pastą tofu z szynką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 242,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
+      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-15-5-2",
+    "name": "Tosty z pastą tofu z szynką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć tofu z oliwą, opiecz pieczywo.",
+      "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-16-1-1",
+    "name": "Jajecznica z mozzarellą z pomidorem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 204,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-16-1-2",
+    "name": "Jajecznica z mozzarellą z pomidorem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 252,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-16-2-1",
+    "name": "Jajecznica z mozzarellą z pieczarkami",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 204,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-16-2-2",
+    "name": "Jajecznica z mozzarellą z pieczarkami oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 252,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-16-3-1",
+    "name": "Jajecznica z mozzarellą z brokułem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 204,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-16-3-2",
+    "name": "Jajecznica z mozzarellą z brokułem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 252,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-16-4-1",
+    "name": "Jajecznica z mozzarellą z marchewką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 204,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-16-4-2",
+    "name": "Jajecznica z mozzarellą z marchewką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 252,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-16-5-1",
+    "name": "Jajecznica z mozzarellą z szynką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 204,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-16-5-2",
+    "name": "Jajecznica z mozzarellą z szynką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 252,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek i podsmaż do miękkości.",
+      "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-17-1-1",
+    "name": "Śniadaniowa miska z fasolą z pomidorem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 233,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
+      "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-17-1-2",
+    "name": "Śniadaniowa miska z fasolą z pomidorem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 280,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
+      "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-17-2-1",
+    "name": "Śniadaniowa miska z fasolą z pieczarkami",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 233,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
+      "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-17-2-2",
+    "name": "Śniadaniowa miska z fasolą z pieczarkami oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 280,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
+      "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-17-3-1",
+    "name": "Śniadaniowa miska z fasolą z brokułem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 233,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
+      "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-17-3-2",
+    "name": "Śniadaniowa miska z fasolą z brokułem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 280,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
+      "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-17-4-1",
+    "name": "Śniadaniowa miska z fasolą z marchewką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 233,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
+      "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-17-4-2",
+    "name": "Śniadaniowa miska z fasolą z marchewką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 280,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
+      "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-17-5-1",
+    "name": "Śniadaniowa miska z fasolą z szynką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 233,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
+      "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-17-5-2",
+    "name": "Śniadaniowa miska z fasolą z szynką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 280,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 120
+      },
+      {
+        "productId": "base:egg",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
+      "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-18-1-1",
+    "name": "Zapiekanka z kaszy gryczanej z pomidorem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 342,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś.",
+      "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-18-1-2",
+    "name": "Zapiekanka z kaszy gryczanej z pomidorem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 390,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś.",
+      "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-18-2-1",
+    "name": "Zapiekanka z kaszy gryczanej z pieczarkami",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 342,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś.",
+      "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-18-2-2",
+    "name": "Zapiekanka z kaszy gryczanej z pieczarkami oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 390,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś.",
+      "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-18-3-1",
+    "name": "Zapiekanka z kaszy gryczanej z brokułem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 342,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś.",
+      "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-18-3-2",
+    "name": "Zapiekanka z kaszy gryczanej z brokułem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 390,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś.",
+      "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-18-4-1",
+    "name": "Zapiekanka z kaszy gryczanej z marchewką",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 342,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś.",
+      "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-18-4-2",
+    "name": "Zapiekanka z kaszy gryczanej z marchewką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 390,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś.",
+      "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-18-5-1",
+    "name": "Zapiekanka z kaszy gryczanej z szynką",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 342,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś.",
+      "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-18-5-2",
+    "name": "Zapiekanka z kaszy gryczanej z szynką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 390,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 40
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Pokrój dodatek, warzywa wymagające obróbki podduś.",
+      "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-19-1-1",
+    "name": "Kanapki z pastą z fasoli z pomidorem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 242,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną fasolę z oliwą.",
+      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-19-1-2",
+    "name": "Kanapki z pastą z fasoli z pomidorem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną fasolę z oliwą.",
+      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-19-2-1",
+    "name": "Kanapki z pastą z fasoli z pieczarkami",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 242,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną fasolę z oliwą.",
+      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-19-2-2",
+    "name": "Kanapki z pastą z fasoli z pieczarkami oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną fasolę z oliwą.",
+      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-19-3-1",
+    "name": "Kanapki z pastą z fasoli z brokułem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 242,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną fasolę z oliwą.",
+      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-19-3-2",
+    "name": "Kanapki z pastą z fasoli z brokułem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną fasolę z oliwą.",
+      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-19-4-1",
+    "name": "Kanapki z pastą z fasoli z marchewką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 242,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną fasolę z oliwą.",
+      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-19-4-2",
+    "name": "Kanapki z pastą z fasoli z marchewką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną fasolę z oliwą.",
+      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-19-5-1",
+    "name": "Kanapki z pastą z fasoli z szynką",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 242,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną fasolę z oliwą.",
+      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-19-5-2",
+    "name": "Kanapki z pastą z fasoli z szynką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 290,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Rozgnieć ugotowaną fasolę z oliwą.",
+      "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-20-1-1",
+    "name": "Śniadaniowy ryż z jajkiem z pomidorem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 304,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-20-1-2",
+    "name": "Śniadaniowy ryż z jajkiem z pomidorem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 351,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-20-2-1",
+    "name": "Śniadaniowy ryż z jajkiem z pieczarkami",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 304,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-20-2-2",
+    "name": "Śniadaniowy ryż z jajkiem z pieczarkami oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 351,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-20-3-1",
+    "name": "Śniadaniowy ryż z jajkiem z brokułem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 304,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-20-3-2",
+    "name": "Śniadaniowy ryż z jajkiem z brokułem oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 351,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-20-4-1",
+    "name": "Śniadaniowy ryż z jajkiem z marchewką",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 304,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-20-4-2",
+    "name": "Śniadaniowy ryż z jajkiem z marchewką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 351,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-20-5-1",
+    "name": "Śniadaniowy ryż z jajkiem z szynką",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 304,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "breakfast-b02-20-5-2",
+    "name": "Śniadaniowy ryż z jajkiem z szynką oraz pieczywem",
+    "category": "breakfast",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 351,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-rapeseed",
+        "grams": 5
+      },
+      {
+        "productId": "polish-staple:ham-chicken",
+        "grams": 70
+      },
+      {
+        "productId": "base:bread-rye",
+        "grams": 50
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
+      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
+      "Podaj z dodatkowym pieczywem."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
   }
 ];
