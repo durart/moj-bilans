@@ -67,7 +67,7 @@
     draft.dayConfirmations = draft.dayConfirmations.filter(d => JSON.stringify(before.get(d)) === JSON.stringify(after.get(d)));
   }
   function setConfirmation(dates, entries, date, confirmed, today) {
-    if (!validDate(date) || date > today) throw Error('Nie można potwierdzić przyszłego dnia.');
+    if (!validDate(date) || (confirmed && date > today)) throw Error('Nie można potwierdzić przyszłego dnia.');
     const next = [...new Set([...(dates ?? []).filter(d => d !== date), ...(confirmed ? [date] : [])])].sort();
     return validateConfirmations(next, entries);
   }

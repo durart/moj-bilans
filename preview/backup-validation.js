@@ -49,8 +49,17 @@
         payload.goals[key] !== undefined && !range(payload.goals[key], key === 'water' ? 100 : 1, ['kcal', 'water'].includes(key) ? 10000 : 1000)))) fail('cele');
     if (payload.weightGoal !== undefined && !range(payload.weightGoal, 20, 400)) fail('masa docelowa');
     if (payload.energyExpenditure !== undefined) globalThis.MojBilansEnergy.validate(payload.energyExpenditure);
+    if (payload.version === 7 && !Array.isArray(payload.dayConfirmations)) fail('brak potwierdzeń v7');
     if (payload.dayConfirmations !== undefined) globalThis.MojBilansEnergy.validateConfirmations(payload.dayConfirmations, payload.entries);
     if (payload.dayConfirmations !== undefined && payload.version !== undefined && payload.version !== 7) fail('wersja potwierdzeń');
+    return payload;
+  }
+  // Stored legacy data must remain readable after a clock change or upgrade.
+  // Import is stricter: no future confirmations, even with matching entries.
+  function validateImport(payload, today) {
+    validate(payload);
+    if (!globalThis.MojBilansEnergy.validDate(today)) fail('data urządzenia');
+    if ((payload.dayConfirmations ?? []).some(date => date > today)) fail('potwierdzenie przyszłego dnia');
     return payload;
   }
   const MAX_BYTES = 5 * 1024 * 1024;
@@ -60,5 +69,5 @@
     if (new TextEncoder().encode(json).length > MAX_BYTES) fail('rozmiar kopii (maks. 5 MB)');
     return json;
   }
-  globalThis.MojBilansBackup = Object.freeze({ validate, serialize, MAX_BYTES });
+  globalThis.MojBilansBackup = Object.freeze({ validate, validateImport, serialize, MAX_BYTES });
 })();
