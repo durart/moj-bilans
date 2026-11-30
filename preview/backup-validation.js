@@ -10,7 +10,9 @@
     return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0, 10) === value;
   };
   const meal = value => ['breakfast', 'lunch', 'dinner', 'snack'].includes(value);
+  const optionalString = (value, limit) => value === undefined || value === null || typeof value === 'string' && value.length <= limit;
   const product = value => object(value) && text(value.name) && object(value.nutrients) &&
+    optionalString(value.ean, 14) && optionalString(value.brand, 100) && optionalString(value.source, 50) &&
     range(value.nutrients.kcal, 0, 10000) && ['protein', 'fat', 'carbs'].every(key =>
       value.nutrients[key] == null || range(value.nutrients[key], 0, 100000));
   const portion = value => product(value) && range(value.grams, 0.000001, 100000);
@@ -49,5 +51,12 @@
     if (payload.energyExpenditure !== undefined) globalThis.MojBilansEnergy.validate(payload.energyExpenditure);
     return payload;
   }
-  globalThis.MojBilansBackup = Object.freeze({ validate });
+  const MAX_BYTES = 5 * 1024 * 1024;
+  function serialize(payload) {
+    validate(payload);
+    const json = JSON.stringify(payload);
+    if (new TextEncoder().encode(json).length > MAX_BYTES) fail('rozmiar kopii (maks. 5 MB)');
+    return json;
+  }
+  globalThis.MojBilansBackup = Object.freeze({ validate, serialize, MAX_BYTES });
 })();
