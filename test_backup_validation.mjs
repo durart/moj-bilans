@@ -28,3 +28,12 @@ for (const rows of [[energy,energy],[{...energy,activeKcal:-1}],[{...energy,date
   assert.throws(() => validate({...valid,energyExpenditure:rows}));
 }
 console.log('Energy backup round trip, legacy compatibility and malformed records verified.');
+
+const { serialize, MAX_BYTES } = globalThis.MojBilansBackup;
+assert.deepEqual(JSON.parse(serialize(valid)),valid);
+assert.throws(()=>serialize({...valid,productFavorites:Array(501).fill('name:test')}),/productFavorites/);
+assert.throws(()=>serialize({...valid,custom:[{...product,ean:12345678}]}),/custom/);
+assert.throws(()=>serialize({...valid,custom:[{...product,ean:'123456789012345'}]}),/custom/);
+assert.equal(JSON.parse(serialize({...valid,custom:[{...product,ean:'012345678905'}]})).custom[0].ean,'012345678905');
+assert.throws(()=>serialize({...valid,extra:'x'.repeat(MAX_BYTES)}),/rozmiar/);
+console.log('PASS shared export constraints, EAN preservation and byte limit');

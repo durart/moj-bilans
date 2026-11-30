@@ -12,3 +12,6 @@ An exclusive Web Locks session per storage key retains synchronous mutation API 
 
 ## Rollback
 Export current JSON outside browser, close old tabs, revert only approved production changes with fresh cache revision. Preserve diary key and IndexedDB. Test 3.2.0 reading current v6 data before approval. Do not clear origin data.
+
+## LLD — validation
+The existing backup validator is the common contract for startup, mutations and compact JSON exports. A common byte cap matches file import. Invalid or oversized existing records are not rewritten; the original bytes may be downloaded as a clearly labelled rescue file, not a validated backup. Legacy string EAN values up to 14 characters remain readable; new EANs still use Smart Barcode rules. No automatic pruning to fit limits. The actual browser quota may be lower than the cap.
