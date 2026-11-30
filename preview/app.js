@@ -21,8 +21,12 @@
   const { todayKey, dateKey, toDate, isNumber, number } = globalThis.MojBilansValues;
   const mealValid = x => MEALS.some(meal => meal.id === x);
   let storageFault = '';
+  let initialRaw = null;
   const dataFromStorage = () => {
-    const result = globalThis.MojBilansStorage.read(localStorage, STORAGE_KEY);
+    const result = globalThis.MojBilansStorage.read({ getItem: key => {
+      initialRaw = localStorage.getItem(key);
+      return initialRaw;
+    } }, STORAGE_KEY);
     storageFault = result.error || '';
     return result.data;
   };
@@ -30,6 +34,16 @@
   try { if (saved.energyExpenditure !== undefined) globalThis.MojBilansEnergy.validate(saved.energyExpenditure); }
   catch (error) { storageFault = 'Nieprawidłowe dane spalania. Zapis zablokowano, aby chronić dziennik.'; }
   let state = globalThis.MojBilansDiaryState.initialize(saved, DEFAULT_GOALS, todayKey, isNumber);
+  // Do not allow initialization defaults to hide malformed persisted collections.
+  try {
+    if (!storageFault && initialRaw !== null) {
+      globalThis.MojBilansBackup.validate({ app: 'MojBilans', ...saved, custom: saved.custom === undefined ? [] : saved.custom, recent: saved.recent === undefined ? [] : saved.recent });
+      globalThis.MojBilansBackup.serialize(globalThis.MojBilansDiaryFormat.snapshot(state));
+    }
+  } catch (error) {
+    storageFault = 'Dane wymagają kontroli: ' + error.message + ' Zapis zablokowano. Możesz pobrać surową kopię ratunkową.';
+    state = globalThis.MojBilansDiaryState.initialize({}, DEFAULT_GOALS, todayKey, isNumber);
+  }
   let currentMeal = 'breakfast';
   // Ephemeral accordion state; never part of diary, localStorage or exported backups.
   let expandedMeals = new Set();
@@ -52,6 +66,9 @@
   let entryPreviousFocus = null;
   let transferMode = 'copy';
   let autoBackupTimer = null;
+  let restoreInProgress = false;
+  let restoreRequested = false;
+  let backupQueue = Promise.resolve();
   let historyPeriod = '14d';
   let historyVisible = 40;
   let historyCustomFrom = '';
@@ -63,6 +80,11 @@
       if (el) { el.textContent=message; el.classList.toggle('np21-error',isError); }
     }
   };
+  const writeGuard = globalThis.MojBilansStorage.createWriteGuard(localStorage, STORAGE_KEY, initialRaw, navigator.locks, message => {
+    if (message) saveStatus(message, true);
+    else if (!storageFault) saveStatus('Dziennik gotowy do bezpiecznego zapisu.');
+    renderStorageHealth();
+  });
   const save = () => {
     if (storageFault) {
       saveStatus(storageFault, true);
@@ -70,8 +92,9 @@
       return false;
     }
     try {
+      globalThis.MojBilansBackup.serialize(snapshot());
       const json = globalThis.MojBilansDiaryFormat.serialize(state);
-      globalThis.MojBilansStorage.write(localStorage, STORAGE_KEY, json);
+      writeGuard.write(json);
       saveStatus('Dziennik zapisany w tym urządzeniu o ' + new Date().toLocaleTimeString('pl-PL',{hour:'2-digit',minute:'2-digit',second:'2-digit'}));
       queueAutomaticLocalCopy();
       return true;
@@ -84,6 +107,7 @@
   // Zmiany są przygotowane na kopii stanu, zanim nastąpi zapis.
   // Nieudany zapis nie może udawać sukcesu ani zmieniać danych w pamięci aplikacji.
   function commitMutation(change) {
+    if (restoreRequested || restoreInProgress) { toast('Trwa przywracanie danych. Poczekaj na zakończenie operacji.'); return false; }
     if (storageFault) return save();
     const previous = state;
     let draft;
@@ -328,6 +352,18 @@
   }
   function renderSettings() {
     globalThis.MojBilansSettingsUI.render(state, $, goalField, normalizedDate, isNumber, window.NPGoalCalculatorUI);
+    renderStorageHealth();
+  }
+  function renderStorageHealth() {
+    const status = $('#np21DataHealth');
+    if (!status) return;
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      const bytes = new Blob([raw || '']).size;
+      status.textContent = 'Dziennik: ' + sizeLabel(bytes) + ' • ' +
+        (storageFault ? 'wymaga kontroli' : writeGuard.isWriter() ? 'blokada zapisu aktywna' : 'tylko odczyt') +
+        ' • limit pliku kopii: 5 MB (dostępna pamięć może być mniejsza).';
+    } catch { status.textContent = 'Nie można odczytać informacji o pamięci.'; }
   }
   const { validateRecipes, nutrientsPer100 } = globalThis.MojBilansRecipesDomain;
   window.MojBilansRecipes = {
@@ -819,14 +855,20 @@
   }
   function exportData() {
     if (storageFault) {
-      setDownloadStatus('Błąd odczytu dziennika — nie eksportowano pustego zastępczego stanu. Zabezpiecz oryginalną pamięć i punkty przywracania.', true);
+      try {
+        if (initialRaw !== null && confirm('Dane wymagają naprawy. Pobrać niezmienioną surową kopię ratunkową? Nie jest to zwykła kopia do importu.')) {
+          downloadJson(initialRaw, 'moj-bilans-ratunkowy-' + todayKey() + '.json');
+          setDownloadStatus('Rozpoczęto pobieranie surowej kopii ratunkowej. Sprawdź plik w folderze Pobrane.', true);
+        } else setDownloadStatus('Nie eksportowano zastępczego stanu. Zabezpiecz oryginalną pamięć.', true);
+      } catch (error) { setDownloadStatus('Nie można pobrać kopii ratunkowej: ' + error.message, true); }
       return;
     }
     try {
+      writeGuard.assertUnchanged();
       const stamp = new Date();
       const time = [stamp.getHours(), stamp.getMinutes(), stamp.getSeconds()].map(v => String(v).padStart(2, '0')).join('-');
       const name = `moj-bilans-${todayKey()}_${time}.json`;
-      const bytes = downloadJson(JSON.stringify(snapshot(), null, 2), name);
+      const bytes = downloadJson(globalThis.MojBilansBackup.serialize(snapshot()), name);
       setDownloadStatus(`Rozpoczęto pobieranie pliku ${name} (${sizeLabel(bytes)}). Sprawdź na telefonie folder Pobrane / Downloads lub komunikat przeglądarki. Aplikacja nie ma dostępu do potwierdzenia zapisu pliku. Możesz go potem ręcznie przesłać do Google Drive.`);
       toast('Sprawdź folder Pobrane w telefonie');
     } catch (err) {
@@ -847,9 +889,9 @@
     const name = `moj-bilans-${todayKey()}_${time}.json`;
     let json;
     try {
+      writeGuard.assertUnchanged();
       const payload = snapshot();
-      window.MojBilansBackup.validate(payload);
-      json = JSON.stringify(payload, null, 2);
+      json = window.MojBilansBackup.serialize(payload);
     } catch (error) {
       setDownloadStatus(`Nie można przygotować kopii: ${error?.message || 'błąd danych'}.`, true);
       return;
@@ -877,9 +919,13 @@
       setDownloadStatus(`Nie udało się zapisać kopii przez systemowy wybór folderu: ${error?.message || 'nieznany błąd'}. Możesz pobrać JSON na telefon.`, true);
     }
   }
-  function restorePayload(payload) {
+  async function restorePayload(payload) {
+    if (restoreInProgress) throw Error('Przywracanie już trwa.');
+    restoreInProgress = true;
+    try {
+      const expectedRaw = writeGuard.assertCurrent();
        if (storageFault) throw Error('Dziennik jest nieczytelny. Przywracanie zablokowane, aby nie nadpisać oryginalnej pamięci.');
-      window.MojBilansBackup.validate(payload);
+      window.MojBilansBackup.serialize(payload);
       if (payload.app !== 'MojBilans' || !Array.isArray(payload.entries) || !Array.isArray(payload.custom) || !Array.isArray(payload.recent)) throw Error('To nie jest prawidłowy plik Mój Bilans.');
       if (payload.entries.length > 20000 || payload.custom.length > 5000 || payload.recent.length > 5000) throw Error('Zbyt duży zestaw danych.');
       const validProduct = p => p && typeof p.name === 'string' && p.name.length <= 100 && p.nutrients && isNumber(p.nutrients.kcal) && number(p.nutrients.kcal) >= 0 && Number(p.nutrients.kcal) <= 10000;
@@ -897,7 +943,7 @@
       }
       const entries = payload.entries.filter(e => validProduct(e) && /^\d{4}-\d{2}-\d{2}$/.test(e.date) && mealValid(e.meal) && isNumber(e.grams) && number(e.grams) > 0 && number(e.grams) <= 100000).map(e => ({ id: e.id || productId(), name: e.name, date: e.date, meal: e.meal, grams: number(e.grams), nutrients: plainNutrients(e.nutrients), source: String(e.source || 'Import').slice(0, 50), brand: String(e.brand || '').slice(0, 100), ean: String(e.ean || '').slice(0, 14), ...productProvenance(e) }));
       const products = arr => arr.filter(validProduct).map(p => ({ name: p.name, brand: String(p.brand || '').slice(0, 100), source: String(p.source || 'Import').slice(0, 50), ean: String(p.ean || '').slice(0, 14), nutrients: plainNutrients(p.nutrients), ...productProvenance(p) }));
-      if (!confirm('Przywrócenie zastąpi bieżące dane na telefonie. Przedtem zalecamy eksport lokalnej kopii JSON. Kontynuować?')) return false;
+
       const goals = {};
       for (const key of ['kcal', 'protein', 'carbs', 'fat', 'water']) { const val = number(payload.goals?.[key]); goals[key] = val !== null && val >= (key === 'water' ? 100 : 1) && val <= (key === 'kcal' || key === 'water' ? 10000 : 1000) ? Math.round(val) : DEFAULT_GOALS[key]; }
       const favs = Array.isArray(payload.favorites) ? payload.favorites.slice(0, 300) : [];
@@ -917,18 +963,29 @@
       if (payload.portions && typeof payload.portions === 'object' && !Array.isArray(payload.portions)) for (const [k, v] of Object.entries(payload.portions).slice(0, 5000)) { if (k.length <= 240 && isNumber(v) && number(v) > 0 && number(v) <= 100000 && !['__proto__','constructor','prototype'].includes(k)) Object.defineProperty(portions, k, { value: Number(v), enumerable: true, writable: true, configurable: true }); }
       const target = number(payload.weightGoal);
       const previous = state;
-      state = { ...state, energyExpenditure: payload.energyExpenditure ?? state.energyExpenditure ?? [], goals, entries, custom: products(payload.custom), recent: products(payload.recent), favorites, recipes: validateRecipes(payload.recipes), productFavorites: Array.isArray(payload.productFavorites) ? payload.productFavorites.filter(x => typeof x === 'string' && x.length <= 220).slice(0, 500) : [], weights, water, measurements, portions, weightGoal: target !== null && target >= 20 && target <= 400 ? target : 90 };
+      const restored = { ...state, energyExpenditure: payload.energyExpenditure ?? state.energyExpenditure ?? [], goals, entries, custom: products(payload.custom), recent: products(payload.recent), favorites, recipes: validateRecipes(payload.recipes), productFavorites: Array.isArray(payload.productFavorites) ? payload.productFavorites.filter(x => typeof x === 'string' && x.length <= 220).slice(0, 500) : [], weights, water, measurements, portions, weightGoal: target !== null && target >= 20 && target <= 400 ? target : 90 };
+      globalThis.MojBilansBackup.serialize(globalThis.MojBilansDiaryFormat.snapshot(restored));
+      const comparison = 'Bieżące / importowane: posiłki ' + previous.entries.length + ' / ' + restored.entries.length +
+        ', produkty ' + previous.custom.length + ' / ' + restored.custom.length +
+        ', przepisy ' + previous.recipes.length + ' / ' + restored.recipes.length + '.';
+      if (!confirm('Przywrócenie zastąpi bieżące dane na telefonie. ' + comparison + ' Zostanie utworzony osobny punkt bezpieczeństwa. Kontynuować?')) return false;
+      await createRestoreCheckpoint(expectedRaw);
+      if (writeGuard.assertCurrent() !== expectedRaw) throw Error('Dane zmieniły się podczas przygotowania kopii. Nie przywrócono.');
+      state = restored;
       if (!save()) { state = previous; return false; }
       renderAll(); window.dispatchEvent(new Event('moj-bilans:restored')); toast(`Przywrócono ${entries.length} wpisów`);
       return true;
+    } finally { restoreInProgress = false; }
   }
   async function importData(event) {
     const file = event.target.files?.[0]; if (!file) return;
+    if (restoreRequested || restoreInProgress) { toast('Przywracanie już trwa.'); return; }
+    restoreRequested = true;
     try {
-      if (file.size > 5 * 1024 * 1024) throw Error('Za duży plik (maks. 5 MB).');
-      restorePayload(JSON.parse(await file.text()));
+      if (file.size > globalThis.MojBilansBackup.MAX_BYTES) throw Error('Za duży plik (maks. 5 MB).');
+      await restorePayload(JSON.parse(await file.text()));
     } catch (err) { toast(`Błąd importu: ${err.message}`); }
-    finally { event.target.value = ''; }
+    finally { restoreRequested = false; event.target.value = ''; }
   }
 
   // v0.2: gotowe posiłki, zachowujące porcje i wartości z dnia zapisania.
@@ -1410,11 +1467,35 @@
   }
   function queueAutomaticLocalCopy() {
     clearTimeout(autoBackupTimer);
-    autoBackupTimer = setTimeout(() => { saveAutomaticLocalCopy(); }, 1500);
+    autoBackupTimer = setTimeout(() => {
+      backupQueue = backupQueue.then(() => saveAutomaticLocalCopy()).catch(() => {});
+    }, 1500);
+  }
+  // Checkpoints are separate from rotating daily copies and keep the exact pre-import bytes.
+  async function createRestoreCheckpoint(expectedRaw) {
+    await backupQueue;
+    if (writeGuard.assertCurrent() !== expectedRaw) throw Error('Dane zmieniono przed utworzeniem punktu bezpieczeństwa.');
+    const json = globalThis.MojBilansBackup.serialize(snapshot());
+    const now = new Date();
+    const id = 'before-restore-' + productId();
+    const record = { id, kind: 'before-restore', name: 'moj-bilans-przed-importem-' + id + '.json',
+      savedAt: now.toISOString(), bytes: new Blob([json]).size, json, originalRaw: expectedRaw };
+    const db = await openLocalBackupDb();
+    try {
+      await dbOperation(db, 'readwrite', store => store.add(record));
+      const readback = await dbOperation(db, 'readonly', store => store.get(id));
+      if (!readback || readback.json !== json || readback.bytes !== record.bytes || readback.originalRaw !== expectedRaw)
+        throw Error('Nie potwierdzono punktu bezpieczeństwa. Import zablokowany.');
+      globalThis.MojBilansBackup.serialize(JSON.parse(readback.json));
+    } finally { db.close(); }
+    backupHealth('Zweryfikowano osobny punkt przed przywróceniem.');
+    return record;
   }
   async function saveAutomaticLocalCopy() {
     try {
-      const payload = JSON.stringify(snapshot());
+      if (storageFault || restoreRequested || restoreInProgress || !writeGuard.isWriter()) return;
+      const expectedRaw = writeGuard.assertCurrent();
+      const payload = globalThis.MojBilansBackup.serialize(snapshot());
       const now = new Date();
       const record = {
         id: todayKey(), name: `moj-bilans-${todayKey()}.json`,
@@ -1422,6 +1503,7 @@
       };
       const db = await openLocalBackupDb();
       try {
+        if (writeGuard.assertCurrent() !== expectedRaw) return;
         await dbOperation(db, 'readwrite', store => store.put(record));
         const readback = await dbOperation(db, 'readonly', store => store.get(record.id));
         if (!readback || readback.json !== record.json || readback.bytes !== record.bytes) {
@@ -1430,7 +1512,7 @@
         // Zachowaj maksymalnie 30 ostatnich dni; nie usuwamy innych danych aplikacji.
         const rows = (await dbOperation(db, 'readonly', store => store.getAll()))
           .sort((a,b) => String(b.savedAt).localeCompare(String(a.savedAt)));
-        const old = rows.slice(30);
+        const old = rows.filter(row => row.kind !== 'before-restore').slice(30);
         for (const row of old) await dbOperation(db, 'readwrite', store => store.delete(row.id));
       } finally { db.close(); }
       localBackupStatus(`Automatyczny punkt przywracania na tym urządzeniu zapisany: ${formatTime(record.savedAt)} (${sizeLabel(record.bytes)}). Jest w pamięci przeglądarki, nie w folderze Pobrane.`);
@@ -1442,7 +1524,7 @@
     }
   }
   function validateBackupPreview(data) {
-    window.MojBilansBackup.validate(data);
+    window.MojBilansBackup.serialize(data);
     if (!data || data.app !== 'MojBilans' || !Array.isArray(data.entries) || !Array.isArray(data.custom) || !Array.isArray(data.recent)) {
       throw Error('To nie jest prawidłowy plik kopii Mój Bilans.');
     }
@@ -1453,7 +1535,7 @@
     if (!quiet) el.innerHTML = '<div class="empty-list">Wczytuję kopie z pamięci tego telefonu…</div>';
     try {
       const files = await readAllLocalCopies();
-      backupHealth(files.length ? 'Ostatnia kopia lokalna: '+formatTime(files[0].savedAt)+' • '+files.length+' dni dostępnych.' : 'Nie ma jeszcze lokalnej kopii na tym urządzeniu.');
+      backupHealth(files.length ? 'Ostatnia kopia lokalna: '+formatTime(files[0].savedAt)+' • '+files.length+' punktów dostępnych.' : 'Nie ma jeszcze lokalnej kopii na tym urządzeniu.');
       el.innerHTML = files.length ? files.map(f => `<div class="compact-item drive-files-item"><div><strong>${safeText(f.name)}</strong><small>${safeText(formatTime(f.savedAt))} · ${safeText(sizeLabel(f.bytes))} · punkt lokalny</small></div><div class="file-actions"><button type="button" data-local-preview="${safeText(f.id)}">Podgląd</button><button type="button" data-local-download="${safeText(f.id)}">Pobierz</button><button type="button" data-local-restore="${safeText(f.id)}">Przywróć</button></div></div>`).join('') : '<div class="empty-list">Brak lokalnych punktów przywracania. Zostaną utworzone po zapisaniu danych w aplikacji.</div>';
       $$('[data-local-preview]').forEach(b => b.addEventListener('click', () => previewLocalCopy(b.dataset.localPreview)));
       $$('[data-local-download]').forEach(b => b.addEventListener('click', () => downloadSavedLocalCopy(b.dataset.localDownload)));
@@ -1507,20 +1589,23 @@
     } catch (err) { setDownloadStatus(`Nie można pobrać kopii: ${err.message}`, true); }
   }
   async function restoreLocalCopy(id) {
+    if (restoreRequested || restoreInProgress) { toast('Przywracanie już trwa.'); return; }
+    restoreRequested = true;
     try {
       const row = await getLocalCopy(id);
       if (!row) throw Error('Nie znaleziono wybranej kopii.');
       const data = JSON.parse(row.json);
       validateBackupPreview(data);
-      const result = restorePayload(data);
+      const result = await restorePayload(data);
       if (result) localBackupStatus(`Przywrócono lokalny punkt z ${formatTime(row.savedAt)}. Dane w dzienniku zostały zastąpione.`);
       else localBackupStatus('Przywracanie anulowane; dane pozostają bez zmian.');
     } catch (err) { localBackupStatus(`Błąd przywracania: ${err.message}`, true); }
+    finally { restoreRequested = false; }
   }
   async function inspectBackupFile(event) {
     const file = event.target.files?.[0]; if (!file) return;
     try {
-      if (file.size > 5*1024*1024) throw Error('Za duży plik (maks. 5 MB).');
+      if (file.size > globalThis.MojBilansBackup.MAX_BYTES) throw Error('Za duży plik (maks. 5 MB).');
       const data = JSON.parse(await file.text());
       localBackupStatus(`Plik ${file.name}: ${validateBackupPreview(data)} To tylko podgląd, dane w aplikacji nie zostały zmienione.`);
     } catch (err) { localBackupStatus(`Nie można sprawdzić pliku: ${err.message}`, true); }
@@ -1529,10 +1614,7 @@
 
   function bind() {
     globalThis.MojBilansEnergyUI.bind({read: () => storageFault ? [] : state.energyExpenditure ?? [], today: todayKey, refresh: renderHistory, write: rows => {
-      const previous = state;
-      state = {...state, energyExpenditure: rows};
-      if (!save()) { state = previous; return false; }
-      return true;
+      return commitMutation(draft => { draft.energyExpenditure = rows; });
     }});
     $$('.nav-item').forEach(el => el.addEventListener('click', () => showPage(el.dataset.page)));
     const defaultHistoryRange = window.MojBilansHistory.periodRange('1m');
@@ -1662,6 +1744,16 @@
   }
   function changeDay(days) { const d = toDate(state.selectedDate); d.setDate(d.getDate() + days); state.selectedDate = dateKey(d); renderAll(); }
   bind(); renderAll();
+  window.addEventListener('pagehide', () => { clearTimeout(autoBackupTimer); writeGuard.close(); });
+  window.addEventListener('pageshow', event => { if (event.persisted && !storageFault) writeGuard.acquire(); });
+  window.addEventListener('storage', event => {
+    if (event.key === STORAGE_KEY || event.key === null) {
+      clearTimeout(autoBackupTimer);
+      saveStatus('Dane zmieniono w innym oknie. Odśwież aplikację przed zapisem.', true);
+      renderStorageHealth();
+    }
+  });
   saveStatus(storageFault || (saved?.entries ? 'Wczytano zapisany dziennik z tego urządzenia.' : 'Dziennik jest pusty — nowe dane będą zapisywane na tym urządzeniu.'), !!storageFault);
+  if (!storageFault) writeGuard.acquire();
   // Rejestracja Service Workera i aktualizacje: pwa-updater.js (bez automatycznego przeładowania).
 })();
