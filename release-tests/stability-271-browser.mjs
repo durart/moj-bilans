@@ -461,7 +461,7 @@ try {
     await readOnly.goto(base);await readOnly.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('Inne okno'));
     await readOnly.locator('#nutritionAssistant summary').click();
     const beforeBlocked=await raw();
-    await readOnly.locator('#assistantMeals article').filter({hasText:'Fixture recipe'}).first().locator('button').click();
+    await readOnly.locator('#assistantMeals article').filter({has:readOnly.getByText('Fixture recipe',{exact:true})}).first().locator('button').click();
     assert.deepEqual(await raw(),beforeBlocked);
     assert.match(await readOnly.locator('#assistantStatus').innerText(),/Nie zapisano/);
     await readOnly.close();
@@ -471,7 +471,7 @@ try {
     assert.equal(await p.locator('#assistantMeals article').count(),0);
     await p.locator('#assistantExcluded').fill('');await p.locator('#assistantRefresh').click();
     await p.locator('#assistantScale').selectOption('0.5');await p.locator('#assistantMeal').selectOption('dinner');
-    const before=await raw();const card=p.locator('#assistantMeals article').filter({hasText:'Fixture recipe'}).first();
+    const before=await raw();const card=p.locator('#assistantMeals article').filter({has:p.getByText('Fixture recipe',{exact:true})}).first();
     await card.locator('button').click();const after=await raw();
     assert.equal(after.entries.length,before.entries.length+1);assert.equal(after.entries.at(-1).grams,100);assert.equal(after.entries.at(-1).meal,'dinner');
     assert.deepEqual(after.goals,before.goals);
@@ -493,7 +493,7 @@ try {
     }
     await c.setOffline(true);await p.goto(base+'?assistant-offline=1');await writable();
     await p.locator('#nutritionAssistant summary').click();await p.locator('#assistantMeals article').first().waitFor();
-    await p.locator('#assistantMeals article').filter({hasText:'Fixture recipe'}).first().locator('button').click();
+    await p.locator('#assistantMeals article').filter({has:p.getByText('Fixture recipe',{exact:true})}).first().locator('button').click();
     assert.equal((await raw()).entries.length,afterGroup.entries.length+1);
     await c.setOffline(false);const final=await raw();serving=nutritionBaseline;await update();
     assert.match(await p.locator('#appVersion').innerText(),/3\.3\.0/);assert.deepEqual(await raw(),final);

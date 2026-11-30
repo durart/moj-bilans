@@ -22,3 +22,5 @@ No new persisted schema. Recipe provenance is optional metadata already preserve
 First CI run: 79/79 new unit tests passed; browser detected accidental single-element selector for copy-meal controls. Restored collection selector, increased cache revision, preserved existing copy-meal behavior, and expanded browser diagnostic to print actual exceptions. Full rerun required.
 
 Additional qualification checks assistant-specific second-tab write rejection, imported name rendered as text, scaled favorite and recent meal writes and non-persistence of session filters. Catalog contract rejects booleans and numeric strings for ingredient quantities/nutrients; personal legacy records retain numeric-string compatibility. Cache revision incremented.
+
+Expanded browser run verified imported names, second-tab guard, favorite/recent logging. Offline recipe selector initially matched a recent meal containing that recipe name (three rows rather than one). Use exact card title and retain strict count assertion. No runtime edits in this test correction. Regenerated scenario IDs for matrix consistency.

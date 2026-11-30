@@ -71,29 +71,34 @@
 | NA-65 | catalog traversal rejected | tests/intelligent-nutrition.test.mjs |
 | NA-66 | catalog missing id rejected | tests/intelligent-nutrition.test.mjs |
 | NA-67 | catalog missing macro rejected | tests/intelligent-nutrition.test.mjs |
-| NA-68 | catalog missing instruction rejected | tests/intelligent-nutrition.test.mjs |
-| NA-69 | catalog zero servings rejected | tests/intelligent-nutrition.test.mjs |
-| NA-70 | catalog shared evaluator | tests/intelligent-nutrition.test.mjs |
-| NA-71 | catalog allergen filter | tests/intelligent-nutrition.test.mjs |
-| NA-72 | v7 valid | tests/intelligent-nutrition.test.mjs |
-| NA-73 | v7 missing array rejected | tests/intelligent-nutrition.test.mjs |
-| NA-74 | v7 empty array valid | tests/intelligent-nutrition.test.mjs |
-| NA-75 | future matching confirmation rejected | tests/intelligent-nutrition.test.mjs |
-| NA-76 | legacy stored future remains readable | tests/intelligent-nutrition.test.mjs |
-| NA-77 | v6 legacy valid | tests/intelligent-nutrition.test.mjs |
-| NA-78 | invalid device date rejected | tests/intelligent-nutrition.test.mjs |
-| NA-79 | remove legacy future confirmation explicitly | tests/intelligent-nutrition.test.mjs |
-| NA-80 | Exact 3.3 upgrade preserving legacy future metadata | stability browser |
-| NA-81 | Explicit repair preserves meals | stability browser |
-| NA-82 | Session allergy filter | stability browser |
-| NA-83 | Session excluded names | stability browser |
-| NA-84 | Scaled recipe addition and unchanged targets | stability browser |
-| NA-85 | Malformed v7 import blocks | stability browser |
-| NA-86 | Offline assistant and guarded addition | stability browser |
-| NA-87 | Exact 3.3 rollback and offline write | stability browser |
-| NA-88 | Physical staging acceptance | after explicit deployment approval |
-| NA-89 | Public staging parity | after explicit deployment approval |
-| NA-90 | Public production parity | after explicit deployment approval |
-| NA-91 | Physical production acceptance | after explicit deployment approval |
-
-Additional direct scenarios: NA-92 strict catalog boolean rejection, NA-93 strict catalog numeric-string rejection, NA-94 assistant untrusted-name rendering, NA-95 assistant second-tab guarded write, NA-96 favorite scaled write, NA-97 recent meal scaled write and NA-98 session filters not persisted. Unit case numbering in source order changed by two inserted catalog assertions; labels are the authoritative scenario descriptions.
+| NA-68 | catalog boolean nutrient rejected | tests/intelligent-nutrition.test.mjs |
+| NA-69 | catalog numeric string nutrient rejected | tests/intelligent-nutrition.test.mjs |
+| NA-70 | catalog missing instruction rejected | tests/intelligent-nutrition.test.mjs |
+| NA-71 | catalog zero servings rejected | tests/intelligent-nutrition.test.mjs |
+| NA-72 | catalog shared evaluator | tests/intelligent-nutrition.test.mjs |
+| NA-73 | catalog allergen filter | tests/intelligent-nutrition.test.mjs |
+| NA-74 | v7 valid | tests/intelligent-nutrition.test.mjs |
+| NA-75 | v7 missing array rejected | tests/intelligent-nutrition.test.mjs |
+| NA-76 | v7 empty array valid | tests/intelligent-nutrition.test.mjs |
+| NA-77 | future matching confirmation rejected | tests/intelligent-nutrition.test.mjs |
+| NA-78 | legacy stored future remains readable | tests/intelligent-nutrition.test.mjs |
+| NA-79 | v6 legacy valid | tests/intelligent-nutrition.test.mjs |
+| NA-80 | invalid device date rejected | tests/intelligent-nutrition.test.mjs |
+| NA-81 | remove legacy future confirmation explicitly | tests/intelligent-nutrition.test.mjs |
+| NA-82 | Exact 3.3 upgrade preserving legacy future metadata | stability browser |
+| NA-83 | Explicit repair preserves meals | stability browser |
+| NA-84 | Session allergy filter | stability browser |
+| NA-85 | Session excluded names | stability browser |
+| NA-86 | Scaled recipe addition and unchanged targets | stability browser |
+| NA-87 | Malformed v7 import blocks | stability browser |
+| NA-88 | Offline assistant and guarded addition | stability browser |
+| NA-89 | Exact 3.3 rollback and offline write | stability browser |
+| NA-90 | Assistant renders imported names as text | stability browser |
+| NA-91 | Assistant second-tab guarded write | stability browser |
+| NA-92 | Favorite scaled write | stability browser |
+| NA-93 | Recent meal scaled write | stability browser |
+| NA-94 | Session filters not persisted | stability browser |
+| NA-95 | Physical staging acceptance | after explicit deployment approval |
+| NA-96 | Public staging parity | after explicit deployment approval |
+| NA-97 | Public production parity | after explicit deployment approval |
+| NA-98 | Physical production acceptance | after explicit deployment approval |
