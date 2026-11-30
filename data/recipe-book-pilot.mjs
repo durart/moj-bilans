@@ -7188,7 +7188,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce."
     ],
     "photo": null,
@@ -7226,7 +7226,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
@@ -7261,7 +7261,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce."
     ],
     "photo": null,
@@ -7299,7 +7299,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
@@ -7334,7 +7334,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce."
     ],
     "photo": null,
@@ -7372,7 +7372,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
@@ -7407,7 +7407,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce."
     ],
     "photo": null,
@@ -7445,7 +7445,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
@@ -7480,7 +7480,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce."
     ],
     "photo": null,
@@ -7518,7 +7518,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Wymieszaj płatki z kefirem i schładzaj w lodówce przez noc.",
+      "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
@@ -26934,7 +26934,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-1-1",
     "name": "Pieczone ziemniaki z kurczakiem i brokułem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -26957,9 +26957,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26974,7 +26974,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-1-2",
     "name": "Pieczone ziemniaki z kurczakiem i marchewką",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -26997,9 +26997,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27014,7 +27014,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-1-3",
     "name": "Pieczone ziemniaki z kurczakiem i pieczarkami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27037,9 +27037,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27054,7 +27054,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-1-4",
     "name": "Pieczone ziemniaki z kurczakiem i pomidorami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27077,9 +27077,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27094,7 +27094,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-1-5",
     "name": "Pieczone ziemniaki z kurczakiem i kalafiorem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27117,9 +27117,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27134,7 +27134,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-2-1",
     "name": "Pieczone ziemniaki z indykiem i brokułem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27157,9 +27157,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27174,7 +27174,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-2-2",
     "name": "Pieczone ziemniaki z indykiem i marchewką",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27197,9 +27197,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27214,7 +27214,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-2-3",
     "name": "Pieczone ziemniaki z indykiem i pieczarkami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27237,9 +27237,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27254,7 +27254,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-2-4",
     "name": "Pieczone ziemniaki z indykiem i pomidorami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27277,9 +27277,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27294,7 +27294,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-2-5",
     "name": "Pieczone ziemniaki z indykiem i kalafiorem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27317,9 +27317,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27334,7 +27334,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-3-1",
     "name": "Pieczone ziemniaki z łososiem i brokułem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 469,
@@ -27357,9 +27357,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27374,7 +27374,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-3-2",
     "name": "Pieczone ziemniaki z łososiem i marchewką",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 469,
@@ -27397,9 +27397,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27414,7 +27414,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-3-3",
     "name": "Pieczone ziemniaki z łososiem i pieczarkami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 469,
@@ -27437,9 +27437,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27454,7 +27454,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-3-4",
     "name": "Pieczone ziemniaki z łososiem i pomidorami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 469,
@@ -27477,9 +27477,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27494,7 +27494,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-3-5",
     "name": "Pieczone ziemniaki z łososiem i kalafiorem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 469,
@@ -27517,9 +27517,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27534,7 +27534,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-4-1",
     "name": "Pieczone ziemniaki z tofu i brokułem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27557,9 +27557,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27574,7 +27574,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-4-2",
     "name": "Pieczone ziemniaki z tofu i marchewką",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27597,9 +27597,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27614,7 +27614,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-4-3",
     "name": "Pieczone ziemniaki z tofu i pieczarkami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27637,9 +27637,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27654,7 +27654,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-4-4",
     "name": "Pieczone ziemniaki z tofu i pomidorami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27677,9 +27677,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27694,7 +27694,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-4-5",
     "name": "Pieczone ziemniaki z tofu i kalafiorem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27717,9 +27717,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27734,7 +27734,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-5-1",
     "name": "Pieczone ziemniaki z ciecierzycą i brokułem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27757,9 +27757,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27774,7 +27774,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-5-2",
     "name": "Pieczone ziemniaki z ciecierzycą i marchewką",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27797,9 +27797,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27814,7 +27814,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-5-3",
     "name": "Pieczone ziemniaki z ciecierzycą i pieczarkami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27837,9 +27837,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27854,7 +27854,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-5-4",
     "name": "Pieczone ziemniaki z ciecierzycą i pomidorami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27877,9 +27877,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27894,7 +27894,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-5-5",
     "name": "Pieczone ziemniaki z ciecierzycą i kalafiorem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27917,9 +27917,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27934,7 +27934,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-6-1",
     "name": "Pieczone ziemniaki z białą fasolą i brokułem",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27957,9 +27957,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27974,7 +27974,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-6-2",
     "name": "Pieczone ziemniaki z białą fasolą i marchewką",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -27997,9 +27997,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -28014,7 +28014,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-6-3",
     "name": "Pieczone ziemniaki z białą fasolą i pieczarkami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -28037,9 +28037,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -28054,7 +28054,7 @@ export const RECIPE_DRAFTS = [
     "id": "lunch-b02-10-6-4",
     "name": "Pieczone ziemniaki z białą fasolą i pomidorami",
     "category": "lunch",
-    "minutes": 50,
+    "minutes": 55,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 478,
@@ -28077,9 +28077,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
+      "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
