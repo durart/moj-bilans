@@ -281,7 +281,7 @@
     const trend=window.NPBody25.periodProgress(state.weights,range.from,range.to,state.weightGoal);
     const context = globalThis.MojBilansEnergy.nutritionContext(day,state.goals,today,(state.dayConfirmations??[]).includes(today),trend,estimateCurrentTdee(today),state.weightGoal);
     const entries = state.entries.filter(entry => entry.date === today);
-    return Object.freeze({...context, quality: Object.freeze({
+    return Object.freeze({...context, latestTrendKg: trend.last?.trend ?? null, quality: Object.freeze({
       estimatedEntries: entries.filter(entry => entry.isEstimate || ['ean-photo-macro-estimate','estimated-generic'].includes(entry.verification)).length,
       unverifiedRecipeEntries: entries.filter(entry => entry.source === 'recipe' && entry.verification !== 'recipe-explicit-values').length,
       futureConfirmations: (state.dayConfirmations ?? []).filter(date => date > today).length
