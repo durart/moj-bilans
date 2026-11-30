@@ -114,6 +114,7 @@
     try {
       draft = JSON.parse(JSON.stringify(previous));
       change(draft);
+      globalThis.MojBilansEnergy.invalidateConfirmations(previous, draft);
     } catch (err) {
       saveStatus('Nie można przygotować zmiany: ' + (err?.message || 'błąd danych'), true);
       toast('Nie udało się przygotować zapisu.');
@@ -151,6 +152,11 @@
       expandedMealsDate = state.selectedDate;
     }
     $('#dateInput').value = state.selectedDate;
+    const confirmed = (state.dayConfirmations ?? []).includes(state.selectedDate);
+    $('#dayConfirmation').textContent = confirmed ? 'Cofnij potwierdzenie dnia' : 'Potwierdź kompletny dzień';
+    $('#dayConfirmation').setAttribute('aria-pressed', String(confirmed));
+    $('#dayConfirmation').disabled = !!storageFault || state.selectedDate > todayKey() || !current.length;
+    $('#dayConfirmationStatus').textContent = confirmed ? 'Dzień potwierdzony. Zmiana posiłków cofnie potwierdzenie.' : current.length ? 'Dzień niepotwierdzony.' : 'Brak wpisów żywieniowych.';
     const eaten = Math.round(totals.kcal), remaining = Math.round(state.goals.kcal - totals.kcal);
     $('#caloriesUsed').textContent = nf.format(eaten);
     $('#remainingCalories').textContent = (remaining < 0 ? '−' : '') + nf.format(Math.abs(remaining));
@@ -964,11 +970,13 @@
       const target = number(payload.weightGoal);
       const previous = state;
       const restored = { ...state, energyExpenditure: payload.energyExpenditure ?? state.energyExpenditure ?? [], goals, entries, custom: products(payload.custom), recent: products(payload.recent), favorites, recipes: validateRecipes(payload.recipes), productFavorites: Array.isArray(payload.productFavorites) ? payload.productFavorites.filter(x => typeof x === 'string' && x.length <= 220).slice(0, 500) : [], weights, water, measurements, portions, weightGoal: target !== null && target >= 20 && target <= 400 ? target : 90 };
+      if (payload.dayConfirmations !== undefined) restored.dayConfirmations = [...payload.dayConfirmations];
+      else delete restored.dayConfirmations;
       globalThis.MojBilansBackup.serialize(globalThis.MojBilansDiaryFormat.snapshot(restored));
       const comparison = 'Bieżące / importowane: posiłki ' + previous.entries.length + ' / ' + restored.entries.length +
         ', produkty ' + previous.custom.length + ' / ' + restored.custom.length +
         ', przepisy ' + previous.recipes.length + ' / ' + restored.recipes.length + '.';
-      if (!confirm('Przywrócenie zastąpi bieżące dane na telefonie. ' + comparison + ' Zostanie utworzony osobny punkt bezpieczeństwa. Kontynuować?')) return false;
+      if (!confirm('Przywrócenie zastąpi bieżące dane na telefonie. ' + comparison + ' Starsza kopia bez potwierdzeń przywróci dni jako niepotwierdzone. Zostanie utworzony osobny punkt bezpieczeństwa. Kontynuować?')) return false;
       await createRestoreCheckpoint(expectedRaw);
       if (writeGuard.assertCurrent() !== expectedRaw) throw Error('Dane zmieniły się podczas przygotowania kopii. Nie przywrócono.');
       state = restored;
@@ -1613,6 +1621,11 @@
   }
 
   function bind() {
+    $('#dayConfirmation').addEventListener('click', () => {
+      const date = state.selectedDate, confirmed = (state.dayConfirmations ?? []).includes(date);
+      if (!confirmed && !confirm('Czy wszystkie posiłki i napoje kaloryczne tego dnia zostały zapisane?')) return;
+      if (commitMutation(draft => { draft.dayConfirmations = globalThis.MojBilansEnergy.setConfirmation(draft.dayConfirmations, draft.entries, date, !confirmed, todayKey()); })) renderAll();
+    });
     globalThis.MojBilansEnergyUI.bind({read: () => storageFault ? [] : state.energyExpenditure ?? [], today: todayKey, refresh: renderHistory, write: rows => {
       return commitMutation(draft => { draft.energyExpenditure = rows; });
     }});

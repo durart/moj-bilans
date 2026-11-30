@@ -44,5 +44,32 @@
       totalBalance: complete.length ? complete.reduce((sum,row) => sum + row.balance,0) : null
     };
   }
-  globalThis.MojBilansEnergy = Object.freeze({ validDate, validate, upsert, summarize });
+  // Confirmation is explicit and applies only to the recorded food entries for a date.
+  function validateConfirmations(dates, entries) {
+    if (!Array.isArray(dates) || dates.length > 20000 || new Set(dates).size !== dates.length) throw Error('Nieprawidłowe potwierdzenia dni.');
+    const eligible = new Set(entries.filter(e => validDate(e.date) && e.nutrients?.kcal != null).map(e => e.date));
+    const incomplete = new Set(entries.filter(e => e.nutrients?.kcal == null).map(e => e.date));
+    if (dates.some(d => !validDate(d) || !eligible.has(d) || incomplete.has(d))) throw Error('Nieprawidłowe potwierdzenie dnia.');
+    return dates;
+  }
+  function invalidateConfirmations(previous, draft) {
+    if (!draft.dayConfirmations?.length) return;
+    const dates = new Set(draft.dayConfirmations);
+    const group = entries => {
+      const byDate = new Map();
+      for (const entry of entries) if (dates.has(entry.date)) {
+        if (!byDate.has(entry.date)) byDate.set(entry.date, []);
+        byDate.get(entry.date).push(JSON.stringify(entry));
+      }
+      return byDate;
+    };
+    const before = group(previous.entries), after = group(draft.entries);
+    draft.dayConfirmations = draft.dayConfirmations.filter(d => JSON.stringify(before.get(d)) === JSON.stringify(after.get(d)));
+  }
+  function setConfirmation(dates, entries, date, confirmed, today) {
+    if (!validDate(date) || date > today) throw Error('Nie można potwierdzić przyszłego dnia.');
+    const next = [...new Set([...(dates ?? []).filter(d => d !== date), ...(confirmed ? [date] : [])])].sort();
+    return validateConfirmations(next, entries);
+  }
+  globalThis.MojBilansEnergy = Object.freeze({ validDate, validate, upsert, summarize, validateConfirmations, invalidateConfirmations, setConfirmation });
 })();

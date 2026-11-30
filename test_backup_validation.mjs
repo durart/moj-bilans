@@ -13,7 +13,7 @@ for (const mutate of [
  p => p.weights = [{ date: '2026-11-22', kg: 1 }], p => p.water = [null],
  p => p.measurements = [{ date: '2026-11-22' }], p => p.favorites = [{ name: 'bad', items: [] }],
  p => p.productFavorites = [true], p => p.goals = { kcal: false },
- p => p.portions = { 'name:test': -1 }, p => p.weightGoal = 900, p => p.version = 7,
+ p => p.portions = { 'name:test': -1 }, p => p.weightGoal = 900, p => p.version = 8,
  p => p.entries = Array(20001).fill(p.entries[0]), p => p.recipes = {},
 ]) { const data = structuredClone(valid); mutate(data); assert.throws(() => validate(data)); count++; }
 const legacy = structuredClone(valid); delete legacy.version;
