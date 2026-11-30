@@ -119,5 +119,16 @@
     }).join('');
     return metrics;
   }
-  root.NPBody25=Object.freeze({normalizedWeights,smoothing,progress,compareMeasurements,weightChart,render,renderMeasures});
+  function periodProgress(rows, from, to, goal) {
+    if (!dateOK(from) || !dateOK(to) || from > to) throw Error('Nieprawidłowy okres pomiarów.');
+    // Earlier measurements warm up the existing EMA, but never extend the selected period.
+    const series=smoothing(normalizedWeights(rows).filter(r=>r.date<=to)).filter(r=>r.date>=from);
+    const first=series[0],last=series.at(-1),span=first&&last?(Date.parse(last.date)-Date.parse(first.date))/DAY:0;
+    const reliable=series.length>=3&&span>=7;
+    const delta=reliable?last.trend-first.trend:null;
+    return {count:series.length,span,first:first??null,last:last??null,delta,
+      weeklyRate:delta===null?null:delta/span*7,
+      remaining:reliable&&kgOK(goal)?Number(goal)-last.trend:null};
+  }
+  root.NPBody25=Object.freeze({normalizedWeights,smoothing,progress,compareMeasurements,weightChart,render,renderMeasures,periodProgress});
 })(typeof window!=='undefined'?window:globalThis);

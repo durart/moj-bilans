@@ -27,7 +27,7 @@
   }
   function validate(payload) {
     if (!object(payload) || payload.app !== 'MojBilans') fail('format');
-    if (payload.version !== undefined && (!Number.isInteger(payload.version) || payload.version < 1 || payload.version > 6)) fail('wersja');
+    if (payload.version !== undefined && (!Number.isInteger(payload.version) || payload.version < 1 || payload.version > 7)) fail('wersja');
     rows(payload, 'entries', 20000, row => portion(row) && date(row.date) && meal(row.meal), true);
     rows(payload, 'custom', 5000, product, true);
     rows(payload, 'recent', 5000, product, true);
@@ -49,6 +49,8 @@
         payload.goals[key] !== undefined && !range(payload.goals[key], key === 'water' ? 100 : 1, ['kcal', 'water'].includes(key) ? 10000 : 1000)))) fail('cele');
     if (payload.weightGoal !== undefined && !range(payload.weightGoal, 20, 400)) fail('masa docelowa');
     if (payload.energyExpenditure !== undefined) globalThis.MojBilansEnergy.validate(payload.energyExpenditure);
+    if (payload.dayConfirmations !== undefined) globalThis.MojBilansEnergy.validateConfirmations(payload.dayConfirmations, payload.entries);
+    if (payload.dayConfirmations !== undefined && payload.version !== undefined && payload.version !== 7) fail('wersja potwierdzeń');
     return payload;
   }
   const MAX_BYTES = 5 * 1024 * 1024;

@@ -10,6 +10,7 @@
     const result = {};
     for (const key of FIELDS) result[key] = state[key];
     if (state.energyExpenditure !== undefined) result.energyExpenditure = state.energyExpenditure;
+    if (state.dayConfirmations !== undefined) result.dayConfirmations = state.dayConfirmations;
     return result;
   }
 
@@ -18,7 +19,7 @@
   }
 
   function snapshot(state, exportedAt = new Date().toISOString()) {
-    return { app: 'MojBilans', version: 6, exportedAt, ...data(state) };
+    return { app: 'MojBilans', version: state.dayConfirmations === undefined ? 6 : 7, exportedAt, ...data(state) };
   }
 
   globalThis.MojBilansDiaryFormat = Object.freeze({ data, serialize, snapshot });
