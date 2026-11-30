@@ -56,12 +56,48 @@
       if (button) open(button.dataset.energyDate);
     });
   }
-  function render(summary) {
+  function render(summary, model) {
     const root = get('energySummary'), days = get('energyDays');
     root.replaceChildren(); days.replaceChildren(); get('energyChart').replaceChildren();
     get('energyCoverage').textContent = summary ? 'Dni z zapisanym spożyciem i spalaniem: ' + summary.completeDays + '/' + summary.periodDays + '. Bilans dotyczy tylko tych dni; zapis posiłków może być niepełny.' : 'Wybierz poprawny zakres dat.';
+    get('energyConfirmed').textContent = '';
+    get('energyPreviousWeek').textContent = '';
+    get('energyWeightTrend').textContent = '';
+    get('energyTdee').textContent = '';
     if (!summary) return;
-    for (const [label,value] of [['Średnie spożycie',summary.averageEaten],['Średnie spalanie',summary.averageBurned],['Średni bilans dzienny',summary.averageBalance],['Bilans okresu',summary.totalBalance],['Średnie spoczynkowe',summary.averageResting],['Średnie aktywne',summary.averageActive]]) {
+    if (model) {
+      const c = model.confirmed, r = model.coverage;
+      get('energyConfirmed').textContent = 'Potwierdzone dni ze spalaniem: ' + r.confirmedPairs + '/' + r.periodDays +
+        '. Średnie spożycie: ' + format(c.averageEaten) + ' · spalanie: ' + format(c.averageBurned) + ' · bilans: ' + format(c.averageBalance) + ' · suma: ' + format(c.totalBalance) +
+        '. Dni z wpisami, niepotwierdzone: ' + r.unconfirmedCount + '; bez wpisów: ' + r.missingIntake + '; bez spalania: ' + r.missingBurn + '.';
+      if (model.weight) {
+        const w=model.weight;
+        const kg=value=>value===null?'—':(value>0?'+':'')+value.toLocaleString('pl-PL',{maximumFractionDigits:2})+' kg';
+        let message='Trend masy (EMA): '+kg(w.delta)+' · '+w.count+' pomiarów, '+w.span+' dni.';
+        if (w.delta===null) message+=' Za mało pomiarów do oceny kierunku (min. 3 w ciągu co najmniej 7 dni).';
+        else {
+          message+=' Tempo trendu: '+kg(w.weeklyRate)+'/tydz.';
+          if (w.remaining!==null) message+=' Różnica do celu: '+kg(w.remaining)+'.';
+          if(c.completeDays===r.periodDays && w.first.date===model.from && w.last.date===model.to && Math.abs(w.weeklyRate)>=0.1 && Math.abs(c.averageBalance)>=100)
+            message+=Math.sign(w.weeklyRate)===Math.sign(c.averageBalance)?' Kierunki trendu i zapisanego bilansu są zgodne.':' Kierunki różnią się; sprawdź zapisy i uwzględnij wahania masy.';
+          else message+=' Brak podstaw do jednoznacznego porównania trendu z bilansem.';
+          message+=' Trend nie jest pomiarem tkanki tłuszczowej.';
+        }
+        get('energyWeightTrend').textContent=message;
+      }
+      if (model.tdee) {
+        const t=model.tdee;
+        const reasons={period:'potrzebny pełny okres 28 dni',intake:'potrzebne wszystkie 28 potwierdzonych dni',weights:'potrzebne min. 8 rozłożonych w czasie ważeń',unstable:'zbyt duże wahania lub tempo zmian masy',uncertain:'zbyt duża niepewność oszacowania'};
+        get('energyTdee').textContent=t.value===null?'Szacowane TDEE: brak wyniku — '+(reasons[t.reason]??'za mało danych')+'.':
+          'Orientacyjne TDEE z ostatnich 28 zakończonych dni: '+format(t.value)+' (zakres wrażliwości '+format(t.low)+' – '+format(t.high)+'). To przybliżenie, nie pomiar ani przedział ufności. Nie zmieniono celu.';
+      }
+      if (model.previousWeek) {
+        const p = model.previousWeek.confirmed;
+        get('energyPreviousWeek').textContent = 'Poprzedni pełny tydzień: ' + format(p.totalBalance) + ' (' + p.completeDays + '/7 dni). ' +
+          (p.completeDays === 7 && c.completeDays === 7 ? 'Różnica sum: ' + format(c.totalBalance-p.totalBalance) : 'Porównanie pełnych sum niedostępne — niepełne dane.');
+      }
+    }
+    for (const [label,value] of [['Średnie spożycie',summary.averageEaten],['Średnie spalanie',summary.averageBurned],['Średni bilans zapisanych dni',summary.averageBalance],['Bilans zapisanych dni',summary.totalBalance],['Średnie spoczynkowe',summary.averageResting],['Średnie aktywne',summary.averageActive]]) {
       const card = document.createElement('div'); card.className = 'np-kpi';
       const title = document.createElement('span'); title.textContent = label;
       const number = document.createElement('strong'); number.textContent = format(value);
@@ -98,7 +134,7 @@
       const item = document.createElement('div'); item.className = 'compact-item';
       const info = document.createElement('div');
       const title = document.createElement('strong'); title.textContent = row.date + ' · ' + format(row.burned);
-      const detail = document.createElement('small'); detail.textContent = 'Spoczynkowe: ' + format(row.restingKcal) + ' · Aktywne: ' + format(row.activeKcal) + ' · Bilans: ' + format(row.balance);
+      const detail = document.createElement('small'); detail.textContent = 'Spoczynkowe: ' + format(row.restingKcal) + ' · Aktywne: ' + format(row.activeKcal) + ' · Bilans: ' + format(row.balance) + (model ? (model.days.find(d=>d.date===row.date)?.confirmed ? ' · potwierdzony dzień' : ' · dzień niepotwierdzony') : '');
       info.append(title,detail);
       const button = document.createElement('button'); button.type = 'button'; button.dataset.energyDate = row.date; button.textContent = 'Edytuj';
       item.append(info,button); days.append(item);
