@@ -28144,5 +28144,11685 @@ export const RECIPE_DRAFTS = [
       "review": "pending",
       "nutrition": "Existing local reference food catalog; estimated"
     }
+  },
+  {
+    "id": "dinner-b02-1-1-1",
+    "name": "Kanapki żytnie z twarogiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-1-2",
+    "name": "Kanapki żytnie z twarogiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-1-3",
+    "name": "Kanapki żytnie z twarogiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Rozgnieć twaróg.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-1-4",
+    "name": "Kanapki żytnie z twarogiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Rozgnieć twaróg.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-1-5",
+    "name": "Kanapki żytnie z twarogiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Rozgnieć twaróg.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-2-1",
+    "name": "Kanapki żytnie z serkiem wiejskim i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-2-2",
+    "name": "Kanapki żytnie z serkiem wiejskim i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-2-3",
+    "name": "Kanapki żytnie z serkiem wiejskim i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 286,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz nadmiar płynu z serka.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-2-4",
+    "name": "Kanapki żytnie z serkiem wiejskim i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-2-5",
+    "name": "Kanapki żytnie z serkiem wiejskim i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz nadmiar płynu z serka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-3-1",
+    "name": "Kanapki żytnie z tuńczykiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-3-2",
+    "name": "Kanapki żytnie z tuńczykiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-3-3",
+    "name": "Kanapki żytnie z tuńczykiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz tuńczyka.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-3-4",
+    "name": "Kanapki żytnie z tuńczykiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz tuńczyka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-3-5",
+    "name": "Kanapki żytnie z tuńczykiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz tuńczyka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-4-1",
+    "name": "Kanapki żytnie z jajkiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-4-2",
+    "name": "Kanapki żytnie z jajkiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-4-3",
+    "name": "Kanapki żytnie z jajkiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-4-4",
+    "name": "Kanapki żytnie z jajkiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-4-5",
+    "name": "Kanapki żytnie z jajkiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-5-1",
+    "name": "Kanapki żytnie z ciecierzycą i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-5-2",
+    "name": "Kanapki żytnie z ciecierzycą i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-5-3",
+    "name": "Kanapki żytnie z ciecierzycą i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-5-4",
+    "name": "Kanapki żytnie z ciecierzycą i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-5-5",
+    "name": "Kanapki żytnie z ciecierzycą i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-6-1",
+    "name": "Kanapki żytnie z tofu i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-6-2",
+    "name": "Kanapki żytnie z tofu i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-6-3",
+    "name": "Kanapki żytnie z tofu i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-6-4",
+    "name": "Kanapki żytnie z tofu i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-6-5",
+    "name": "Kanapki żytnie z tofu i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-7-1",
+    "name": "Kanapki żytnie z mozzarellą i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-7-2",
+    "name": "Kanapki żytnie z mozzarellą i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-7-3",
+    "name": "Kanapki żytnie z mozzarellą i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 238,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój mozzarellę.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-7-4",
+    "name": "Kanapki żytnie z mozzarellą i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój mozzarellę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-7-5",
+    "name": "Kanapki żytnie z mozzarellą i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój mozzarellę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-8-1",
+    "name": "Kanapki żytnie z kurczakiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-8-2",
+    "name": "Kanapki żytnie z kurczakiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-8-3",
+    "name": "Kanapki żytnie z kurczakiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój ugotowanego kurczaka.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-8-4",
+    "name": "Kanapki żytnie z kurczakiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój ugotowanego kurczaka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-1-8-5",
+    "name": "Kanapki żytnie z kurczakiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj kromki pieczywa.",
+      "Pokrój ugotowanego kurczaka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-1-1",
+    "name": "Sałatka ziemniaczana z twarogiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-1-2",
+    "name": "Sałatka ziemniaczana z twarogiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-1-3",
+    "name": "Sałatka ziemniaczana z twarogiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Rozgnieć twaróg.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-1-4",
+    "name": "Sałatka ziemniaczana z twarogiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Rozgnieć twaróg.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-1-5",
+    "name": "Sałatka ziemniaczana z twarogiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Rozgnieć twaróg.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-2-1",
+    "name": "Sałatka ziemniaczana z serkiem wiejskim i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 393,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-2-2",
+    "name": "Sałatka ziemniaczana z serkiem wiejskim i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 393,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-2-3",
+    "name": "Sałatka ziemniaczana z serkiem wiejskim i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 383,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz nadmiar płynu z serka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-2-4",
+    "name": "Sałatka ziemniaczana z serkiem wiejskim i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 393,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-2-5",
+    "name": "Sałatka ziemniaczana z serkiem wiejskim i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 393,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz nadmiar płynu z serka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-3-1",
+    "name": "Sałatka ziemniaczana z tuńczykiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-3-2",
+    "name": "Sałatka ziemniaczana z tuńczykiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-3-3",
+    "name": "Sałatka ziemniaczana z tuńczykiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz tuńczyka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-3-4",
+    "name": "Sałatka ziemniaczana z tuńczykiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz tuńczyka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-3-5",
+    "name": "Sałatka ziemniaczana z tuńczykiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz tuńczyka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-4-1",
+    "name": "Sałatka ziemniaczana z jajkiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-4-2",
+    "name": "Sałatka ziemniaczana z jajkiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-4-3",
+    "name": "Sałatka ziemniaczana z jajkiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-4-4",
+    "name": "Sałatka ziemniaczana z jajkiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-4-5",
+    "name": "Sałatka ziemniaczana z jajkiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-5-1",
+    "name": "Sałatka ziemniaczana z ciecierzycą i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-5-2",
+    "name": "Sałatka ziemniaczana z ciecierzycą i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-5-3",
+    "name": "Sałatka ziemniaczana z ciecierzycą i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-5-4",
+    "name": "Sałatka ziemniaczana z ciecierzycą i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-5-5",
+    "name": "Sałatka ziemniaczana z ciecierzycą i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-6-1",
+    "name": "Sałatka ziemniaczana z tofu i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-6-2",
+    "name": "Sałatka ziemniaczana z tofu i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-6-3",
+    "name": "Sałatka ziemniaczana z tofu i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-6-4",
+    "name": "Sałatka ziemniaczana z tofu i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-6-5",
+    "name": "Sałatka ziemniaczana z tofu i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-7-1",
+    "name": "Sałatka ziemniaczana z mozzarellą i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-7-2",
+    "name": "Sałatka ziemniaczana z mozzarellą i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-7-3",
+    "name": "Sałatka ziemniaczana z mozzarellą i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 335,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój mozzarellę.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-7-4",
+    "name": "Sałatka ziemniaczana z mozzarellą i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój mozzarellę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-7-5",
+    "name": "Sałatka ziemniaczana z mozzarellą i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój mozzarellę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-8-1",
+    "name": "Sałatka ziemniaczana z kurczakiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-8-2",
+    "name": "Sałatka ziemniaczana z kurczakiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-8-3",
+    "name": "Sałatka ziemniaczana z kurczakiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój ugotowanego kurczaka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-8-4",
+    "name": "Sałatka ziemniaczana z kurczakiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój ugotowanego kurczaka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-2-8-5",
+    "name": "Sałatka ziemniaczana z kurczakiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój ugotowane ziemniaki.",
+      "Pokrój ugotowanego kurczaka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-1-1",
+    "name": "Sałatka gryczana z twarogiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-1-2",
+    "name": "Sałatka gryczana z twarogiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-1-3",
+    "name": "Sałatka gryczana z twarogiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 335,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Rozgnieć twaróg.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-1-4",
+    "name": "Sałatka gryczana z twarogiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Rozgnieć twaróg.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-1-5",
+    "name": "Sałatka gryczana z twarogiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Rozgnieć twaróg.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-2-1",
+    "name": "Sałatka gryczana z serkiem wiejskim i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-2-2",
+    "name": "Sałatka gryczana z serkiem wiejskim i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-2-3",
+    "name": "Sałatka gryczana z serkiem wiejskim i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 354,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-2-4",
+    "name": "Sałatka gryczana z serkiem wiejskim i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-2-5",
+    "name": "Sałatka gryczana z serkiem wiejskim i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-3-1",
+    "name": "Sałatka gryczana z tuńczykiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-3-2",
+    "name": "Sałatka gryczana z tuńczykiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-3-3",
+    "name": "Sałatka gryczana z tuńczykiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 335,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz tuńczyka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-3-4",
+    "name": "Sałatka gryczana z tuńczykiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz tuńczyka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-3-5",
+    "name": "Sałatka gryczana z tuńczykiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz tuńczyka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-4-1",
+    "name": "Sałatka gryczana z jajkiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-4-2",
+    "name": "Sałatka gryczana z jajkiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-4-3",
+    "name": "Sałatka gryczana z jajkiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 335,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-4-4",
+    "name": "Sałatka gryczana z jajkiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-4-5",
+    "name": "Sałatka gryczana z jajkiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-5-1",
+    "name": "Sałatka gryczana z ciecierzycą i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-5-2",
+    "name": "Sałatka gryczana z ciecierzycą i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-5-3",
+    "name": "Sałatka gryczana z ciecierzycą i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 335,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-5-4",
+    "name": "Sałatka gryczana z ciecierzycą i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-5-5",
+    "name": "Sałatka gryczana z ciecierzycą i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-6-1",
+    "name": "Sałatka gryczana z tofu i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-6-2",
+    "name": "Sałatka gryczana z tofu i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-6-3",
+    "name": "Sałatka gryczana z tofu i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 335,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-6-4",
+    "name": "Sałatka gryczana z tofu i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-6-5",
+    "name": "Sałatka gryczana z tofu i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-7-1",
+    "name": "Sałatka gryczana z mozzarellą i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 315,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-7-2",
+    "name": "Sałatka gryczana z mozzarellą i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 315,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-7-3",
+    "name": "Sałatka gryczana z mozzarellą i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 306,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój mozzarellę.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-7-4",
+    "name": "Sałatka gryczana z mozzarellą i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 315,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój mozzarellę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-7-5",
+    "name": "Sałatka gryczana z mozzarellą i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 315,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój mozzarellę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-8-1",
+    "name": "Sałatka gryczana z kurczakiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-8-2",
+    "name": "Sałatka gryczana z kurczakiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-8-3",
+    "name": "Sałatka gryczana z kurczakiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 335,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój ugotowanego kurczaka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-8-4",
+    "name": "Sałatka gryczana z kurczakiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój ugotowanego kurczaka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-3-8-5",
+    "name": "Sałatka gryczana z kurczakiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 150
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ostudź ugotowaną kaszę.",
+      "Pokrój ugotowanego kurczaka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-1-1",
+    "name": "Bułka na kolację z twarogiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-1-2",
+    "name": "Bułka na kolację z twarogiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-1-3",
+    "name": "Bułka na kolację z twarogiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Rozgnieć twaróg.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-1-4",
+    "name": "Bułka na kolację z twarogiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Rozgnieć twaróg.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-1-5",
+    "name": "Bułka na kolację z twarogiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Rozgnieć twaróg.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-2-1",
+    "name": "Bułka na kolację z serkiem wiejskim i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-2-2",
+    "name": "Bułka na kolację z serkiem wiejskim i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-2-3",
+    "name": "Bułka na kolację z serkiem wiejskim i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 286,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-2-4",
+    "name": "Bułka na kolację z serkiem wiejskim i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-2-5",
+    "name": "Bułka na kolację z serkiem wiejskim i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-3-1",
+    "name": "Bułka na kolację z tuńczykiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-3-2",
+    "name": "Bułka na kolację z tuńczykiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-3-3",
+    "name": "Bułka na kolację z tuńczykiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz tuńczyka.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-3-4",
+    "name": "Bułka na kolację z tuńczykiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz tuńczyka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-3-5",
+    "name": "Bułka na kolację z tuńczykiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz tuńczyka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-4-1",
+    "name": "Bułka na kolację z jajkiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-4-2",
+    "name": "Bułka na kolację z jajkiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-4-3",
+    "name": "Bułka na kolację z jajkiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-4-4",
+    "name": "Bułka na kolację z jajkiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-4-5",
+    "name": "Bułka na kolację z jajkiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-5-1",
+    "name": "Bułka na kolację z ciecierzycą i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-5-2",
+    "name": "Bułka na kolację z ciecierzycą i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-5-3",
+    "name": "Bułka na kolację z ciecierzycą i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-5-4",
+    "name": "Bułka na kolację z ciecierzycą i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-5-5",
+    "name": "Bułka na kolację z ciecierzycą i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-6-1",
+    "name": "Bułka na kolację z tofu i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-6-2",
+    "name": "Bułka na kolację z tofu i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-6-3",
+    "name": "Bułka na kolację z tofu i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-6-4",
+    "name": "Bułka na kolację z tofu i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-6-5",
+    "name": "Bułka na kolację z tofu i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-7-1",
+    "name": "Bułka na kolację z mozzarellą i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-7-2",
+    "name": "Bułka na kolację z mozzarellą i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-7-3",
+    "name": "Bułka na kolację z mozzarellą i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 238,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój mozzarellę.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-7-4",
+    "name": "Bułka na kolację z mozzarellą i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój mozzarellę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-7-5",
+    "name": "Bułka na kolację z mozzarellą i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój mozzarellę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-8-1",
+    "name": "Bułka na kolację z kurczakiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-8-2",
+    "name": "Bułka na kolację z kurczakiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-8-3",
+    "name": "Bułka na kolację z kurczakiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój ugotowanego kurczaka.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-8-4",
+    "name": "Bułka na kolację z kurczakiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój ugotowanego kurczaka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-4-8-5",
+    "name": "Bułka na kolację z kurczakiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:roll-wheat",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przekrój bułkę.",
+      "Pokrój ugotowanego kurczaka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie i skrop oliwą."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-1-1",
+    "name": "Sałatka makaronowa z twarogiem i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-1-2",
+    "name": "Sałatka makaronowa z twarogiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-1-3",
+    "name": "Sałatka makaronowa z twarogiem i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 318,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Rozgnieć twaróg.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-1-4",
+    "name": "Sałatka makaronowa z twarogiem i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Rozgnieć twaróg.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-1-5",
+    "name": "Sałatka makaronowa z twarogiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Rozgnieć twaróg.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-2-1",
+    "name": "Sałatka makaronowa z serkiem wiejskim i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-2-2",
+    "name": "Sałatka makaronowa z serkiem wiejskim i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-2-3",
+    "name": "Sałatka makaronowa z serkiem wiejskim i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 337,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz nadmiar płynu z serka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-2-4",
+    "name": "Sałatka makaronowa z serkiem wiejskim i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-2-5",
+    "name": "Sałatka makaronowa z serkiem wiejskim i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz nadmiar płynu z serka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-3-1",
+    "name": "Sałatka makaronowa z tuńczykiem i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-3-2",
+    "name": "Sałatka makaronowa z tuńczykiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-3-3",
+    "name": "Sałatka makaronowa z tuńczykiem i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 318,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz tuńczyka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-3-4",
+    "name": "Sałatka makaronowa z tuńczykiem i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz tuńczyka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-3-5",
+    "name": "Sałatka makaronowa z tuńczykiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz tuńczyka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-4-1",
+    "name": "Sałatka makaronowa z jajkiem i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-4-2",
+    "name": "Sałatka makaronowa z jajkiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-4-3",
+    "name": "Sałatka makaronowa z jajkiem i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 318,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-4-4",
+    "name": "Sałatka makaronowa z jajkiem i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-4-5",
+    "name": "Sałatka makaronowa z jajkiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-5-1",
+    "name": "Sałatka makaronowa z ciecierzycą i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-5-2",
+    "name": "Sałatka makaronowa z ciecierzycą i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-5-3",
+    "name": "Sałatka makaronowa z ciecierzycą i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 318,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-5-4",
+    "name": "Sałatka makaronowa z ciecierzycą i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-5-5",
+    "name": "Sałatka makaronowa z ciecierzycą i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-6-1",
+    "name": "Sałatka makaronowa z tofu i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-6-2",
+    "name": "Sałatka makaronowa z tofu i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-6-3",
+    "name": "Sałatka makaronowa z tofu i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 318,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-6-4",
+    "name": "Sałatka makaronowa z tofu i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-6-5",
+    "name": "Sałatka makaronowa z tofu i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-7-1",
+    "name": "Sałatka makaronowa z mozzarellą i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 298,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-7-2",
+    "name": "Sałatka makaronowa z mozzarellą i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 298,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-7-3",
+    "name": "Sałatka makaronowa z mozzarellą i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 288,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój mozzarellę.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-7-4",
+    "name": "Sałatka makaronowa z mozzarellą i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 298,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój mozzarellę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-7-5",
+    "name": "Sałatka makaronowa z mozzarellą i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 298,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój mozzarellę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-8-1",
+    "name": "Sałatka makaronowa z kurczakiem i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-8-2",
+    "name": "Sałatka makaronowa z kurczakiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-8-3",
+    "name": "Sałatka makaronowa z kurczakiem i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 318,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój ugotowanego kurczaka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-8-4",
+    "name": "Sałatka makaronowa z kurczakiem i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój ugotowanego kurczaka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-5-8-5",
+    "name": "Sałatka makaronowa z kurczakiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 327,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 55
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Pokrój ugotowanego kurczaka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-1-1",
+    "name": "Miska warzywna z ryżem z twarogiem i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-1-2",
+    "name": "Miska warzywna z ryżem z twarogiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-1-3",
+    "name": "Miska warzywna z ryżem z twarogiem i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 338,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Rozgnieć twaróg.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-1-4",
+    "name": "Miska warzywna z ryżem z twarogiem i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Rozgnieć twaróg.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-1-5",
+    "name": "Miska warzywna z ryżem z twarogiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Rozgnieć twaróg.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-2-1",
+    "name": "Miska warzywna z ryżem z serkiem wiejskim i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 367,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-2-2",
+    "name": "Miska warzywna z ryżem z serkiem wiejskim i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 367,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-2-3",
+    "name": "Miska warzywna z ryżem z serkiem wiejskim i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 357,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz nadmiar płynu z serka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-2-4",
+    "name": "Miska warzywna z ryżem z serkiem wiejskim i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 367,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-2-5",
+    "name": "Miska warzywna z ryżem z serkiem wiejskim i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 367,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz nadmiar płynu z serka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-3-1",
+    "name": "Miska warzywna z ryżem z tuńczykiem i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-3-2",
+    "name": "Miska warzywna z ryżem z tuńczykiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-3-3",
+    "name": "Miska warzywna z ryżem z tuńczykiem i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 338,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz tuńczyka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-3-4",
+    "name": "Miska warzywna z ryżem z tuńczykiem i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz tuńczyka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-3-5",
+    "name": "Miska warzywna z ryżem z tuńczykiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz tuńczyka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-4-1",
+    "name": "Miska warzywna z ryżem z jajkiem i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-4-2",
+    "name": "Miska warzywna z ryżem z jajkiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-4-3",
+    "name": "Miska warzywna z ryżem z jajkiem i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 338,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-4-4",
+    "name": "Miska warzywna z ryżem z jajkiem i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-4-5",
+    "name": "Miska warzywna z ryżem z jajkiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-5-1",
+    "name": "Miska warzywna z ryżem z ciecierzycą i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-5-2",
+    "name": "Miska warzywna z ryżem z ciecierzycą i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-5-3",
+    "name": "Miska warzywna z ryżem z ciecierzycą i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 338,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-5-4",
+    "name": "Miska warzywna z ryżem z ciecierzycą i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-5-5",
+    "name": "Miska warzywna z ryżem z ciecierzycą i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-6-1",
+    "name": "Miska warzywna z ryżem z tofu i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-6-2",
+    "name": "Miska warzywna z ryżem z tofu i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-6-3",
+    "name": "Miska warzywna z ryżem z tofu i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 338,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-6-4",
+    "name": "Miska warzywna z ryżem z tofu i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-6-5",
+    "name": "Miska warzywna z ryżem z tofu i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-7-1",
+    "name": "Miska warzywna z ryżem z mozzarellą i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 318,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-7-2",
+    "name": "Miska warzywna z ryżem z mozzarellą i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 318,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-7-3",
+    "name": "Miska warzywna z ryżem z mozzarellą i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 309,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój mozzarellę.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-7-4",
+    "name": "Miska warzywna z ryżem z mozzarellą i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 318,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój mozzarellę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-7-5",
+    "name": "Miska warzywna z ryżem z mozzarellą i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 318,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój mozzarellę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-8-1",
+    "name": "Miska warzywna z ryżem z kurczakiem i pomidorem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-8-2",
+    "name": "Miska warzywna z ryżem z kurczakiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-8-3",
+    "name": "Miska warzywna z ryżem z kurczakiem i marchewką",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 338,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój ugotowanego kurczaka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-8-4",
+    "name": "Miska warzywna z ryżem z kurczakiem i brokułem",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój ugotowanego kurczaka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-6-8-5",
+    "name": "Miska warzywna z ryżem z kurczakiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 347,
+    "ingredients": [
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 50
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
+      "Pokrój ugotowanego kurczaka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-1-1",
+    "name": "Zapiekane grzanki z twarogiem i pomidorem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-1-2",
+    "name": "Zapiekane grzanki z twarogiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-1-3",
+    "name": "Zapiekane grzanki z twarogiem i marchewką",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Rozgnieć twaróg.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-1-4",
+    "name": "Zapiekane grzanki z twarogiem i brokułem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Rozgnieć twaróg.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-1-5",
+    "name": "Zapiekane grzanki z twarogiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Rozgnieć twaróg.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-2-1",
+    "name": "Zapiekane grzanki z serkiem wiejskim i pomidorem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-2-2",
+    "name": "Zapiekane grzanki z serkiem wiejskim i ogórkiem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-2-3",
+    "name": "Zapiekane grzanki z serkiem wiejskim i marchewką",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 286,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz nadmiar płynu z serka.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-2-4",
+    "name": "Zapiekane grzanki z serkiem wiejskim i brokułem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-2-5",
+    "name": "Zapiekane grzanki z serkiem wiejskim i pieczarkami",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 296,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz nadmiar płynu z serka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-3-1",
+    "name": "Zapiekane grzanki z tuńczykiem i pomidorem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-3-2",
+    "name": "Zapiekane grzanki z tuńczykiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-3-3",
+    "name": "Zapiekane grzanki z tuńczykiem i marchewką",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz tuńczyka.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-3-4",
+    "name": "Zapiekane grzanki z tuńczykiem i brokułem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz tuńczyka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-3-5",
+    "name": "Zapiekane grzanki z tuńczykiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz tuńczyka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-4-1",
+    "name": "Zapiekane grzanki z jajkiem i pomidorem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-4-2",
+    "name": "Zapiekane grzanki z jajkiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-4-3",
+    "name": "Zapiekane grzanki z jajkiem i marchewką",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-4-4",
+    "name": "Zapiekane grzanki z jajkiem i brokułem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-4-5",
+    "name": "Zapiekane grzanki z jajkiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:egg",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Ugotuj jajka na twardo, obierz i pokrój.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-5-1",
+    "name": "Zapiekane grzanki z ciecierzycą i pomidorem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-5-2",
+    "name": "Zapiekane grzanki z ciecierzycą i ogórkiem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-5-3",
+    "name": "Zapiekane grzanki z ciecierzycą i marchewką",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-5-4",
+    "name": "Zapiekane grzanki z ciecierzycą i brokułem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-5-5",
+    "name": "Zapiekane grzanki z ciecierzycą i pieczarkami",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:chickpeas",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Odsącz ugotowaną ciecierzycę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-6-1",
+    "name": "Zapiekane grzanki z tofu i pomidorem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-6-2",
+    "name": "Zapiekane grzanki z tofu i ogórkiem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-6-3",
+    "name": "Zapiekane grzanki z tofu i marchewką",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-6-4",
+    "name": "Zapiekane grzanki z tofu i brokułem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-6-5",
+    "name": "Zapiekane grzanki z tofu i pieczarkami",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:tofu",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-7-1",
+    "name": "Zapiekane grzanki z mozzarellą i pomidorem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-7-2",
+    "name": "Zapiekane grzanki z mozzarellą i ogórkiem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój mozzarellę.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-7-3",
+    "name": "Zapiekane grzanki z mozzarellą i marchewką",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 238,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój mozzarellę.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-7-4",
+    "name": "Zapiekane grzanki z mozzarellą i brokułem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój mozzarellę.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-7-5",
+    "name": "Zapiekane grzanki z mozzarellą i pieczarkami",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 247,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:mozzarella",
+        "grams": 70
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój mozzarellę.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-8-1",
+    "name": "Zapiekane grzanki z kurczakiem i pomidorem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój pomidora.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-8-2",
+    "name": "Zapiekane grzanki z kurczakiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój ugotowanego kurczaka.",
+      "Umyj i pokrój ogórka.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-8-3",
+    "name": "Zapiekane grzanki z kurczakiem i marchewką",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 267,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój ugotowanego kurczaka.",
+      "Obierz i zetrzyj marchew.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-8-4",
+    "name": "Zapiekane grzanki z kurczakiem i brokułem",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój ugotowanego kurczaka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-7-8-5",
+    "name": "Zapiekane grzanki z kurczakiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 276,
+    "ingredients": [
+      {
+        "productId": "base:bread-rye",
+        "grams": 80
+      },
+      {
+        "productId": "base:chicken-cooked",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Przygotuj pieczywo do zapiekania.",
+      "Pokrój ugotowanego kurczaka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-1-1",
+    "name": "Ciepła kolacja z kaszą z twarogiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 354,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-1-2",
+    "name": "Ciepła kolacja z kaszą z twarogiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 354,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Rozgnieć twaróg.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-1-3",
+    "name": "Ciepła kolacja z kaszą z twarogiem i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 344,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Rozgnieć twaróg.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-1-4",
+    "name": "Ciepła kolacja z kaszą z twarogiem i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 354,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Rozgnieć twaróg.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-1-5",
+    "name": "Ciepła kolacja z kaszą z twarogiem i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 354,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:quark-lean",
+        "grams": 100
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Rozgnieć twaróg.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-2-1",
+    "name": "Ciepła kolacja z kaszą z serkiem wiejskim i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-2-2",
+    "name": "Ciepła kolacja z kaszą z serkiem wiejskim i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-2-3",
+    "name": "Ciepła kolacja z kaszą z serkiem wiejskim i marchewką",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 364,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:carrot",
+        "grams": 90
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Obierz i zetrzyj marchew.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-2-4",
+    "name": "Ciepła kolacja z kaszą z serkiem wiejskim i brokułem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "veg:broccoli-raw",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj brokuł do miękkości i odcedź.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-2-5",
+    "name": "Ciepła kolacja z kaszą z serkiem wiejskim i pieczarkami",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 373,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:cottage",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:mushrooms",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Odsącz nadmiar płynu z serka.",
+      "Pokrój pieczarki i podduś do miękkości.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-3-1",
+    "name": "Ciepła kolacja z kaszą z tuńczykiem i pomidorem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 354,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój pomidora.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
+  },
+  {
+    "id": "dinner-b02-8-3-2",
+    "name": "Ciepła kolacja z kaszą z tuńczykiem i ogórkiem",
+    "category": "dinner",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 354,
+    "ingredients": [
+      {
+        "productId": "base:buckwheat-cooked",
+        "grams": 160
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 100
+      },
+      {
+        "productId": "veg:cucumber",
+        "grams": 100
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Podgrzej ugotowaną kaszę.",
+      "Odsącz tuńczyka.",
+      "Umyj i pokrój ogórka.",
+      "Połącz przygotowane składniki i dodaj oliwę."
+    ],
+    "photo": null,
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "pending",
+      "nutrition": "Existing local reference food catalog; estimated"
+    }
   }
 ];
