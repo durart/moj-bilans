@@ -3009,10 +3009,10 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b01-7-1",
     "name": "Ryż na mleku z jabłkiem",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 404,
+    "yieldGrams": 445,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -3020,7 +3020,7 @@ export const RECIPE_DRAFTS = [
       },
       {
         "productId": "base:milk-20",
-        "grams": 250
+        "grams": 300
       },
       {
         "productId": "fruit:apple",
@@ -3028,7 +3028,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Gotuj ryż w mleku na małym ogniu, często mieszając, aż zmięknie. Dodaj umyte i rozdrobnione owoce."
+      "Opłucz ryż. Zagotuj mleko w garnku z grubym dnem, wsyp ryż i gotuj na małym ogniu 25–35 minut, często mieszając, aż zmięknie.",
+      "Jeśli płyn odparuje przed ugotowaniem ryżu, dolej odrobinę wody. Umyj owoce, usuń niejadalne części i dodaj do gotowego ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -3042,10 +3043,10 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b01-7-2",
     "name": "Ryż na mleku z gruszką",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 404,
+    "yieldGrams": 445,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -3053,7 +3054,7 @@ export const RECIPE_DRAFTS = [
       },
       {
         "productId": "base:milk-20",
-        "grams": 250
+        "grams": 300
       },
       {
         "productId": "fruit:pear",
@@ -3061,7 +3062,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Gotuj ryż w mleku na małym ogniu, często mieszając, aż zmięknie. Dodaj umyte i rozdrobnione owoce."
+      "Opłucz ryż. Zagotuj mleko w garnku z grubym dnem, wsyp ryż i gotuj na małym ogniu 25–35 minut, często mieszając, aż zmięknie.",
+      "Jeśli płyn odparuje przed ugotowaniem ryżu, dolej odrobinę wody. Umyj owoce, usuń niejadalne części i dodaj do gotowego ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -3075,10 +3077,10 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b01-7-3",
     "name": "Ryż na mleku z bananem",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 385,
+    "yieldGrams": 425,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -3086,7 +3088,7 @@ export const RECIPE_DRAFTS = [
       },
       {
         "productId": "base:milk-20",
-        "grams": 250
+        "grams": 300
       },
       {
         "productId": "fruit:banana",
@@ -3094,7 +3096,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Gotuj ryż w mleku na małym ogniu, często mieszając, aż zmięknie. Dodaj umyte i rozdrobnione owoce."
+      "Opłucz ryż. Zagotuj mleko w garnku z grubym dnem, wsyp ryż i gotuj na małym ogniu 25–35 minut, często mieszając, aż zmięknie.",
+      "Jeśli płyn odparuje przed ugotowaniem ryżu, dolej odrobinę wody. Umyj owoce, usuń niejadalne części i dodaj do gotowego ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -3108,10 +3111,10 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b01-7-4",
     "name": "Ryż na mleku z borówkami",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 385,
+    "yieldGrams": 425,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -3119,7 +3122,7 @@ export const RECIPE_DRAFTS = [
       },
       {
         "productId": "base:milk-20",
-        "grams": 250
+        "grams": 300
       },
       {
         "productId": "fruit:blueberry",
@@ -3127,7 +3130,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Gotuj ryż w mleku na małym ogniu, często mieszając, aż zmięknie. Dodaj umyte i rozdrobnione owoce."
+      "Opłucz ryż. Zagotuj mleko w garnku z grubym dnem, wsyp ryż i gotuj na małym ogniu 25–35 minut, często mieszając, aż zmięknie.",
+      "Jeśli płyn odparuje przed ugotowaniem ryżu, dolej odrobinę wody. Umyj owoce, usuń niejadalne części i dodaj do gotowego ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -3141,10 +3145,10 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b01-7-5",
     "name": "Ryż na mleku z truskawkami",
     "category": "breakfast",
-    "minutes": 30,
+    "minutes": 40,
     "difficulty": "easy",
     "servings": 1,
-    "yieldGrams": 404,
+    "yieldGrams": 445,
     "ingredients": [
       {
         "productId": "base:rice-white-dry",
@@ -3152,7 +3156,7 @@ export const RECIPE_DRAFTS = [
       },
       {
         "productId": "base:milk-20",
-        "grams": 250
+        "grams": 300
       },
       {
         "productId": "fruit:strawberry",
@@ -3160,7 +3164,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Gotuj ryż w mleku na małym ogniu, często mieszając, aż zmięknie. Dodaj umyte i rozdrobnione owoce."
+      "Opłucz ryż. Zagotuj mleko w garnku z grubym dnem, wsyp ryż i gotuj na małym ogniu 25–35 minut, często mieszając, aż zmięknie.",
+      "Jeśli płyn odparuje przed ugotowaniem ryżu, dolej odrobinę wody. Umyj owoce, usuń niejadalne części i dodaj do gotowego ryżu."
     ],
     "photo": null,
     "provenance": {
@@ -9114,7 +9119,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:chickpeas",
@@ -9127,10 +9132,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:tomato",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -9195,7 +9196,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:chickpeas",
@@ -9208,10 +9209,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "polish-staple:mushrooms",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -9276,7 +9273,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:chickpeas",
@@ -9289,10 +9286,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:broccoli-raw",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -9357,7 +9350,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:chickpeas",
@@ -9370,10 +9363,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:carrot",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -9438,7 +9427,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:chickpeas",
@@ -9451,10 +9440,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "polish-staple:ham-chicken",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -9924,7 +9909,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:tofu",
@@ -9937,10 +9922,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:tomato",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -10005,7 +9986,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:tofu",
@@ -10018,10 +9999,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "polish-staple:mushrooms",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -10086,7 +10063,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:tofu",
@@ -10099,10 +10076,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:broccoli-raw",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -10167,7 +10140,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:tofu",
@@ -10180,10 +10153,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:carrot",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -10248,7 +10217,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:tofu",
@@ -10261,10 +10230,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "polish-staple:ham-chicken",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -11544,7 +11509,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:beans-white",
@@ -11557,10 +11522,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:tomato",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -11625,7 +11586,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:beans-white",
@@ -11638,10 +11599,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "polish-staple:mushrooms",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -11706,7 +11663,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:beans-white",
@@ -11719,10 +11676,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:broccoli-raw",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -11787,7 +11740,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:beans-white",
@@ -11800,10 +11753,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "veg:carrot",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -11868,7 +11817,7 @@ export const RECIPE_DRAFTS = [
     "ingredients": [
       {
         "productId": "base:bread-rye",
-        "grams": 80
+        "grams": 130
       },
       {
         "productId": "polish-staple:beans-white",
@@ -11881,10 +11830,6 @@ export const RECIPE_DRAFTS = [
       {
         "productId": "polish-staple:ham-chicken",
         "grams": 70
-      },
-      {
-        "productId": "base:bread-rye",
-        "grams": 50
       }
     ],
     "instructions": [
@@ -12334,7 +12279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12374,7 +12319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12414,7 +12359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12454,7 +12399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12494,7 +12439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12534,7 +12479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12574,7 +12519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12614,7 +12559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12654,7 +12599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12694,7 +12639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12734,7 +12679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12774,7 +12719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12814,7 +12759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12854,7 +12799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12894,7 +12839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12934,7 +12879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -12974,7 +12919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13014,7 +12959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13054,7 +12999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13094,7 +13039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13134,7 +13079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13174,7 +13119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13214,7 +13159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13254,7 +13199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13294,7 +13239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13334,7 +13279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13374,7 +13319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13414,7 +13359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13454,7 +13399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13494,7 +13439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13534,7 +13479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13574,7 +13519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13614,7 +13559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13654,7 +13599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13694,7 +13639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13734,7 +13679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13774,7 +13719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13814,7 +13759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13854,7 +13799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13894,7 +13839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13934,7 +13879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -13974,7 +13919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14014,7 +13959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14054,7 +13999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14094,7 +14039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14134,7 +14079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14174,7 +14119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14214,7 +14159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14254,7 +14199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14294,7 +14239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14334,7 +14279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14374,7 +14319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14414,7 +14359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14454,7 +14399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14494,7 +14439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14534,7 +14479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14574,7 +14519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14614,7 +14559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14654,7 +14599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14694,7 +14639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14734,7 +14679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14774,7 +14719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14814,7 +14759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14854,7 +14799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14894,7 +14839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14934,7 +14879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -14974,7 +14919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15014,7 +14959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15054,7 +14999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15094,7 +15039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15134,7 +15079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15174,7 +15119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15214,7 +15159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15254,7 +15199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15294,7 +15239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15334,7 +15279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15374,7 +15319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15414,7 +15359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15454,7 +15399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15494,7 +15439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15534,7 +15479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15574,7 +15519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15614,7 +15559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15654,7 +15599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15694,7 +15639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15734,7 +15679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15774,7 +15719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15814,7 +15759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15854,7 +15799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15894,7 +15839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15934,7 +15879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -15974,7 +15919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16014,7 +15959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16054,7 +15999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16094,7 +16039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16134,7 +16079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16174,7 +16119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16214,7 +16159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16254,7 +16199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16294,7 +16239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16334,7 +16279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16374,7 +16319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16414,7 +16359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16454,7 +16399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16494,7 +16439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16534,7 +16479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16574,7 +16519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16614,7 +16559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16654,7 +16599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16694,7 +16639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16734,7 +16679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16774,7 +16719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16814,7 +16759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16854,7 +16799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16894,7 +16839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16934,7 +16879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -16974,7 +16919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17014,7 +16959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17054,7 +16999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17094,7 +17039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17134,7 +17079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17174,7 +17119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17214,7 +17159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17254,7 +17199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17294,7 +17239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17334,7 +17279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17374,7 +17319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17414,7 +17359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17454,7 +17399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17494,7 +17439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17534,7 +17479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17574,7 +17519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17614,7 +17559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17654,7 +17599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17694,7 +17639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17734,7 +17679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17774,7 +17719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17814,7 +17759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17854,7 +17799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17894,7 +17839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17934,7 +17879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -17974,7 +17919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18014,7 +17959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18054,7 +17999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18094,7 +18039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18134,7 +18079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18174,7 +18119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18214,7 +18159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18254,7 +18199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18294,7 +18239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18334,7 +18279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18374,7 +18319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18414,7 +18359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18454,7 +18399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18494,7 +18439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18534,7 +18479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18574,7 +18519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18614,7 +18559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18654,7 +18599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18694,7 +18639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18734,7 +18679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18774,7 +18719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18814,7 +18759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18854,7 +18799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18894,7 +18839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18934,7 +18879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -18974,7 +18919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19014,7 +18959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19054,7 +18999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19094,7 +19039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19134,7 +19079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19174,7 +19119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19214,7 +19159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19254,7 +19199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19294,7 +19239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19334,7 +19279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19374,7 +19319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19414,7 +19359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19454,7 +19399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19494,7 +19439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19534,7 +19479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19574,7 +19519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19614,7 +19559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19654,7 +19599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19694,7 +19639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19734,7 +19679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19774,7 +19719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19814,7 +19759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19854,7 +19799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19894,7 +19839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19934,7 +19879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -19974,7 +19919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -20014,7 +19959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -20054,7 +19999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -20094,7 +20039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -20134,7 +20079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -20174,7 +20119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -20214,7 +20159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -20254,7 +20199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -20298,7 +20243,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20342,7 +20287,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20386,7 +20331,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20430,7 +20375,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20474,7 +20419,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20518,7 +20463,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20562,7 +20507,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20606,7 +20551,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20650,7 +20595,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20694,7 +20639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20738,7 +20683,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20782,7 +20727,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20826,7 +20771,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20870,7 +20815,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20914,7 +20859,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -20958,7 +20903,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21002,7 +20947,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21046,7 +20991,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21090,7 +21035,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21134,7 +21079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21178,7 +21123,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21222,7 +21167,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21266,7 +21211,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21310,7 +21255,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21354,7 +21299,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21398,7 +21343,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21442,7 +21387,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21486,7 +21431,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21530,7 +21475,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21574,7 +21519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21618,7 +21563,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21662,7 +21607,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21706,7 +21651,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21750,7 +21695,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21794,7 +21739,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21838,7 +21783,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21882,7 +21827,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21926,7 +21871,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -21970,7 +21915,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -22014,7 +21959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i gotuj w bulionie do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
@@ -22058,7 +22003,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22102,7 +22047,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22146,7 +22091,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22190,7 +22135,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22234,7 +22179,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22278,7 +22223,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22322,7 +22267,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22366,7 +22311,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22410,7 +22355,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22454,7 +22399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22498,7 +22443,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22542,7 +22487,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22586,7 +22531,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22630,7 +22575,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22674,7 +22619,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22718,7 +22663,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22762,7 +22707,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22806,7 +22751,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22850,7 +22795,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22894,7 +22839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22938,7 +22883,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -22982,7 +22927,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23026,7 +22971,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23070,7 +23015,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23114,7 +23059,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23158,7 +23103,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23202,7 +23147,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23246,7 +23191,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23290,7 +23235,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23334,7 +23279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23378,7 +23323,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23422,7 +23367,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23466,7 +23411,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23510,7 +23455,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23554,7 +23499,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23598,7 +23543,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23642,7 +23587,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23686,7 +23631,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23730,7 +23675,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23774,7 +23719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
@@ -23814,7 +23759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -23854,7 +23799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -23894,7 +23839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -23934,7 +23879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -23974,7 +23919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24014,7 +23959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24054,7 +23999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24094,7 +24039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24134,7 +24079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24174,7 +24119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24214,7 +24159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24254,7 +24199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24294,7 +24239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24334,7 +24279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24374,7 +24319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24414,7 +24359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24454,7 +24399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24494,7 +24439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24534,7 +24479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24574,7 +24519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24614,7 +24559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24654,7 +24599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24694,7 +24639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24734,7 +24679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24774,7 +24719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24814,7 +24759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24854,7 +24799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24894,7 +24839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24934,7 +24879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -24974,7 +24919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25014,7 +24959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25054,7 +24999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25094,7 +25039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25134,7 +25079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25174,7 +25119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25214,7 +25159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25254,7 +25199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25294,7 +25239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25334,7 +25279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25374,7 +25319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Ostudź przygotowane składniki, połącz z kaszą i olejem."
     ],
     "photo": null,
@@ -25414,7 +25359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25454,7 +25399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25494,7 +25439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25534,7 +25479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25574,7 +25519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25614,7 +25559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25654,7 +25599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25694,7 +25639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25734,7 +25679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25774,7 +25719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25814,7 +25759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25854,7 +25799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25894,7 +25839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25934,7 +25879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -25974,7 +25919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26014,7 +25959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26054,7 +25999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26094,7 +26039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26134,7 +26079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26174,7 +26119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26214,7 +26159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26254,7 +26199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26294,7 +26239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26334,7 +26279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26374,7 +26319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26414,7 +26359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26454,7 +26399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26494,7 +26439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26534,7 +26479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26574,7 +26519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26614,7 +26559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26654,7 +26599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26694,7 +26639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26734,7 +26679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26774,7 +26719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26814,7 +26759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26854,7 +26799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26894,7 +26839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26934,7 +26879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -26974,7 +26919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż jajka do pełnego ścięcia.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27014,7 +26959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27054,7 +26999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27094,7 +27039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27134,7 +27079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27174,7 +27119,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27214,7 +27159,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27254,7 +27199,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27294,7 +27239,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27334,7 +27279,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27374,7 +27319,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27414,7 +27359,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27454,7 +27399,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27494,7 +27439,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27534,7 +27479,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27574,7 +27519,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27614,7 +27559,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27654,7 +27599,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27694,7 +27639,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27734,7 +27679,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27774,7 +27719,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Osusz tofu, pokrój i zrumień.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27814,7 +27759,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27854,7 +27799,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27894,7 +27839,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27934,7 +27879,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -27974,7 +27919,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -28014,7 +27959,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -28054,7 +27999,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -28094,7 +28039,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
@@ -28134,7 +28079,7 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ziemniaki i piecz z częścią oleju w 200°C do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Użyj odmierzonego oleju do obróbki składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
