@@ -22,3 +22,16 @@ jobs:
           node-version: '22'
       - name: Require 1000 reviewed recipes and 1000 verified local photos
         run: npm run verify:recipe-book-release
+  corpus-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Audit pinned Polish corpus without importing external code
+        run: python release-tests/audit-recipe-source.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recipe-source-audit
+          path: recipe-source-audit/

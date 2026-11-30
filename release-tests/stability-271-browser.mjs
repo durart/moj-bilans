@@ -21,6 +21,9 @@ execFileSync('tar',['-xf',rollbackArchive,'-C',rollbackRoot]);
 const currentBaseline = await mkdtemp(join(tmpdir(), 'bilans-baseline-321-'));
 execFileSync('git',['archive','--output',join(currentBaseline,'baseline.tar'),'a58071ce47cdbe7d56993265aa529f265635573b']);
 execFileSync('tar',['-xf',join(currentBaseline,'baseline.tar'),'-C',currentBaseline]);
+const recipeBaseline = await mkdtemp(join(tmpdir(), 'bilans-baseline-330-'));
+execFileSync('git',['archive','--output',join(recipeBaseline,'baseline.tar'),'5174ebe8599cb0b8b36f31088552491f5cfee5b8']);
+execFileSync('tar',['-xf',join(recipeBaseline,'baseline.tar'),'-C',recipeBaseline]);
 const compatibleRollback = await mkdtemp(join(tmpdir(), 'bilans-rollback-compatible-321-'));
 buildRollback(compatibleRollback);
 let serving = baseline;
@@ -431,11 +434,19 @@ try {
   await check('Recipe Book filters, details, cancel, guarded logging and offline',async()=>{
     const c=await browser.newContext({serviceWorkers:'allow',viewport:{width:360,height:800},isMobile:true,hasTouch:true});
     const p=await c.newPage();p.on('pageerror',e=>errors.push(String(e)));
-    await p.addInitScript(f=>{if(!localStorage.getItem('moj-bilans-v1'))localStorage.setItem('moj-bilans-v1',JSON.stringify(f));},fixture);
+    const future=new Date(Date.parse(today)+86400000).toISOString().slice(0,10);
+    const original={...fixture,entries:[...fixture.entries,{...fixture.entries[0],id:'future-recipe-test',date:future}],dayConfirmations:[future]};
+    await p.addInitScript(f=>{if(!localStorage.getItem('moj-bilans-v1'))localStorage.setItem('moj-bilans-v1',JSON.stringify(f));},original);
     const raw=()=>p.evaluate(()=>JSON.parse(localStorage.getItem('moj-bilans-v1')));
     const writable=()=>p.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('gotowy do bezpiecznego zapisu'));
-    await p.goto(base);await p.evaluate(()=>navigator.serviceWorker.ready);await p.reload();await writable();
-    const before=await raw();assert.deepEqual(before,fixture);
+    const update=async()=>{await p.locator('.nav-item[data-page="settings"]').click();await p.locator('#np21CheckUpdate').click();
+      await p.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration())?.waiting);const nav=p.waitForNavigation();await p.locator('#np21ReloadUpdate').click();await nav;await writable();};
+    serving=recipeBaseline;await p.goto(base);await p.evaluate(()=>navigator.serviceWorker.ready);await p.reload();await writable();
+    assert.deepEqual(await raw(),original);
+    serving=root;await update();assert.ok((await p.locator('#appVersion').innerText()).includes(releaseVersion));assert.deepEqual(await raw(),original);
+    await p.locator('[data-page="journal"]').click();
+    p.once('dialog',d=>d.accept());await p.locator('#futureConfirmationRepair').click();
+    const before=await raw();assert.deepEqual(before.entries,original.entries);assert.deepEqual(before.dayConfirmations,[]);
     assert.equal(await p.locator('#nutritionAssistant').count(),0);
     await p.locator('[data-page="recipes"]').click();
     assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
@@ -443,7 +454,9 @@ try {
     await p.locator('#recipeBookTime').selectOption('10');
     await p.locator('#recipeBookDifficulty').selectOption('easy');
     const card=p.locator('#recipeBookList button').filter({has:p.getByText('Owsianka z bananem',{exact:true})});
-    await card.click();await p.locator('#recipeBookServings').selectOption('2');
+    await card.click();await p.waitForFunction(()=>{const img=document.querySelector('#recipeBookPhotoStatus img');return img?.complete&&img.naturalWidth>0;});
+    assert.match(await p.locator('#recipeBookPhotoStatus').innerText(),/Shisma.*CC-BY-4.0/);
+    await p.locator('#recipeBookServings').selectOption('2');
     const date=await p.locator('#recipeBookDate').innerText();assert.ok(date.includes(today));
     p.once('dialog',d=>d.dismiss());await p.locator('#recipeBookAdd').click();assert.deepEqual(await raw(),before);
     p.on('dialog',d=>d.accept());await p.locator('#recipeBookAdd').click();
@@ -452,10 +465,22 @@ try {
     const second=await c.newPage();second.on('dialog',d=>d.accept());await second.goto(base);
     await second.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('Inne okno'));
     await second.locator('[data-page="recipes"]').click();await second.locator('#recipeBookList button').first().click();await second.locator('#recipeBookAdd').click();assert.deepEqual(await raw(),after);await second.close();
+    await p.locator('[data-page="settings"]').click();
+    const snapshot={app:'MojBilans',version:7,...after};const missing={...snapshot};delete missing.dayConfirmations;
+    for(const invalid of [missing,{...snapshot,dayConfirmations:[future]}]){
+      await p.locator('#importData').setInputFiles({name:'invalid-v7.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(invalid))});
+      await p.waitForFunction(()=>document.querySelector('#importData').value==='');assert.deepEqual(await raw(),after);
+    }
     await c.setOffline(true);await p.goto(base+'?recipe-offline=1');await writable();await p.locator('[data-page="recipes"]').click();
-    await p.locator('#recipeBookList button').first().click();await p.locator('#recipeBookAdd').click();
+    await p.locator('#recipeBookList button').first().click();await p.waitForFunction(()=>{const img=document.querySelector('#recipeBookPhotoStatus img');return img?.complete&&img.naturalWidth>0;});
+    await p.locator('#recipeBookAdd').click();
     assert.equal((await raw()).entries.length,after.entries.length+1);
-    await c.close();
+    const final=await raw();await c.setOffline(false);serving=recipeBaseline;await update();
+    assert.match(await p.locator('#appVersion').innerText(),/3\.3\.0/);assert.deepEqual(await raw(),final);
+    await c.setOffline(true);await p.goto(base+'?book-rollback=1');await writable();
+    await p.locator('[data-water="250"]').first().click();assert.equal((await raw()).water.length,final.water.length+1);assert.deepEqual((await raw()).entries,final.entries);
+    console.log('PASS Recipe Book 3.3 exact upgrade/rollback, strict v7, scoped cached photo and offline write');
+    await c.close();serving=root;
   });
   assert.deepEqual(errors,[]);
   console.log(`STABILITY 2.7.1: ${passed} browser scenarios passed; no page errors.`);

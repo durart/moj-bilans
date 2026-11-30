@@ -10,3 +10,6 @@
 - `assets/recipes/banana-oats.webp`: Shisma, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Banana_oatmeal.jpg; resized and converted, illustrative. SHA-256 df95b009a27fcd081bf6aaa0461fccc4ae15e548cf70834b1360c712a319fc0e.
 - `assets/recipes/caprese.webp`: Popo le Chien, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Caprese_Salad.jpg; resized and converted, illustrative; derivative photo distributed under CC BY-SA 4.0. SHA-256 64a2bbcfbe6c5183de8255c231b8bf2897a64fcaf2d94a5f5ec1da44e5d61aef.
 - Third candidate not delivered; Wikimedia thumbnail request returned 400. No full media release.
+
+## Additional source intake
+Open Recipe Corpus (https://github.com/Rippy1911/open-recipe-corpus), pinned 86102603bac07d79b94bc35cba5b50346798cc09; manifest reports 3013 Polish records, 75 illustrated recipes. Data CC BY-SA 4.0 per LICENSE-DATA.md and ATTRIBUTION.md; each source credit, revision/history, changes and share-alike must remain. AI illustration CC0 separately, not photography. Read-only audit of raw data, no external code execution. Source entries are not yet imported into runtime; source counts are not delivered recipe counts.

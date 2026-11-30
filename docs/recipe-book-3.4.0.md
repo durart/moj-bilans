@@ -23,3 +23,5 @@ Dedicated `page-recipes` and six-item bottom nav. Three AND-combined filters wit
 
 ## Photo pilot acquisition
 Read-only GitHub Actions run 46499722246, job 142134094760 obtained two source files, resized to at most 640x480 and converted to WebP. Inspected both resulting images visually, checked Commons author/license; stored actual binaries and SHA-256 per record. These depict the main dishes, not the exact portion or every side ingredient. Third thumbnail rejected with HTTP 400. Photo acquisition job removed after pilot, permanent failing release gate retained. Images cache on demand in scoped cache, never shell-precache. Optional bulk pack remains pending. Fixed old navigation test to assert all six route IDs, not only count.
+
+Exact Recipe Book upgrade/rollback test now starts from production 3.3.0, verifies old future metadata preserved, explicit repair, catalog add, two v7 malformed imports, cached image offline and return to 3.3.0 with exact data. Source audit pins open-recipe-corpus revision and screens time/complexity/provenance; it intentionally does not auto-admit candidates or convert unknown measures.
