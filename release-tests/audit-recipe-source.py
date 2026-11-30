@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Read-only intake audit of a pinned external corpus. No external code execution."""
-import collections, json, pathlib, urllib.request, unicodedata
+import collections, json, pathlib, urllib.request, unicodedata, math
 REVISION="86102603bac07d79b94bc35cba5b50346798cc09"
 BASE="https://raw.githubusercontent.com/Rippy1911/open-recipe-corpus/"+REVISION+"/"
 def load(name, limit):
@@ -19,6 +19,7 @@ stats=collections.Counter()
 cats=collections.Counter()
 units=collections.Counter()
 candidates=[]
+metric_records=[]
 names=set()
 for row in records:
     text=by_id.get(row["id"])
@@ -50,7 +51,9 @@ for row in records:
         continue
     names.add(norm)
     has_metric=all(isinstance(i.get("qty"),(int,float)) and i["qty"]>0 and i.get("unit") in ("g","kg","ml","l") for i in ing)
-    if has_metric: stats["fully_metric"]+=1
+    if has_metric:
+        stats["fully_metric"]+=1
+        metric_records.append({"id": row["id"], "source_record": row, "polish_record": text, "review": "pending", "nutrition_review": "pending", "photo_review": "pending"})
     candidates.append({"id":row["id"],"name":name,"category_source":category,"minutes":prep+cook,
       "ingredient_count":len(ing),"step_count":len(steps),"metric_only":has_metric,
       "source":provenance["url"],"history":provenance["history_url"],"revision":provenance.get("revision"),
@@ -63,3 +66,14 @@ report={"revision":REVISION,"source":"https://github.com/Rippy1911/open-recipe-c
 (out/"candidate-index.json").write_text(json.dumps(candidates,ensure_ascii=False,indent=2))
 print("SOURCE_AUDIT "+json.dumps(report,ensure_ascii=False))
 print("SOURCE_SAMPLE "+json.dumps(candidates[:3],ensure_ascii=False))
+
+# Preserve original records and provenance; never promote automatically.
+if len(metric_records) != 44 or len({r["id"] for r in metric_records}) != 44:
+    raise ValueError("Pinned metric candidate count or uniqueness changed")
+for entry in metric_records:
+    for ingredient in entry["source_record"]["ingredients"]:
+        qty = ingredient["qty"]
+        if isinstance(qty, bool) or not math.isfinite(qty) or qty <= 0:
+            raise ValueError("Invalid metric quantity")
+(out/"metric-records.json").write_text(json.dumps(metric_records, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf-8")
+print("METRIC_EXPORT_VALIDATED " + str(len(metric_records)))
