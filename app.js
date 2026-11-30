@@ -42,6 +42,7 @@
     }
   } catch (error) {
     storageFault = 'Dane wymagają kontroli: ' + error.message + ' Zapis zablokowano. Możesz pobrać surową kopię ratunkową.';
+    state = globalThis.MojBilansDiaryState.initialize({}, DEFAULT_GOALS, todayKey, isNumber);
   }
   let currentMeal = 'breakfast';
   // Ephemeral accordion state; never part of diary, localStorage or exported backups.

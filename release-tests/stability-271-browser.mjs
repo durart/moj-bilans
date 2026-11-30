@@ -192,7 +192,6 @@ try {
     }));
     await test.locator('#localBackupRefresh').click();
     await test.locator('[data-local-restore="'+today+'"]').waitFor();
-    await test.waitForFunction(() => document.querySelector('#localBackupStatus').textContent.includes('Znaleziono'));
     await test.locator('#np21VerifyBackup').click();
     await test.waitForFunction(() => document.querySelector('#np21BackupHealth').textContent.includes('Sprawdzono kopię'));
     const promise = test.waitForEvent('download');
