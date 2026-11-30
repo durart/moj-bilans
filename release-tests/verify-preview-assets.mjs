@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { releaseVersion, cacheRevision, previewRevision } from './release-contract.mjs';
+
+const read = file => readFileSync(file, 'utf8');
+const sha = path => createHash('sha256').update(readFileSync(path)).digest('hex');
+const worker = read('sw.js');
+const preview = read('preview/sw.js');
+const revision = cacheRevision(worker);
+const assets = new Set(['index.html', 'sw.js', ...[...worker.matchAll(/'\.\/([^']+)'/g)].map(m=>m[1].split('?')[0])]);
+const files = [...assets].filter(name=>name && !name.endsWith('/'));
+const transformed = new Set(['index.html','sw.js','manifest.webmanifest']);
+for (const file of files) if (!transformed.has(file)) assert.equal(sha(file),sha('preview/'+file),file);
+assert.equal(preview,worker.replace("const CACHE = PREFIX + '"+revision+"';","const CACHE = PREFIX + '"+previewRevision(revision)+"';"));
+const expectedHtml = read('index.html').replace('<title>Mój Bilans '+releaseVersion,'<title>TEST — Mój Bilans '+releaseVersion).replace(/(<body[^>]*>)/,'$1\n  <aside class="np-env-banner" role="status" style="padding:8px;text-align:center;background:#593900;color:#fff">TEST · Mój Bilans '+releaseVersion+' · Osobne dane testowe</aside>');
+assert.equal(read('preview/index.html'),expectedHtml);
+const manifest = JSON.parse(read('manifest.webmanifest')); manifest.name='Mój Bilans '+releaseVersion+' — TEST'; manifest.short_name='Bilans TEST';
+assert.equal(read('preview/manifest.webmanifest'),JSON.stringify(manifest,null,2)+'\n');
+console.log('PASS '+files.length+' candidate preview assets, byte parity and exact environment transformations');
