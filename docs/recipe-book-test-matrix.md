@@ -54,3 +54,6 @@
 | RB-48 | Physical Android acceptance | Pending qualification |
 
 Expanded browser qualification: exact 3.3 update and rollback; explicit repair of old future flags; strict v7 invalid import; local photo decoding, displayed attribution and offline on-demand cache. Content gate independently checks photo SHA-256 and exact quantity. Full release intentionally blocked; optional offline bulk pack and actual public mixed-version candidate remain pending. Initial two historic browser assertions expected five tabs/icons and were changed to exact six route identifiers; no suppression of old navigation coverage.
+
+## Final text-only scope
+Media cases RB-28–32 and RB-45–47 are superseded by no image elements, no exposed photo metadata, category label visibility online/offline and complete reviewed catalog. All diary, import, isolation and rollback cases remain mandatory.
