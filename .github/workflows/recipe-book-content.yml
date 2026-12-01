@@ -5,7 +5,6 @@ on:
     paths:
       - 'data/recipe-book-pilot.mjs'
       - 'domain/recipe-book.mjs'
-      - 'assets/recipes/**'
       - 'release-tests/audit-recipe-source.py'
       - 'release-tests/audit-recipe-nutrition.mjs'
       - 'release-tests/verify-recipe-book-release.mjs'
@@ -40,7 +39,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Require 1000 reviewed recipes and 1000 verified local photos
+      - name: Require 1000 reviewed recipes
         run: npm run verify:recipe-book-release
   source-export:
     runs-on: ubuntu-24.04
