@@ -19,10 +19,11 @@
   <link rel="stylesheet" href="./np-history-24.css?v=2.5.0" />
   <link rel="stylesheet" href="./np-body-25.css?v=2.5.0" />
   <link rel="stylesheet" href="./goal-calculator.css?v=2.6.2" />
-  <title>TEST — Mój Bilans 3.4.0 — Intelligent Nutrition Assistant</title>
+  <title>TEST — Mój Bilans 3.4.0 — Recipe Book</title>
 <style>
 .recipe-builder{margin:22px 0 32px}.recipe-card{background:var(--card,#17283a);border:1px solid rgba(130,160,185,.3);border-radius:16px;padding:16px;margin:12px 0}.recipe-ingredient{border:1px solid rgba(130,160,185,.25);padding:12px;border-radius:12px;margin:12px 0}.recipe-ingredient-heading,.recipe-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}.recipe-ingredient-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.recipe-ingredient-grid label{font-size:12px}.recipe-ingredient-grid input,.recipe-card input,.recipe-card select{display:block;width:100%;max-width:100%;min-width:0;padding:10px;margin:5px 0 10px;border-radius:9px;border:1px solid #607489;background:#102033;color:#fff}.recipe-search-results{display:grid;gap:5px}.recipe-search-option{padding:10px;text-align:left;border-radius:8px;background:#25415a;color:#fff;border:1px solid #526e86}.recipe-totals{padding:12px 0;line-height:1.8}.recipe-card>strong{display:block;margin-bottom:8px}
 </style>
+<link rel="stylesheet" href="./recipe-book.css?v=3.4.0"/>
 </head>
 <body>
   <aside class="np-env-banner" role="status" style="padding:8px;text-align:center;background:#593900;color:#fff">TEST · Mój Bilans 3.4.0 · Osobne dane testowe</aside>
@@ -79,17 +80,6 @@
           <p id="macroWarning" class="macro-warning hidden">≥ oznacza, że niektóre produkty nie mają pełnego makro. Suma może być wyższa.</p>
         </section>
 
-        <details id="nutritionAssistant" class="panel">
-          <summary><strong>Mój Asystent Żywieniowy</strong> · propozycje posiłków</summary>
-          <div id="assistantAdvice" aria-live="polite"></div>
-          <label class="field-label">Porcja<select id="assistantScale"><option value="0.5">½ porcji</option><option value="0.75">¾ porcji</option><option value="1" selected>1 porcja</option><option value="1.25">1¼ porcji</option><option value="1.5">1½ porcji</option></select></label>
-          <label class="field-label">Dodaj do<select id="assistantMeal"><option value="breakfast">Śniadanie</option><option value="lunch" selected>Obiad</option><option value="dinner">Kolacja</option><option value="snack">Przekąski</option></select></label>
-          <label class="field-label">Wyklucz nazwy składników (po przecinku)<input id="assistantExcluded" maxlength="200" placeholder="np. cebula, papryka"></label>
-          <label class="field-label">Alergie — wybierz z listy (opcjonalnie)<select id="assistantAllergies" multiple size="4"><option value="gluten">Zboża zawierające gluten</option><option value="crustaceans">Skorupiaki</option><option value="eggs">Jaja</option><option value="fish">Ryby</option><option value="peanuts">Orzeszki ziemne</option><option value="soy">Soja</option><option value="milk">Mleko</option><option value="nuts">Orzechy</option><option value="celery">Seler</option><option value="mustard">Gorczyca</option><option value="sesame">Sezam</option><option value="sulphites">Siarczyny</option><option value="lupin">Łubin</option><option value="molluscs">Mięczaki</option></select></label>
-          <p class="help">Filtry dotyczą tej sesji. Wykluczenia sprawdzają zapisane nazwy, nie pełne etykiety. Przy alergii nie pokazujemy posiłków bez deklaracji alergenów. Zawsze sprawdź etykiety i ryzyko kontaktu krzyżowego.</p>
-          <button type="button" class="secondary-button wide" id="assistantRefresh">Odśwież propozycje</button>
-          <p id="assistantStatus" role="status"></p><div id="assistantMeals"></div>
-        </details>
         <div class="section-title df-meals-heading"><div><h2>Dzisiejsze posiłki</h2><p>Dotknij posiłku, aby zobaczyć i edytować produkty</p></div><button class="text-button" id="addFast" type="button">+ Dodaj</button></div>
         <div id="mealsContainer" class="meals df-meals"></div>
 
@@ -119,6 +109,28 @@
         <h3 class="subheading">Ostatnio używane</h3><div id="recentProductsList" class="compact-list"></div>
       </section>
 
+      <section id="page-recipes" class="page" aria-label="Przepisy">
+        <div class="page-heading"><h1>Przepisy</h1><p>Proste posiłki na co dzień</p></div>
+        <p class="help">Katalog roboczy — receptury i zdjęcia w przygotowaniu. Nie jest to pełne wydanie.</p>
+        <div id="recipeBookResults">
+          <div class="panel rb-filters">
+            <label class="field-label">Posiłek<select id="recipeBookCategory"><option value="all">Wszystkie</option><option value="breakfast">Śniadanie</option><option value="lunch">Obiad</option><option value="dinner">Kolacja</option></select></label>
+            <label class="field-label">Czas przygotowania<select id="recipeBookTime"><option value="0">Dowolny</option><option value="10">Do 10 minut</option><option value="15">Do 15 minut</option><option value="30">Do 30 minut</option><option value="45">Do 45 minut</option><option value="60">Do 60 minut</option></select></label>
+            <label class="field-label">Trudność<select id="recipeBookDifficulty"><option value="all">Wszystkie</option><option value="easy">Łatwy</option><option value="medium">Średni</option></select></label>
+          </div>
+          <p id="recipeBookCount" role="status"></p><div id="recipeBookList"></div>
+          <button type="button" class="secondary-button wide" id="recipeBookMore">Pokaż więcej</button>
+        </div>
+        <article class="panel rb-detail" id="recipeBookDetails" hidden>
+          <button id="recipeBookBack" type="button" class="secondary-button">← Wróć do przepisów</button>
+          <h2 id="recipeBookName"></h2><p id="recipeBookMeta"></p><p id="recipeBookPhotoStatus" class="help"></p>
+          <label class="field-label">Liczba porcji<select id="recipeBookServings"><option value="0.5">½</option><option value="1" selected>1</option><option value="1.5">1½</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
+          <p id="recipeBookTotals" aria-live="polite"></p><p class="help">Wartości i masa gotowego dania są orientacyjne.</p>
+          <h3>Składniki</h3><ul id="recipeBookIngredients"></ul><h3>Przygotowanie</h3><ol id="recipeBookSteps"></ol>
+          <label class="field-label">Dodaj do<select id="recipeBookMeal"><option value="breakfast">Śniadanie</option><option value="lunch">Obiad</option><option value="dinner">Kolacja</option><option value="snack">Przekąski</option></select></label>
+          <p id="recipeBookDate"></p><button id="recipeBookAdd" class="primary-button wide" type="button">Dodaj do dziennika</button><p id="recipeBookStatus" role="status"></p>
+        </article>
+      </section>
       <section id="page-history" class="page" aria-label="Historia">
         <div class="page-heading"><div class="eyebrow">TWOJE POSTĘPY</div><h1>Historia</h1><p>Twój plan w liczbach: kalorie, makro i porównanie dni. Dotknij dnia, aby otworzyć dziennik.</p></div>
         <section class="panel history-range" aria-labelledby="historyRangeTitle">
@@ -357,7 +369,7 @@
       </section>
     </main>
 
-    <nav class="bottom-nav df-bottom-nav" aria-label="Nawigacja"><button class="nav-item selected" type="button" data-page="journal"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3v3M15 3v3M8 11h8M8 15h5"/></svg><span>Dziennik</span></button><button class="nav-item" type="button" data-page="products"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-2 12H6L4 8zM9 9l3-6 3 6"/></svg><span>Produkty</span></button><button class="nav-item" type="button" data-page="history"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20v-7M9 20V9M14 20V5M19 20V2"/></svg><span>Historia</span></button><button class="nav-item" type="button" data-page="weight"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18 18 3l3 3L6 21l-3-3zM14 7l3 3M10 11l2 2M7 14l2 2"/></svg><span>Pomiary</span></button><button class="nav-item" type="button" data-page="settings"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m10 2-.5 2.1-1.8.7-1.8-1.2L3.3 6.2l1.3 1.9-.7 1.8L2 10.4v3.2l2 .5.7 1.8-1.3 1.9 2.6 2.6 1.8-1.2 1.8.7L10 22h4l.5-2.1 1.8-.7 1.8 1.2 2.6-2.6-1.3-1.9.7-1.8 2-.5v-3.2l-2-.5-.7-1.8 1.3-1.9-2.6-2.6-1.8 1.2-1.8-.7L14 2h-4z"/></svg><span>Ustawienia</span></button></nav>
+    <nav class="bottom-nav df-bottom-nav" aria-label="Nawigacja"><button class="nav-item selected" type="button" data-page="journal"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3v3M15 3v3M8 11h8M8 15h5"/></svg><span>Dziennik</span></button><button class="nav-item" type="button" data-page="products"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-2 12H6L4 8zM9 9l3-6 3 6"/></svg><span>Produkty</span></button><button class="nav-item" type="button" data-page="recipes"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M12 5v15M3 4h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3z"/></svg><span>Przepisy</span></button><button class="nav-item" type="button" data-page="history"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20v-7M9 20V9M14 20V5M19 20V2"/></svg><span>Historia</span></button><button class="nav-item" type="button" data-page="weight"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18 18 3l3 3L6 21l-3-3zM14 7l3 3M10 11l2 2M7 14l2 2"/></svg><span>Pomiary</span></button><button class="nav-item" type="button" data-page="settings"><svg class="df-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m10 2-.5 2.1-1.8.7-1.8-1.2L3.3 6.2l1.3 1.9-.7 1.8L2 10.4v3.2l2 .5.7 1.8-1.3 1.9 2.6 2.6 1.8-1.2 1.8.7L10 22h4l.5-2.1 1.8-.7 1.8 1.2 2.6-2.6-1.3-1.9.7-1.8 2-.5v-3.2l-2-.5-.7-1.8 1.3-1.9-2.6-2.6-1.8 1.2-1.8-.7L14 2h-4z"/></svg><span>Ustawienia</span></button></nav>
   </div>
 
   <div id="entryBackdrop" class="modal-backdrop hidden" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="entryTitle">
@@ -439,11 +451,9 @@
   <script src="./ui/water.js?v=2.8.0" defer></script>
   <script src="./ui/settings.js?v=2.8.0" defer></script>
   <script src="./ui/energy-balance.js?v=3.3.0" defer></script>
-  <script src="./domain/nutrition-assistant.js?v=3.4.0" defer></script>
-  <script src="./domain/meal-candidates.js?v=3.4.0" defer></script>
-  <script src="./ui/nutrition-assistant.js?v=3.4.0" defer></script>
   <script src="./app.js?v=3.4.0" defer></script>
   <script type="module" src="./recipe-builder.mjs?v=3.4.0"></script>
+  <script type="module" src="./recipe-book.mjs?v=3.4.0"></script>
   <script src="./np-ui.js?v=np2.1.0" defer></script>
   <script src="./pwa-updater.js?v=2.7.1" defer></script>
 </body>
