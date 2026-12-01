@@ -474,7 +474,7 @@ export const RECIPE_DRAFTS = [
     "id": "salmon-potatoes",
     "name": "Łosoś z pieca z ziemniakami",
     "category": "lunch",
-    "minutes": 40,
+    "minutes": 50,
     "difficulty": "medium",
     "servings": 1,
     "yieldGrams": 360,
@@ -497,7 +497,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ziemniaki pokrój, wymieszaj z oliwą i piecz w 200°C około 30–35 minut.",
+      "Rozgrzej piekarnik do 200°C. Ziemniaki pokrój, wymieszaj z oliwą i piecz 30–35 minut.",
       "Na ostatnie 15–20 minut dodaj łososia z cytryną; piecz do 63°C w środku."
     ],
     "photo": null,
@@ -1527,7 +1527,7 @@ export const RECIPE_DRAFTS = [
     "id": "tost-mozzarella",
     "name": "Tosty z mozzarellą i pomidorem",
     "category": "breakfast",
-    "minutes": 10,
+    "minutes": 20,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 225,
@@ -1546,14 +1546,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ułóż plastry pomidora i sera na chlebie. Zapiekaj w 190°C do roztopienia sera."
+      "Rozgrzej piekarnik do 190°C. Ułóż plastry pomidora i sera na chlebie. Zapiekaj do roztopienia sera."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -1998,8 +2000,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2035,8 +2039,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2109,8 +2115,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2146,8 +2154,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2183,8 +2193,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2220,8 +2232,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2257,8 +2271,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2294,8 +2310,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2331,8 +2349,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2372,8 +2392,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2413,8 +2435,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2454,8 +2478,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2495,8 +2521,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2536,8 +2564,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2567,14 +2597,18 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Usuń skórę i ości z makreli. Rozgnieć z jogurtem, dodaj rozdrobniony składnik (jajko wcześniej ugotuj na twardo), rozłóż na chlebie."
+      "Usuń skórę i ości z makreli.",
+      "Umyj i pokrój warzywo.",
+      "Rozgnieć makrelę z jogurtem i dodatkiem, rozłóż na chlebie."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2604,14 +2638,18 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Usuń skórę i ości z makreli. Rozgnieć z jogurtem, dodaj rozdrobniony składnik (jajko wcześniej ugotuj na twardo), rozłóż na chlebie."
+      "Usuń skórę i ości z makreli.",
+      "Umyj i pokrój warzywo.",
+      "Rozgnieć makrelę z jogurtem i dodatkiem, rozłóż na chlebie."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2641,14 +2679,18 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Usuń skórę i ości z makreli. Rozgnieć z jogurtem, dodaj rozdrobniony składnik (jajko wcześniej ugotuj na twardo), rozłóż na chlebie."
+      "Usuń skórę i ości z makreli.",
+      "Ugotuj jajko na twardo, obierz i posiekaj.",
+      "Rozgnieć makrelę z jogurtem i dodatkiem, rozłóż na chlebie."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2678,14 +2720,18 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Usuń skórę i ości z makreli. Rozgnieć z jogurtem, dodaj rozdrobniony składnik (jajko wcześniej ugotuj na twardo), rozłóż na chlebie."
+      "Usuń skórę i ości z makreli.",
+      "Rozkrusz twaróg.",
+      "Rozgnieć makrelę z jogurtem i dodatkiem, rozłóż na chlebie."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2715,14 +2761,18 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Usuń skórę i ości z makreli. Rozgnieć z jogurtem, dodaj rozdrobniony składnik (jajko wcześniej ugotuj na twardo), rozłóż na chlebie."
+      "Usuń skórę i ości z makreli.",
+      "Dodaj musztardę.",
+      "Rozgnieć makrelę z jogurtem i dodatkiem, rozłóż na chlebie."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2758,8 +2808,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2832,8 +2884,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2869,8 +2923,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2906,8 +2962,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2943,8 +3001,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2980,8 +3040,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3054,8 +3116,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3091,8 +3155,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3125,8 +3191,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3159,8 +3227,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3193,8 +3263,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3227,8 +3299,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3261,8 +3335,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3298,8 +3374,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3335,8 +3413,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3372,8 +3452,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3409,8 +3491,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3446,8 +3530,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3487,8 +3573,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3528,8 +3616,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3569,8 +3659,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3610,8 +3702,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3651,8 +3745,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3692,8 +3788,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3733,8 +3831,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3774,8 +3874,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3815,8 +3917,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3856,8 +3960,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3930,8 +4036,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3967,8 +4075,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4004,8 +4114,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4041,8 +4153,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4074,8 +4188,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4107,8 +4223,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4140,8 +4258,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4173,8 +4293,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4206,8 +4328,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4247,7 +4371,7 @@ export const RECIPE_DRAFTS = [
     "id": "breakfast-b01-13-2",
     "name": "Bułka zapiekana z serem z szynką",
     "category": "breakfast",
-    "minutes": 20,
+    "minutes": 25,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 171,
@@ -4266,21 +4390,25 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Przekrój bułkę. Rozdrobnij dodatek; brokuł ugotuj na parze, pieczarki podgrzej, tuńczyka odsącz. Ułóż na bułce z serem i zapiekaj w 190°C do roztopienia sera."
+      "Rozgrzej piekarnik do 190°C i przekrój bułkę.",
+      "Pokrój szynkę.",
+      "Ułóż dodatek i ser na bułce, zapiekaj do roztopienia sera."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "breakfast-b01-13-3",
     "name": "Bułka zapiekana z serem z brokułem",
     "category": "breakfast",
-    "minutes": 20,
+    "minutes": 25,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 198,
@@ -4299,21 +4427,25 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Przekrój bułkę. Rozdrobnij dodatek; brokuł ugotuj na parze, pieczarki podgrzej, tuńczyka odsącz. Ułóż na bułce z serem i zapiekaj w 190°C do roztopienia sera."
+      "Rozgrzej piekarnik do 190°C i przekrój bułkę.",
+      "Ugotuj brokuł na parze do miękkości.",
+      "Ułóż dodatek i ser na bułce, zapiekaj do roztopienia sera."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "breakfast-b01-13-4",
     "name": "Bułka zapiekana z serem z tuńczykiem",
     "category": "breakfast",
-    "minutes": 20,
+    "minutes": 25,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 180,
@@ -4332,21 +4464,25 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Przekrój bułkę. Rozdrobnij dodatek; brokuł ugotuj na parze, pieczarki podgrzej, tuńczyka odsącz. Ułóż na bułce z serem i zapiekaj w 190°C do roztopienia sera."
+      "Rozgrzej piekarnik do 190°C i przekrój bułkę.",
+      "Odsącz tuńczyka.",
+      "Ułóż dodatek i ser na bułce, zapiekaj do roztopienia sera."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "breakfast-b01-13-5",
     "name": "Bułka zapiekana z serem z passatą",
     "category": "breakfast",
-    "minutes": 20,
+    "minutes": 25,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 171,
@@ -4365,14 +4501,18 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Przekrój bułkę. Rozdrobnij dodatek; brokuł ugotuj na parze, pieczarki podgrzej, tuńczyka odsącz. Ułóż na bułce z serem i zapiekaj w 190°C do roztopienia sera."
+      "Rozgrzej piekarnik do 190°C i przekrój bułkę.",
+      "Posmaruj bułkę passatą.",
+      "Ułóż dodatek i ser na bułce, zapiekaj do roztopienia sera."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4404,8 +4544,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4437,8 +4579,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4470,8 +4614,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4503,8 +4649,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4536,8 +4684,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
