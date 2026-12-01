@@ -454,8 +454,8 @@ try {
     await p.locator('#recipeBookTime').selectOption('10');
     await p.locator('#recipeBookDifficulty').selectOption('easy');
     const card=p.locator('#recipeBookList button').filter({has:p.getByText('Owsianka z bananem',{exact:true})});
-    await card.click();await p.waitForFunction(()=>{const img=document.querySelector('#recipeBookPhotoStatus img');return img?.complete&&img.naturalWidth>0;});
-    assert.match(await p.locator('#recipeBookPhotoStatus').innerText(),/Shisma.*CC-BY-4.0/);
+    await card.click();await p.locator('#recipeBookCategoryLabel .rb-category').waitFor({state:'visible'});assert.equal(await p.locator('#page-recipes img').count(),0);
+    assert.match(await p.locator('#recipeBookCategoryLabel').innerText(),/Śniadanie/);
     await p.locator('#recipeBookServings').selectOption('2');
     const date=await p.locator('#recipeBookDate').innerText();assert.ok(date.includes(today));
     p.once('dialog',d=>d.dismiss());await p.locator('#recipeBookAdd').click();assert.deepEqual(await raw(),before);
@@ -472,14 +472,14 @@ try {
       await p.waitForFunction(()=>document.querySelector('#importData').value==='');assert.deepEqual(await raw(),after);
     }
     await c.setOffline(true);await p.goto(base+'?recipe-offline=1');await writable();await p.locator('[data-page="recipes"]').click();
-    await p.locator('#recipeBookList button').first().click();await p.waitForFunction(()=>{const img=document.querySelector('#recipeBookPhotoStatus img');return img?.complete&&img.naturalWidth>0;});
+    await p.locator('#recipeBookList button').first().click();await p.locator('#recipeBookCategoryLabel .rb-category').waitFor({state:'visible'});assert.equal(await p.locator('#page-recipes img').count(),0);
     await p.locator('#recipeBookAdd').click();
     assert.equal((await raw()).entries.length,after.entries.length+1);
     const final=await raw();await c.setOffline(false);serving=recipeBaseline;await update();
     assert.match(await p.locator('#appVersion').innerText(),/3\.3\.0/);assert.deepEqual(await raw(),final);
     await c.setOffline(true);await p.goto(base+'?book-rollback=1');await writable();
     await p.locator('[data-water="250"]').first().click();assert.equal((await raw()).water.length,final.water.length+1);assert.deepEqual((await raw()).entries,final.entries);
-    console.log('PASS Recipe Book 3.3 exact upgrade/rollback, strict v7, scoped cached photo and offline write');
+    console.log('PASS Recipe Book 3.3 exact upgrade/rollback, strict v7, text-only catalog and offline write');
     await c.close();serving=root;
   });
   assert.deepEqual(errors,[]);
