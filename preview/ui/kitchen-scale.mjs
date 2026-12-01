@@ -42,8 +42,12 @@ function applyReading(value) {
   liveStatus.textContent = 'Z wagi: ' + value + ' g. Możesz poprawić ręcznie.';
 }
 function receiveReading(state) {
+  if (!visible() || manualOverride || !state.fresh || !state.reading || state.reading.grams <= 0) {
+    clearPending();
+    return;
+  }
+  if (lastGrams === state.reading.grams && settleTimer !== null) return;
   clearPending();
-  if (!visible() || manualOverride || !state.fresh || !state.reading || state.reading.grams <= 0) return;
   lastGrams = state.reading.grams;
   const candidate = lastGrams;
   // No stability bit is known: use a short quiet window, not a fabricated stable flag.
