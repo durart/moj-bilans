@@ -9,6 +9,7 @@ try {
   browser=await chromium.launch();
   const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'allow'});
   await context.addInitScript(async()=> {
+    if (!localStorage.getItem('moj-bilans-v1')) localStorage.setItem('moj-bilans-v1', JSON.stringify({ sentinel: 'production-untouched' }));
     const characteristic=new EventTarget();
     characteristic.startNotifications=async()=>characteristic;
     const device=new EventTarget();
@@ -22,7 +23,7 @@ try {
   await page.reload();
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0-alpha\.4/);
-  const cached=await page.evaluate(async()=>{const cache=await caches.open('moj-bilans-preview-recipes-v350-kitchen-scale-preview-2');return Promise.all(['ui/kitchen-scale.mjs?v=3.5.0-alpha.3','domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));});
+  const cached=await page.evaluate(async()=>{const cache=await caches.open('moj-bilans-preview-recipes-v350-kitchen-scale-preview-3');return Promise.all(['ui/kitchen-scale.mjs?v=3.5.0-alpha.4','domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));});
   assert.deepEqual(cached,[true,true,true]);
   await context.setOffline(true);
   await page.reload();
@@ -43,6 +44,12 @@ try {
   assert.equal(await page.locator('#productGrams').inputValue(),'200');
   await page.locator('#scaleDisconnect').click();
   assert.equal(await page.locator('#scaleApply').isDisabled(),true);
+  await page.locator('#scaleConnect').click();
+  await page.waitForFunction(()=>document.querySelector('#scaleStatus').textContent.includes('Połączono'));
+  await page.evaluate(()=>window.sendScaleFrame());
+  await page.locator('#backToLookup').click();
+  await page.waitForFunction(()=>document.querySelector('#scaleApply').disabled);
+  assert.equal(await page.evaluate(()=>localStorage.getItem('moj-bilans-v1')),JSON.stringify({sentinel:'production-untouched'}));
   await page.locator('#modalClose').click();
   await context.setOffline(false);
   console.log('PASS offline cache and version; exact preview scale form: explicit apply, manual override, no storage mutation, disconnect');
