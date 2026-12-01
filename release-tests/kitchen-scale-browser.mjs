@@ -7,7 +7,7 @@ try {
   const base='http://127.0.0.1:4199/preview/';
   for(let i=0;i<60;i++){try{if((await fetch(base)).ok)break;}catch{}await new Promise(r=>setTimeout(r,200));}
   browser=await chromium.launch();
-  const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'});
+  const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'allow'});
   await context.addInitScript(async()=> {
     const characteristic=new EventTarget();
     characteristic.startNotifications=async()=>characteristic;
@@ -18,6 +18,16 @@ try {
   });
   const page=await context.newPage();
   await page.goto(base);
+  await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
+  await page.reload();
+  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+  assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0-alpha\.4/);
+  const cached=await page.evaluate(async()=>{const cache=await caches.open('moj-bilans-preview-recipes-v350-kitchen-scale-preview-2');return Promise.all(['ui/kitchen-scale.mjs?v=3.5.0-alpha.3','domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));});
+  assert.deepEqual(cached,[true,true,true]);
+  await context.setOffline(true);
+  await page.reload();
+  await page.locator('#npQuickAdd').waitFor();
+
   await page.locator('#npQuickAdd').click();
   await page.locator('.pfs-tabs [data-mode="manual"]').click();
   await page.locator('#productGrams').fill('150');
@@ -34,5 +44,6 @@ try {
   await page.locator('#scaleDisconnect').click();
   assert.equal(await page.locator('#scaleApply').isDisabled(),true);
   await page.locator('#modalClose').click();
-  console.log('PASS exact preview scale form: explicit apply, manual override, no storage mutation, disconnect');
+  await context.setOffline(false);
+  console.log('PASS offline cache and version; exact preview scale form: explicit apply, manual override, no storage mutation, disconnect');
 } finally { await browser?.close(); server.kill(); }
