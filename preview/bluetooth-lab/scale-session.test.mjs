@@ -53,3 +53,25 @@ test('cancel during GATT connection disconnects late completion', async () => {
   const pending=session.connect(); await Promise.resolve(); session.close(); resolve(); await pending;
   assert.equal(device.gatt.connected,false); assert.equal(session.getGrams(),null);
 });
+
+test('remembered authorized device connects without opening chooser', async () => {
+  const sim = createSimulatedScale();
+  const device = await sim.bluetooth.requestDevice();
+  const session = createScaleSession({ bluetooth: { requestDevice: () => { throw Error('chooser must not open'); } } });
+  await session.connect(device);
+  sim.send(capturedFrames[5].bytes);
+  assert.equal(session.getGrams(), 344);
+  session.close();
+});
+test('remembered device can reconnect after dropping connection', async () => {
+  const sim = createSimulatedScale();
+  const device = await sim.bluetooth.requestDevice();
+  const session = createScaleSession({ bluetooth: sim.bluetooth });
+  await session.connect(device);
+  sim.drop();
+  assert.equal(session.getGrams(), null);
+  await session.connect(device);
+  sim.send(capturedFrames[3].bytes);
+  assert.equal(session.getGrams(), 47);
+  session.close();
+});
