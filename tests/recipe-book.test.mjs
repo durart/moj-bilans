@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {catalog,buildCatalog,resolveRecipe,filterRecipes,findRecipe,portion,validPhoto} from '../domain/recipe-book.mjs';
+import {catalog,buildCatalog,resolveRecipe,filterRecipes,findRecipe,portion} from '../domain/recipe-book.mjs';
 import {RECIPE_DRAFTS} from '../data/recipe-book-pilot.mjs';
 import '../domain/energy-balance.js';
 import '../backup-validation.js';
@@ -35,20 +35,11 @@ const cases=[
 ['portion arbitrary fraction rejected',()=>assert.equal(portion(r,0.75),null)],
 ['nutrition reuses existing calculation',()=>assert.deepEqual(portion(r,1).nutrients,globalThis.MojBilansRecipesDomain.nutrientsPer100(r))],
 ['all macros finite',()=>assert.ok(catalog.every(x=>Object.values(portion(x,1).totals).every(Number.isFinite)))],
-['only actual reviewed image metadata',()=>assert.equal(catalog.filter(x=>validPhoto(x.photo,x.id)).length,2)],
-['remote image rejected',()=>assert.equal(validPhoto({path:'https://example.com/a.webp'},r.id),false)],
-['traversal rejected',()=>assert.equal(validPhoto({path:'assets/recipes/../a.webp'},r.id),false)],
-['unreviewed photo rejected',()=>assert.equal(resolveRecipe({...recipe,photo:{path:'assets/recipes/'+r.id+'.webp'}}),null)],
-['valid metadata contract',()=>assert.ok(validPhoto({path:'assets/recipes/'+r.id+'.webp',license:'CC-BY-4.0',licenseUrl:'https://creativecommons.org/licenses/by/4.0/',author:'Synthetic test',source:'https://example.com/source',changes:'resize',sha256:'a'.repeat(64),review:'verified'},r.id))],
 ['v7 missing confirmations rejected',()=>assert.throws(()=>globalThis.MojBilansBackup.validateImport({app:'MojBilans',version:7,entries:[],custom:[],recent:[]},'2026-11-30'))],
 ['v7 empty confirmations valid',()=>assert.doesNotThrow(()=>globalThis.MojBilansBackup.validateImport({app:'MojBilans',version:7,entries:[],custom:[],recent:[],dayConfirmations:[]},'2026-11-30'))],
 ['v7 future matching confirmation rejected',()=>assert.throws(()=>globalThis.MojBilansBackup.validateImport({app:'MojBilans',version:7,entries:[{id:'one',name:'Test',date:'2026-12-01',meal:'lunch',grams:100,nutrients:{kcal:100}}],custom:[],recent:[],dayConfirmations:['2026-12-01']},'2026-11-30'))]
 ];
 for(const [name,fn] of cases)test(name,fn);
 
-const aiPhoto={origin:'ai-generated',path:'assets/recipes/'+r.id+'.webp',label:'Ilustracja wygenerowana przez AI',review:'verified',rightsReview:'verified',provider:'Synthetic provider',model:'Synthetic model',source:'https://example.com/terms',author:'Synthetic test',changes:'WebP conversion',sha256:'b'.repeat(64)};
-test('AI illustration metadata accepted',()=>assert.ok(validPhoto(aiPhoto,r.id)));
-for(const [field,value] of Object.entries({label:'Photo',review:'pending',rightsReview:'pending',provider:'',model:'',source:'javascript:alert(1)',path:'assets/recipes/../a.webp',sha256:'bad',license:'CC0-1.0',licenseUrl:'https://example.com',origin:'unknown'})){
-  test('AI illustration rejects invalid '+field,()=>assert.equal(validPhoto({...aiPhoto,[field]:value},r.id),false));
-}
-test('AI illustration rejects missing rights review',()=>{const {rightsReview,...rest}=aiPhoto;assert.equal(validPhoto(rest,r.id),false);});
+test('catalog exposes no photo metadata',()=>assert.ok(catalog.every(x=>!Object.hasOwn(x,'photo'))));
+test('legacy photo metadata is ignored',()=>assert.ok(!Object.hasOwn(resolveRecipe({...recipe,photo:{path:'https://example.com/a.webp'}}),'photo')));
