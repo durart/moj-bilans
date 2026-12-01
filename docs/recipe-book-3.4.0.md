@@ -31,3 +31,6 @@ Pinned corpus audit run 46500586570 job 142137195943: 3013 Polish records joined
 
 ## Approved KISS scope revision — 2026-12-01
 Supersedes ADR 10 and mandatory photo counts above. HLD: local catalog with text and category icons; no external media generation or integration. LLD: use existing category labels and Unicode icons, no new dependencies or storage. Existing optional licensed photos retain attribution and integrity checks. ADR 13: icons are navigation aids, not dish photographs. Release gate: 1000 distinct reviewed recipes, 300/400/300, valid nutrition and all existing safety checks; optional photos must pass existing binary checks. No mandatory photo count. Editorial review is a desk review, not physical cooking or independent laboratory analysis. Existing staging and production approval requirements remain. Test matrix: category icon coverage, optional image integrity, incomplete editorial review fails, existing diary/backup/offline regression. No publication without explicit approval.
+
+## Final approved text-only scope
+Supersedes all previous media requirements, including optional photos. No recipe photographs, attribution UI, media fetch or image cache. Preserve 1000 reviewed recipes (300/400/300), category icons, nutrition, diary safety, offline shell and rollback. Historical media audit remains for traceability only.
