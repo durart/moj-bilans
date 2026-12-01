@@ -6,25 +6,6 @@ const categories=['breakfast','lunch','dinner'];
 const difficulties=['easy','medium'];
 const foodMap=new Map(BASIC_FOODS.map(p=>[p.id,p]));
 const validNumber=(n,min,max)=>typeof n==='number'&&Number.isFinite(n)&&n>=min&&n<=max;
-export function validPhoto(photo,id){
-  const licenses={'CC0-1.0':'https://creativecommons.org/publicdomain/zero/1.0/','CC-BY-4.0':'https://creativecommons.org/licenses/by/4.0/','CC-BY-SA-4.0':'https://creativecommons.org/licenses/by-sa/4.0/','CC-BY-2.0':'https://creativecommons.org/licenses/by/2.0/','CC-BY-SA-3.0':'https://creativecommons.org/licenses/by-sa/3.0/'};
-  if(photo?.origin==='ai-generated'){
-    return /^[-a-z0-9]{1,60}$/.test(id)&&photo.path==='assets/recipes/'+id+'.webp'&&
-      photo.label==='Ilustracja wygenerowana przez AI'&&photo.review==='verified'&&
-      photo.rightsReview==='verified'&&typeof photo.provider==='string'&&photo.provider.trim().length>0&&photo.provider.length<=100&&
-      typeof photo.model==='string'&&photo.model.trim().length>0&&photo.model.length<=100&&
-      typeof photo.source==='string'&&/^https:\/\/[^\s]+$/.test(photo.source)&&
-      typeof photo.author==='string'&&photo.author.trim().length>0&&photo.author.length<=300&&
-      typeof photo.changes==='string'&&photo.changes.trim().length>0&&
-      typeof photo.sha256==='string'&&/^[a-f0-9]{64}$/.test(photo.sha256)&&
-      !Object.hasOwn(photo,'license')&&!Object.hasOwn(photo,'licenseUrl');
-  }
-  if(photo?.origin!==undefined&&photo.origin!=='licensed')return false;
-  return !!photo&&photo.path==='assets/recipes/'+id+'.webp'&&Object.hasOwn(licenses,photo.license)&&photo.licenseUrl===licenses[photo.license]&&
-    typeof photo.author==='string'&&photo.author.trim().length>0&&photo.author.length<=300&&
-    typeof photo.source==='string'&&/^https:\/\/[^\s]+$/.test(photo.source)&&
-    typeof photo.changes==='string'&&photo.changes.trim().length>0&&typeof photo.sha256==='string'&&/^[a-f0-9]{64}$/.test(photo.sha256)&&photo.review==='verified';
-}
 export function resolveRecipe(record){
   if(!record||typeof record.id!=='string'||!/^[-a-z0-9]{1,60}$/.test(record.id)||
     typeof record.name!=='string'||!record.name.trim()||record.name.length>100||
@@ -40,8 +21,8 @@ export function resolveRecipe(record){
     if(!food||!validNumber(item.grams,0.1,100000)||!keys.every(k=>validNumber(food[k],0,10000)))return null;
     ingredients.push(Object.freeze({productId:item.productId,name:food.name,grams:item.grams,...Object.fromEntries(keys.map(k=>[k,food[k]]))}));
   }
-  if(record.photo!==null&&!validPhoto(record.photo,record.id))return null;
-  const resolved={...record,ingredients:Object.freeze(ingredients),instructions:Object.freeze([...record.instructions]),photo:record.photo?Object.freeze({...record.photo}):null};
+  const {photo:legacyPhoto,...fields}=record;
+  const resolved={...fields,ingredients:Object.freeze(ingredients),instructions:Object.freeze([...record.instructions])};
   if(!globalThis.MojBilansRecipesDomain.validateRecipes([resolved]).length)return null;
   return Object.freeze(resolved);
 }
