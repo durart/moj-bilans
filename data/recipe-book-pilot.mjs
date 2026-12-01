@@ -30150,8 +30150,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30190,8 +30192,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30230,8 +30234,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30270,8 +30276,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30303,15 +30311,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Przygotuj kromki pieczywa.",
       "Rozgnieć twaróg.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30342,7 +30352,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -30350,8 +30360,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30382,7 +30394,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -30390,8 +30402,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30422,7 +30436,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -30430,8 +30444,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30462,7 +30478,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -30470,8 +30486,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30502,16 +30520,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Odsącz nadmiar płynu z serka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30550,8 +30570,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30590,8 +30612,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30630,8 +30654,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30670,8 +30696,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30703,15 +30731,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Przygotuj kromki pieczywa.",
       "Odsącz tuńczyka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30750,8 +30780,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30790,8 +30822,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30830,8 +30864,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30870,8 +30906,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30903,15 +30941,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Przygotuj kromki pieczywa.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30950,8 +30990,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -30990,8 +31032,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31030,8 +31074,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31070,8 +31116,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31103,15 +31151,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Przygotuj kromki pieczywa.",
       "Odsącz ugotowaną ciecierzycę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31142,7 +31192,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -31150,8 +31200,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31182,7 +31234,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -31190,8 +31242,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31222,7 +31276,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -31230,8 +31284,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31262,7 +31318,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -31270,8 +31326,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31302,16 +31360,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój tofu i podgrzej na patelni.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31350,8 +31410,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31390,8 +31452,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31430,8 +31494,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31470,8 +31536,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31503,15 +31571,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Przygotuj kromki pieczywa.",
       "Pokrój mozzarellę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31542,7 +31612,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -31550,8 +31620,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31582,7 +31654,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -31590,8 +31662,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31622,7 +31696,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -31630,8 +31704,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31662,7 +31738,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -31670,8 +31746,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31702,16 +31780,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przygotuj kromki pieczywa.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31750,8 +31830,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31790,8 +31872,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31830,8 +31914,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31870,8 +31956,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31903,15 +31991,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
       "Rozgnieć twaróg.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31942,7 +32032,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -31950,8 +32040,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -31982,7 +32074,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -31990,8 +32082,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32022,7 +32116,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32030,8 +32124,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32062,7 +32158,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32070,8 +32166,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32102,16 +32200,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Odsącz nadmiar płynu z serka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32150,8 +32250,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32190,8 +32292,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32230,8 +32334,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32270,8 +32376,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32303,15 +32411,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
       "Odsącz tuńczyka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32350,8 +32460,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32390,8 +32502,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32430,8 +32544,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32470,8 +32586,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32503,15 +32621,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32550,8 +32670,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32590,8 +32712,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32630,8 +32754,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32670,8 +32796,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32703,15 +32831,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
       "Odsącz ugotowaną ciecierzycę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32742,7 +32872,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32750,8 +32880,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32782,7 +32914,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32790,8 +32922,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32822,7 +32956,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32830,8 +32964,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32862,7 +32998,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -32870,8 +33006,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32902,16 +33040,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój tofu i podgrzej na patelni.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32950,8 +33090,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -32990,8 +33132,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33030,8 +33174,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33070,8 +33216,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33103,15 +33251,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
       "Pokrój mozzarellę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33142,7 +33292,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -33150,8 +33300,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33182,7 +33334,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -33190,8 +33342,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33222,7 +33376,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -33230,8 +33384,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33262,7 +33418,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -33270,8 +33426,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33302,16 +33460,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Pokrój ugotowane ziemniaki.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33341,7 +33501,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Rozgnieć twaróg.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -33350,8 +33510,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33381,7 +33543,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Rozgnieć twaróg.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -33390,8 +33552,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33421,7 +33585,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Rozgnieć twaróg.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -33430,8 +33594,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33461,7 +33627,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Rozgnieć twaróg.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -33470,8 +33636,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33501,17 +33669,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Rozgnieć twaróg.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33541,8 +33711,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -33550,8 +33720,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33581,8 +33753,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -33590,8 +33762,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33621,8 +33795,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -33630,8 +33804,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33661,8 +33837,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -33670,8 +33846,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33701,17 +33879,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Odsącz nadmiar płynu z serka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33741,7 +33921,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Odsącz tuńczyka.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -33750,8 +33930,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33781,7 +33963,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Odsącz tuńczyka.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -33790,8 +33972,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33821,7 +34005,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Odsącz tuńczyka.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -33830,8 +34014,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33861,7 +34047,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Odsącz tuńczyka.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -33870,8 +34056,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33901,17 +34089,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Odsącz tuńczyka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33941,7 +34131,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -33950,8 +34140,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -33981,7 +34173,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -33990,8 +34182,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34021,7 +34215,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -34030,8 +34224,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34061,7 +34257,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -34070,8 +34266,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34101,17 +34299,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34141,7 +34341,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Odsącz ugotowaną ciecierzycę.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -34150,8 +34350,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34181,7 +34383,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Odsącz ugotowaną ciecierzycę.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -34190,8 +34392,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34221,7 +34425,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Odsącz ugotowaną ciecierzycę.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -34230,8 +34434,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34261,7 +34467,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Odsącz ugotowaną ciecierzycę.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -34270,8 +34476,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34301,17 +34509,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Odsącz ugotowaną ciecierzycę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34341,8 +34551,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -34350,8 +34560,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34381,8 +34593,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -34390,8 +34602,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34421,8 +34635,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -34430,8 +34644,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34461,8 +34677,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -34470,8 +34686,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34501,17 +34719,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Pokrój tofu i podgrzej na patelni.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34541,7 +34761,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Pokrój mozzarellę.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -34550,8 +34770,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34581,7 +34803,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Pokrój mozzarellę.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -34590,8 +34812,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34621,7 +34845,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Pokrój mozzarellę.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -34630,8 +34854,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34661,7 +34887,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Pokrój mozzarellę.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -34670,8 +34896,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34701,17 +34929,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
       "Pokrój mozzarellę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34741,8 +34971,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -34750,8 +34980,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34781,8 +35013,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -34790,8 +35022,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34821,8 +35055,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -34830,8 +35064,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34861,8 +35097,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -34870,8 +35106,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34901,17 +35139,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ostudź ugotowaną kaszę.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Krótko ostudź świeżo ugotowaną kaszę.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34950,8 +35190,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -34990,8 +35232,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35030,8 +35274,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35070,8 +35316,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35103,15 +35351,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Przekrój bułkę.",
       "Rozgnieć twaróg.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35142,7 +35392,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -35150,8 +35400,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35182,7 +35434,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -35190,8 +35442,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35222,7 +35476,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -35230,8 +35484,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35262,7 +35518,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -35270,8 +35526,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35302,16 +35560,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Odsącz nadmiar płynu z serka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35350,8 +35610,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35390,8 +35652,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35430,8 +35694,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35470,8 +35736,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35503,15 +35771,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Przekrój bułkę.",
       "Odsącz tuńczyka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35550,8 +35820,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35590,8 +35862,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35630,8 +35904,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35670,8 +35946,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35703,15 +35981,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Przekrój bułkę.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35750,8 +36030,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35790,8 +36072,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35830,8 +36114,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35870,8 +36156,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35903,15 +36191,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Przekrój bułkę.",
       "Odsącz ugotowaną ciecierzycę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35942,7 +36232,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -35950,8 +36240,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -35982,7 +36274,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -35990,8 +36282,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36022,7 +36316,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -36030,8 +36324,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36062,7 +36358,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -36070,8 +36366,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36102,16 +36400,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój tofu i podgrzej na patelni.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36150,8 +36450,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36190,8 +36492,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36230,8 +36534,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36270,8 +36576,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36303,15 +36611,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Przekrój bułkę.",
       "Pokrój mozzarellę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36342,7 +36652,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -36350,8 +36660,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36382,7 +36694,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -36390,8 +36702,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36422,7 +36736,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -36430,8 +36744,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36462,7 +36778,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
@@ -36470,8 +36786,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36502,16 +36820,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Przekrój bułkę.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36541,7 +36861,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Rozgnieć twaróg.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -36550,8 +36870,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36581,7 +36903,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Rozgnieć twaróg.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -36590,8 +36912,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36621,7 +36945,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Rozgnieć twaróg.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -36630,8 +36954,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36661,7 +36987,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Rozgnieć twaróg.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -36670,8 +36996,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36701,17 +37029,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Rozgnieć twaróg.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36741,8 +37071,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -36750,8 +37080,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36781,8 +37113,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -36790,8 +37122,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36821,8 +37155,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -36830,8 +37164,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36861,8 +37197,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Odsącz nadmiar płynu z serka.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -36870,8 +37206,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36901,17 +37239,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Odsącz nadmiar płynu z serka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36941,7 +37281,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Odsącz tuńczyka.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -36950,8 +37290,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -36981,7 +37323,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Odsącz tuńczyka.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -36990,8 +37332,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37021,7 +37365,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Odsącz tuńczyka.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37030,8 +37374,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37061,7 +37407,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Odsącz tuńczyka.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37070,8 +37416,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37101,17 +37449,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Odsącz tuńczyka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37141,7 +37491,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37150,8 +37500,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37181,7 +37533,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37190,8 +37542,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37221,7 +37575,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37230,8 +37584,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37261,7 +37617,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37270,8 +37626,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37301,17 +37659,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37341,7 +37701,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Odsącz ugotowaną ciecierzycę.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37350,8 +37710,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37381,7 +37743,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Odsącz ugotowaną ciecierzycę.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37390,8 +37752,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37421,7 +37785,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Odsącz ugotowaną ciecierzycę.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37430,8 +37794,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37461,7 +37827,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Odsącz ugotowaną ciecierzycę.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37470,8 +37836,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37501,17 +37869,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Odsącz ugotowaną ciecierzycę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37541,8 +37911,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37550,8 +37920,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37581,8 +37953,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37590,8 +37962,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37621,8 +37995,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37630,8 +38004,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37661,8 +38037,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37670,8 +38046,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37701,17 +38079,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój tofu i podgrzej na patelni.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37741,7 +38121,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Pokrój mozzarellę.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37750,8 +38130,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37781,7 +38163,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Pokrój mozzarellę.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37790,8 +38172,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37821,7 +38205,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Pokrój mozzarellę.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37830,8 +38214,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37861,7 +38247,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Pokrój mozzarellę.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
@@ -37870,8 +38256,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37901,17 +38289,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
       "Pokrój mozzarellę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37941,8 +38331,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37950,8 +38340,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -37981,8 +38373,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -37990,8 +38382,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38021,8 +38415,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -38030,8 +38424,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38061,8 +38457,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -38070,8 +38466,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38101,17 +38499,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj makaron zgodnie z opakowaniem, odcedź i ostudź.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Ugotuj makaron zgodnie z opakowaniem, odcedź i krótko ostudź i podaj bez zbędnej zwłoki.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38150,8 +38550,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38190,8 +38592,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38230,8 +38634,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38270,8 +38676,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38303,15 +38711,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
       "Rozgnieć twaróg.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38342,7 +38752,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -38350,8 +38760,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38382,7 +38794,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -38390,8 +38802,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38422,7 +38836,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -38430,8 +38844,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38462,7 +38878,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -38470,8 +38886,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38502,16 +38920,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Odsącz nadmiar płynu z serka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38550,8 +38970,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38590,8 +39012,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38630,8 +39054,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38670,8 +39096,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38703,15 +39131,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
       "Odsącz tuńczyka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38750,8 +39180,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38790,8 +39222,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38830,8 +39264,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38870,8 +39306,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38903,15 +39341,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38950,8 +39390,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -38990,8 +39432,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39030,8 +39474,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39070,8 +39516,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39103,15 +39551,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
       "Odsącz ugotowaną ciecierzycę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39142,7 +39592,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -39150,8 +39600,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39182,7 +39634,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -39190,8 +39642,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39222,7 +39676,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -39230,8 +39684,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39262,7 +39718,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -39270,8 +39726,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39302,16 +39760,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój tofu i podgrzej na patelni.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39350,8 +39810,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39390,8 +39852,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39430,8 +39894,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39470,8 +39936,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39503,15 +39971,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
       "Pokrój mozzarellę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39542,7 +40012,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -39550,8 +40020,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39582,7 +40054,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -39590,8 +40062,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39622,7 +40096,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -39630,8 +40104,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39662,7 +40138,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -39670,8 +40146,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -39702,23 +40180,25 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż zgodnie z opakowaniem i odcedź.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-1-1",
     "name": "Zapiekane grzanki z twarogiem i pomidorem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -39741,6 +40221,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Rozgnieć twaróg.",
       "Umyj i pokrój pomidora.",
@@ -39750,15 +40231,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-1-2",
     "name": "Zapiekane grzanki z twarogiem i ogórkiem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -39781,6 +40264,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Rozgnieć twaróg.",
       "Umyj i pokrój ogórka.",
@@ -39790,15 +40274,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-1-3",
     "name": "Zapiekane grzanki z twarogiem i marchewką",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 267,
@@ -39821,6 +40307,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Rozgnieć twaróg.",
       "Obierz i zetrzyj marchew.",
@@ -39830,15 +40317,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-1-4",
     "name": "Zapiekane grzanki z twarogiem i brokułem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -39861,6 +40350,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Rozgnieć twaróg.",
       "Ugotuj brokuł do miękkości i odcedź.",
@@ -39870,15 +40360,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-1-5",
     "name": "Zapiekane grzanki z twarogiem i pieczarkami",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -39901,24 +40393,27 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Rozgnieć twaróg.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-2-1",
     "name": "Zapiekane grzanki z serkiem wiejskim i pomidorem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 296,
@@ -39941,8 +40436,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -39950,15 +40446,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-2-2",
     "name": "Zapiekane grzanki z serkiem wiejskim i ogórkiem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 296,
@@ -39981,8 +40479,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
@@ -39990,15 +40489,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-2-3",
     "name": "Zapiekane grzanki z serkiem wiejskim i marchewką",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 286,
@@ -40021,8 +40522,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -40030,15 +40532,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-2-4",
     "name": "Zapiekane grzanki z serkiem wiejskim i brokułem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 296,
@@ -40061,8 +40565,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -40070,15 +40575,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-2-5",
     "name": "Zapiekane grzanki z serkiem wiejskim i pieczarkami",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 296,
@@ -40101,24 +40608,27 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Odsącz nadmiar płynu z serka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-3-1",
     "name": "Zapiekane grzanki z tuńczykiem i pomidorem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40141,6 +40651,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz tuńczyka.",
       "Umyj i pokrój pomidora.",
@@ -40150,15 +40661,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-3-2",
     "name": "Zapiekane grzanki z tuńczykiem i ogórkiem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40181,6 +40694,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz tuńczyka.",
       "Umyj i pokrój ogórka.",
@@ -40190,15 +40704,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-3-3",
     "name": "Zapiekane grzanki z tuńczykiem i marchewką",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 267,
@@ -40221,6 +40737,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz tuńczyka.",
       "Obierz i zetrzyj marchew.",
@@ -40230,15 +40747,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-3-4",
     "name": "Zapiekane grzanki z tuńczykiem i brokułem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40261,6 +40780,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz tuńczyka.",
       "Ugotuj brokuł do miękkości i odcedź.",
@@ -40270,15 +40790,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-3-5",
     "name": "Zapiekane grzanki z tuńczykiem i pieczarkami",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40301,24 +40823,27 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz tuńczyka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-4-1",
     "name": "Zapiekane grzanki z jajkiem i pomidorem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40341,6 +40866,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Umyj i pokrój pomidora.",
@@ -40350,15 +40876,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-4-2",
     "name": "Zapiekane grzanki z jajkiem i ogórkiem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40381,6 +40909,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Umyj i pokrój ogórka.",
@@ -40390,15 +40919,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-4-3",
     "name": "Zapiekane grzanki z jajkiem i marchewką",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 267,
@@ -40421,6 +40952,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Obierz i zetrzyj marchew.",
@@ -40430,15 +40962,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-4-4",
     "name": "Zapiekane grzanki z jajkiem i brokułem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40461,6 +40995,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
       "Ugotuj brokuł do miękkości i odcedź.",
@@ -40470,15 +41005,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-4-5",
     "name": "Zapiekane grzanki z jajkiem i pieczarkami",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40501,24 +41038,27 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Ugotuj jajka na twardo, obierz i pokrój.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-5-1",
     "name": "Zapiekane grzanki z ciecierzycą i pomidorem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40541,6 +41081,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz ugotowaną ciecierzycę.",
       "Umyj i pokrój pomidora.",
@@ -40550,15 +41091,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-5-2",
     "name": "Zapiekane grzanki z ciecierzycą i ogórkiem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40581,6 +41124,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz ugotowaną ciecierzycę.",
       "Umyj i pokrój ogórka.",
@@ -40590,15 +41134,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-5-3",
     "name": "Zapiekane grzanki z ciecierzycą i marchewką",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 267,
@@ -40621,6 +41167,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz ugotowaną ciecierzycę.",
       "Obierz i zetrzyj marchew.",
@@ -40630,15 +41177,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-5-4",
     "name": "Zapiekane grzanki z ciecierzycą i brokułem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40661,6 +41210,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz ugotowaną ciecierzycę.",
       "Ugotuj brokuł do miękkości i odcedź.",
@@ -40670,15 +41220,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-5-5",
     "name": "Zapiekane grzanki z ciecierzycą i pieczarkami",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40701,24 +41253,27 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Odsącz ugotowaną ciecierzycę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-6-1",
     "name": "Zapiekane grzanki z tofu i pomidorem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40741,8 +41296,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -40750,15 +41306,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-6-2",
     "name": "Zapiekane grzanki z tofu i ogórkiem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40781,8 +41339,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
@@ -40790,15 +41349,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-6-3",
     "name": "Zapiekane grzanki z tofu i marchewką",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 267,
@@ -40821,8 +41382,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -40830,15 +41392,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-6-4",
     "name": "Zapiekane grzanki z tofu i brokułem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40861,8 +41425,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój tofu i podgrzej na patelni.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -40870,15 +41435,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-6-5",
     "name": "Zapiekane grzanki z tofu i pieczarkami",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -40901,24 +41468,27 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój tofu i podgrzej na patelni.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Pokrój tofu i podgrzej na patelni bez dodatkowego tłuszczu.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-7-1",
     "name": "Zapiekane grzanki z mozzarellą i pomidorem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 247,
@@ -40941,6 +41511,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Pokrój mozzarellę.",
       "Umyj i pokrój pomidora.",
@@ -40950,15 +41521,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-7-2",
     "name": "Zapiekane grzanki z mozzarellą i ogórkiem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 247,
@@ -40981,6 +41554,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Pokrój mozzarellę.",
       "Umyj i pokrój ogórka.",
@@ -40990,15 +41564,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-7-3",
     "name": "Zapiekane grzanki z mozzarellą i marchewką",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 238,
@@ -41021,6 +41597,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Pokrój mozzarellę.",
       "Obierz i zetrzyj marchew.",
@@ -41030,15 +41607,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-7-4",
     "name": "Zapiekane grzanki z mozzarellą i brokułem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 247,
@@ -41061,6 +41640,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Pokrój mozzarellę.",
       "Ugotuj brokuł do miękkości i odcedź.",
@@ -41070,15 +41650,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-7-5",
     "name": "Zapiekane grzanki z mozzarellą i pieczarkami",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 247,
@@ -41101,24 +41683,27 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
       "Pokrój mozzarellę.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-8-1",
     "name": "Zapiekane grzanki z kurczakiem i pomidorem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -41141,8 +41726,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -41150,15 +41736,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-8-2",
     "name": "Zapiekane grzanki z kurczakiem i ogórkiem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -41181,8 +41769,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
@@ -41190,15 +41779,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-8-3",
     "name": "Zapiekane grzanki z kurczakiem i marchewką",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 267,
@@ -41221,8 +41812,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -41230,15 +41822,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-8-4",
     "name": "Zapiekane grzanki z kurczakiem i brokułem",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -41261,8 +41855,9 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
@@ -41270,15 +41865,17 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "dinner-b02-7-8-5",
     "name": "Zapiekane grzanki z kurczakiem i pieczarkami",
     "category": "dinner",
-    "minutes": 25,
+    "minutes": 30,
     "difficulty": "easy",
     "servings": 1,
     "yieldGrams": 276,
@@ -41301,17 +41898,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Przygotuj pieczywo do zapiekania.",
-      "Pokrój świeżo ugotowanego kurczaka lub użyj ugotowanego mięsa przechowywanego w lodówce. Do ciepłego dania podgrzej mięso do 74°C.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ ugotowanego kurczaka. Użyj świeżo przygotowanego mięsa lub przechowywanego maksymalnie 3 dni w lodówce do 4°C. Do ciepłego dania podgrzej do 74°C.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41350,8 +41950,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41390,8 +41992,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41430,8 +42034,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41470,8 +42076,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41503,15 +42111,17 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
       "Rozgnieć twaróg.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41542,7 +42152,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -41550,8 +42160,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41582,7 +42194,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -41590,8 +42202,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41622,7 +42236,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -41630,8 +42244,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41662,7 +42278,7 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
-      "Odsącz nadmiar płynu z serka.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
@@ -41670,8 +42286,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41702,16 +42320,18 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Podgrzej ugotowaną kaszę.",
-      "Odsącz nadmiar płynu z serka.",
-      "Pokrój pieczarki i podduś do miękkości.",
+      "Wymieszaj odważony serek wraz z jego płynem.",
+      "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41750,8 +42370,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -41790,8 +42412,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   }
 ];
