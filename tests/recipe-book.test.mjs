@@ -43,3 +43,19 @@ for(const [name,fn] of cases)test(name,fn);
 
 test('catalog exposes no photo metadata',()=>assert.ok(catalog.every(x=>!Object.hasOwn(x,'photo'))));
 test('legacy photo metadata is ignored',()=>assert.ok(!Object.hasOwn(resolveRecipe({...recipe,photo:{path:'https://example.com/a.webp'}}),'photo')));
+
+// Legacy quantity field denotes the reference food unit; no density conversion or historical rewrite.
+import { BASIC_FOODS } from '../produkty-podstawowe.mjs';
+test('all catalog quantities use the reference food unit',()=>{
+ const foods=new Map(BASIC_FOODS.map(f=>[f.id,f]));
+ let count=0; const milkRecipes=new Set();
+ for(const r of catalog)for(const i of r.ingredients){
+  const food=foods.get(i.productId);assert.ok(food);assert.ok(['g','ml'].includes(food.unit));assert.equal(i.unit,food.unit);assert.ok(Number.isFinite(i.grams)&&i.grams>0);count++;
+  if(i.unit==='ml')milkRecipes.add(r.id);
+ }
+ assert.equal(count,4133);assert.equal(milkRecipes.size,44);
+});
+test('milk reference quantity uses per-100 ml nutrition without changing totals',()=>{
+ const r=findRecipe('banana-oats');const milk=r.ingredients.find(i=>i.productId==='base:milk-20');assert.equal(milk.unit,'ml');assert.equal(milk.grams,200);assert.equal(milk.kcal*milk.grams/100,100);
+ for(const k of ['kcal','protein','fat','carbs'])assert.ok(Math.abs(portion(r,2).totals[k]-2*r.ingredients.reduce((s,i)=>s+i.grams*i[k]/100,0)/r.servings)<1e-8);
+});

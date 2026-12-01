@@ -37,7 +37,7 @@ function updatePortion(){
   byId('recipeBookAdd').disabled=!p;
   if(!p){byId('recipeBookTotals').textContent='Wprowadź poprawną liczbę porcji.';byId('recipeBookIngredients').replaceChildren();return;}
   byId('recipeBookTotals').textContent=Math.round(p.totals.kcal)+' kcal · B '+nf.format(p.totals.protein)+' g · W '+nf.format(p.totals.carbs)+' g · T '+nf.format(p.totals.fat)+' g';
-  const items=byId('recipeBookIngredients');items.replaceChildren();selected.ingredients.forEach(i=>items.append(el('li',i.name+' — '+nf.format(i.grams*servings/selected.servings)+' '+(i.productId.startsWith('base:milk-')?'ml':'g'))));
+  const items=byId('recipeBookIngredients');items.replaceChildren();selected.ingredients.forEach(i=>items.append(el('li',i.name+' — '+nf.format(i.grams*servings/selected.servings)+' '+i.unit)));
   byId('recipeBookDate').textContent='Do dziennika: '+(globalThis.MojBilansRecipes?.getDate()??'—');
 }
 function back(){selected=null;byId('recipeBookDetails').hidden=true;byId('recipeBookResults').hidden=false;byId('recipeBookCategory').focus();}
