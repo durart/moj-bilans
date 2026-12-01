@@ -6,6 +6,9 @@ on:
       - 'preview/domain/kitchen-scale*.mjs'
       - 'preview/ui/kitchen-scale.mjs'
       - '.github/workflows/bluetooth-lab.yml'
+      - 'preview/index.html'
+      - 'preview/sw.js'
+      - 'release-tests/kitchen-scale-browser.mjs'
 permissions:
   contents: read
 jobs:
@@ -17,3 +20,21 @@ jobs:
         with:
           node-version: '22'
       - run: node --test preview/bluetooth-lab/decoder.test.mjs preview/bluetooth-lab/lifecycle.test.mjs preview/bluetooth-lab/scale-session.test.mjs
+  exact-preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --package-lock=false playwright@1.58.2 && npx playwright install --with-deps chromium
+      - name: Test committed preview without rebuilding
+        run: node release-tests/kitchen-scale-browser.mjs
+      - name: Confirm exact preview remains unchanged
+        run: git diff --exit-code -- preview/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kitchen-scale-exact-preview-${{ github.sha }}
+          path: preview/
+          if-no-files-found: error
