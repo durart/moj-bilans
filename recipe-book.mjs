@@ -8,7 +8,7 @@ let shown=24,selected=null;
 function filtered(){return filterRecipes({category:byId('recipeBookCategory').value,minutes:Number(byId('recipeBookTime').value),difficulty:byId('recipeBookDifficulty').value});}
 function photoNode(recipe){
   if(!recipe.photo)return null;
-  const image=el('img');image.src='./'+recipe.photo.path;image.alt=recipe.name;image.loading='lazy';image.decoding='async';
+  const image=el('img');image.src='./'+recipe.photo.path;image.alt=recipe.name+(recipe.photo.origin==='ai-generated'?' — ilustracja wygenerowana przez AI':'');image.loading='lazy';image.decoding='async';
   image.addEventListener('error',()=>{image.replaceWith(el('p','Zdjęcie niedostępne offline.','help'));},{once:true});
   return image;
 }
@@ -17,7 +17,7 @@ function list(){
   byId('recipeBookCount').textContent=rows.length+' przepisów z '+catalog.length+' roboczych';
   for(const r of rows.slice(0,shown)){
     const p=portion(r,1),button=el('button',undefined,'rb-card');button.type='button';
-    const image=photoNode(r);if(image)button.append(image);
+    const image=photoNode(r);if(image){button.append(image);if(r.photo.origin==='ai-generated')button.append(el('small',r.photo.label));}
     button.append(el('strong',r.name),el('span',categories[r.category]+' · '+r.minutes+' min · '+levels[r.difficulty]),el('span',Math.round(p.totals.kcal)+' kcal / porcja · orientacyjnie'));
     button.addEventListener('click',()=>detail(r.id));host.append(button);
   }
@@ -30,7 +30,7 @@ function detail(id){
   byId('recipeBookName').textContent=r.name;
   byId('recipeBookMeta').textContent=categories[r.category]+' · '+r.minutes+' min · '+levels[r.difficulty];
   const host=byId('recipeBookPhotoStatus');host.replaceChildren();
-  const image=photoNode(r);if(image)host.append(image,el('small','Zdjęcie poglądowe. Fot.: '+r.photo.author+' · '+r.photo.license+' · '+r.photo.source+' · '+r.photo.licenseUrl+' · '+r.photo.changes));
+  const image=photoNode(r);if(image)host.append(image,el('small',r.photo.origin==='ai-generated'?r.photo.label+' · '+r.photo.provider+' · '+r.photo.model+' · '+r.photo.source+' · '+r.photo.changes:'Zdjęcie poglądowe. Fot.: '+r.photo.author+' · '+r.photo.license+' · '+r.photo.source+' · '+r.photo.licenseUrl+' · '+r.photo.changes));
   else host.textContent='Zdjęcie w przygotowaniu — katalog roboczy.';
   byId('recipeBookStatus').textContent='';
   byId('recipeBookServings').value='1';
