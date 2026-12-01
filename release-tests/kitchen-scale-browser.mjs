@@ -15,6 +15,7 @@ try {
     const device=new EventTarget();device.name='MY_SCALE';
     device.gatt={connected:false,async connect(){this.connected=true;return this;},disconnect(){this.connected=false;},async getPrimaryService(){return {getCharacteristic:async()=>characteristic};}};
     Object.defineProperty(navigator,'bluetooth',{value:{requestDevice:async()=>device,getDevices:async()=>[device]}});
+    window.sendZeroFrame=()=>{characteristic.value=new DataView(Uint8Array.from([0xac,0x41,1,0,...Array(14).fill(0),0xa6,0xa7]).buffer);characteristic.dispatchEvent(new Event('characteristicvaluechanged'));};
     window.sendScaleFrame=()=>{characteristic.value=new DataView(Uint8Array.from([0xac,0x41,1,0,5,0x41,0xa0,...Array(11).fill(0),0xa6,0x8d]).buffer);characteristic.dispatchEvent(new Event('characteristicvaluechanged'));};
   });
   const page=await context.newPage();
@@ -33,6 +34,9 @@ try {
   await page.locator('.pfs-tabs [data-mode="manual"]').click();
   const before=await page.evaluate(()=>JSON.stringify(localStorage));
   await page.waitForFunction(()=>document.querySelector('#scaleStatus').textContent.includes('Połączono'));
+  await page.evaluate(()=>window.sendZeroFrame());
+  await page.waitForTimeout(900);
+  assert.notEqual(await page.locator('#productGrams').inputValue(),'0');
   await page.evaluate(()=>window.sendScaleFrame());
   assert.notEqual(await page.locator('#productGrams').inputValue(),'344');
   await page.waitForFunction(()=>document.querySelector('#productGrams').value==='344');
