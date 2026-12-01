@@ -45,3 +45,10 @@ const cases=[
 ['v7 future matching confirmation rejected',()=>assert.throws(()=>globalThis.MojBilansBackup.validateImport({app:'MojBilans',version:7,entries:[{id:'one',name:'Test',date:'2026-12-01',meal:'lunch',grams:100,nutrients:{kcal:100}}],custom:[],recent:[],dayConfirmations:['2026-12-01']},'2026-11-30'))]
 ];
 for(const [name,fn] of cases)test(name,fn);
+
+const aiPhoto={origin:'ai-generated',path:'assets/recipes/'+r.id+'.webp',label:'Ilustracja wygenerowana przez AI',review:'verified',rightsReview:'verified',provider:'Synthetic provider',model:'Synthetic model',source:'https://example.com/terms',author:'Synthetic test',changes:'WebP conversion',sha256:'b'.repeat(64)};
+test('AI illustration metadata accepted',()=>assert.ok(validPhoto(aiPhoto,r.id)));
+for(const [field,value] of Object.entries({label:'Photo',review:'pending',rightsReview:'pending',provider:'',model:'',source:'javascript:alert(1)',path:'assets/recipes/../a.webp',sha256:'bad',license:'CC0-1.0',licenseUrl:'https://example.com',origin:'unknown'})){
+  test('AI illustration rejects invalid '+field,()=>assert.equal(validPhoto({...aiPhoto,[field]:value},r.id),false));
+}
+test('AI illustration rejects missing rights review',()=>{const {rightsReview,...rest}=aiPhoto;assert.equal(validPhoto(rest,r.id),false);});
