@@ -498,14 +498,16 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Rozgrzej piekarnik do 200°C. Ziemniaki pokrój, wymieszaj z oliwą i piecz 30–35 minut.",
-      "Na ostatnie 15–20 minut dodaj łososia z cytryną; piecz do 63°C w środku."
+      "Odważ surowego łososia. Na ostatnie 15–20 minut dodaj rybę z cytryną; piecz do 63°C w środku."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -747,21 +749,23 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Podsmaż startą marchew na oliwie.",
-      "Dodaj bulion, passatę i ugotowaną soczewicę. Gotuj 10–15 minut."
+      "Dodaj bulion, passatę i odważoną po ugotowaniu soczewicę. Gotuj 10–15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
     "id": "cod-cauliflower",
     "name": "Dorsz z kalafiorem i ziemniakami",
     "category": "lunch",
-    "minutes": 35,
+    "minutes": 45,
     "difficulty": "medium",
     "servings": 1,
     "yieldGrams": 540,
@@ -785,15 +789,17 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ziemniaki i kalafior, odważ podane ilości po ugotowaniu.",
-      "Upiecz dorsza do 63°C w środku i odważ porcję.",
+      "Rozgrzej piekarnik i upiecz dorsza do 63°C w środku. Odważ 150 g po upieczeniu.",
       "Podaj z masłem na warzywach."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -1168,6 +1174,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Podgrzej odważone duszone pieczarki na oleju.",
       "Wlej roztrzepane jajka i smaż do pełnego ścięcia. Podaj z chlebem."
     ],
@@ -1175,8 +1182,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2072,14 +2081,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Podgrzej passatę na oliwie z pokrojonym dodatkiem. Wbij jajka i gotuj pod przykryciem do pełnego ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -2841,14 +2853,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Rozkrusz tofu. Rozdrobnij dodatek i duś na oleju do miękkości, dodaj tofu i podgrzej mieszając. Podaj z chlebem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3073,14 +3088,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Pokrój ugotowane ziemniaki i dodatek. Podsmaż na oleju do miękkości, zalej roztrzepanymi jajkami i smaż pod przykryciem na małym ogniu do pełnego ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -3993,14 +4011,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Rozdrobnij dodatek i duś na oleju do miękkości. Dodaj ugotowaną kaszę, wbij jajko i mieszaj do pełnego ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4357,14 +4378,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Przekrój bułkę. Rozdrobnij dodatek; brokuł ugotuj na parze, pieczarki podgrzej, tuńczyka odsącz. Ułóż na bułce z serem i zapiekaj w 190°C do roztopienia sera."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4724,8 +4748,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4767,8 +4793,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4805,8 +4833,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4848,8 +4878,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4886,8 +4918,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4929,8 +4963,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -4967,8 +5003,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5010,8 +5048,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5048,8 +5088,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5091,8 +5133,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5125,8 +5169,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5152,14 +5198,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości. Zmiksuj ciepły ryż ze skyrem i owocami."
+      "Ugotuj ryż w wodzie do miękkości, odcedź i krótko ostudź. Zmiksuj ze skyrem i umytymi owocami."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5192,8 +5240,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5219,14 +5269,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości. Zmiksuj ciepły ryż ze skyrem i owocami."
+      "Ugotuj ryż w wodzie do miękkości, odcedź i krótko ostudź. Zmiksuj ze skyrem i umytymi owocami."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5259,8 +5311,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5286,14 +5340,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości. Zmiksuj ciepły ryż ze skyrem i owocami."
+      "Ugotuj ryż w wodzie do miękkości, odcedź i krótko ostudź. Zmiksuj ze skyrem i umytymi owocami."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5326,8 +5382,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5353,14 +5411,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości. Zmiksuj ciepły ryż ze skyrem i owocami."
+      "Ugotuj ryż w wodzie do miękkości, odcedź i krótko ostudź. Zmiksuj ze skyrem i umytymi owocami."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5393,8 +5453,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5420,14 +5482,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Ugotuj ryż w wodzie do miękkości. Zmiksuj ciepły ryż ze skyrem i owocami."
+      "Ugotuj ryż w wodzie do miękkości, odcedź i krótko ostudź. Zmiksuj ze skyrem i umytymi owocami."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5460,8 +5524,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5491,14 +5557,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Zalej płatki niewielką ilością wrzątku, odstaw na 10 minut. Dodaj skyr, owoce i posiekane orzechy."
+      "Zalej płatki 70 ml wrzątku, odstaw na 10 minut. Dodaj skyr, umyte owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5531,8 +5599,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5562,14 +5632,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Zalej płatki niewielką ilością wrzątku, odstaw na 10 minut. Dodaj skyr, owoce i posiekane orzechy."
+      "Zalej płatki 70 ml wrzątku, odstaw na 10 minut. Dodaj skyr, umyte owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5602,8 +5674,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5633,14 +5707,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Zalej płatki niewielką ilością wrzątku, odstaw na 10 minut. Dodaj skyr, owoce i posiekane orzechy."
+      "Zalej płatki 70 ml wrzątku, odstaw na 10 minut. Dodaj skyr, umyte owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5673,8 +5749,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5704,14 +5782,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Zalej płatki niewielką ilością wrzątku, odstaw na 10 minut. Dodaj skyr, owoce i posiekane orzechy."
+      "Zalej płatki 70 ml wrzątku, odstaw na 10 minut. Dodaj skyr, umyte owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5744,8 +5824,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5775,14 +5857,16 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Zalej płatki niewielką ilością wrzątku, odstaw na 10 minut. Dodaj skyr, owoce i posiekane orzechy."
+      "Zalej płatki 70 ml wrzątku, odstaw na 10 minut. Dodaj skyr, umyte owoce i posiekane orzechy."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5819,8 +5903,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5862,8 +5948,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5900,8 +5988,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5943,8 +6033,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -5981,8 +6073,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6024,8 +6118,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6062,8 +6158,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6105,8 +6203,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6143,8 +6243,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6186,8 +6288,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6228,8 +6332,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6275,8 +6381,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6317,8 +6425,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6364,8 +6474,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6406,8 +6518,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6453,8 +6567,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6495,8 +6611,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6542,8 +6660,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6584,8 +6704,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6631,8 +6753,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6665,8 +6789,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6702,8 +6828,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6736,8 +6864,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6773,8 +6903,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6807,8 +6939,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6844,8 +6978,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6878,8 +7014,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6915,8 +7053,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6949,8 +7089,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -6986,8 +7128,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7740,8 +7884,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7779,8 +7925,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7813,8 +7961,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7852,8 +8002,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7886,8 +8038,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7925,8 +8079,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7959,8 +8115,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7998,8 +8156,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8032,8 +8192,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8071,8 +8233,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8105,8 +8269,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8146,8 +8312,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8180,8 +8348,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8221,8 +8391,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8255,8 +8427,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8296,8 +8470,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8330,8 +8506,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8371,8 +8549,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8405,8 +8585,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8446,8 +8628,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8477,6 +8661,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
     ],
@@ -8484,8 +8669,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8519,6 +8706,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
@@ -8527,8 +8715,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8558,6 +8748,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
     ],
@@ -8565,8 +8757,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8600,6 +8794,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
@@ -8608,8 +8804,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8639,6 +8837,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
     ],
@@ -8646,8 +8845,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8681,6 +8882,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
@@ -8689,8 +8891,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8720,6 +8924,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
     ],
@@ -8727,8 +8932,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8762,6 +8969,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
@@ -8770,8 +8978,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8801,6 +9011,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
     ],
@@ -8808,8 +9019,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8843,6 +9056,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
@@ -8851,8 +9065,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8882,15 +9098,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8924,7 +9142,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
@@ -8932,8 +9150,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -8963,15 +9183,18 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9005,7 +9228,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
@@ -9013,8 +9237,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9044,15 +9270,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9086,7 +9314,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
@@ -9094,8 +9322,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9125,15 +9355,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9167,7 +9399,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
@@ -9175,8 +9407,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9206,15 +9440,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9248,7 +9484,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
@@ -9256,8 +9492,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9679,8 +9917,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9722,8 +9962,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9753,6 +9995,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
       "Ugotuj jajka na twardo, ostudź i obierz.",
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
     ],
@@ -9760,8 +10003,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9795,6 +10040,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
       "Ugotuj jajka na twardo, ostudź i obierz.",
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
       "Podaj z dodatkowym pieczywem."
@@ -9803,8 +10049,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9841,8 +10089,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9884,8 +10134,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9922,8 +10174,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9965,8 +10219,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10003,8 +10259,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10046,8 +10304,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10462,15 +10722,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10504,7 +10766,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
@@ -10512,8 +10774,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10543,15 +10807,18 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10585,7 +10852,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
@@ -10593,8 +10861,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10624,15 +10894,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10666,7 +10938,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
@@ -10674,8 +10946,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10705,15 +10979,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10747,7 +11023,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
@@ -10755,8 +11031,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10786,15 +11064,17 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10828,7 +11108,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Pokrój dodatek i podsmaż do miękkości.",
+      "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
@@ -10836,8 +11116,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10874,8 +11156,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10917,8 +11201,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10948,6 +11234,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
       "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
     ],
@@ -10955,8 +11242,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10990,6 +11279,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
       "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
       "Podaj z dodatkowym pieczywem."
@@ -10998,8 +11288,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11036,8 +11328,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11079,8 +11373,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11117,8 +11413,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11160,8 +11458,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11198,8 +11498,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11241,8 +11543,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11272,6 +11576,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
     ],
@@ -11279,8 +11584,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11314,6 +11621,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
@@ -11322,8 +11630,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11353,6 +11663,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
     ],
@@ -11360,8 +11672,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11395,6 +11709,8 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
@@ -11403,8 +11719,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11434,6 +11752,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
     ],
@@ -11441,8 +11760,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11476,6 +11797,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
@@ -11484,8 +11806,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11515,6 +11839,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
     ],
@@ -11522,8 +11847,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11557,6 +11884,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
@@ -11565,8 +11893,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11596,6 +11926,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
     ],
@@ -11603,8 +11934,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -11638,6 +11971,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
@@ -11646,8 +11980,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12063,14 +12399,16 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
+      "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12105,15 +12443,17 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
+      "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12143,15 +12483,18 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
+      "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12185,16 +12528,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
+      "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12225,14 +12571,16 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
+      "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12267,15 +12615,17 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
+      "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12306,14 +12656,16 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
+      "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12348,15 +12700,17 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
+      "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12387,14 +12741,16 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
+      "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12429,15 +12785,17 @@ export const RECIPE_DRAFTS = [
     ],
     "instructions": [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Podsmaż pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
+      "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
