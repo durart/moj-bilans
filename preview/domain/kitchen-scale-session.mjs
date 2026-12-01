@@ -1,9 +1,9 @@
 import { decodeScaleFrame } from './kitchen-scale.mjs';
 
 export function createScaleSession({ bluetooth, onChange = () => {}, now = Date.now, schedule = setTimeout, cancel = clearTimeout }) {
-  let active = null, pending = false, timer, reading = null, fresh = false;
-  const emit = status => onChange({ status, reading, fresh, busy: pending, connected: !!active?.ready });
-  const invalidate = () => { cancel(timer); fresh = false; };
+  let active = null, pending = false, timer, reading = null, fresh = false, status = 'idle';
+  const emit = next => { status = next; onChange({ status, reading, fresh, busy: pending, connected: !!active?.ready }); };
+  const invalidate = () => { cancel(timer); timer = undefined; fresh = false; };
   function close(status = 'disconnected') {
     const old = active;
     active = null;
@@ -45,7 +45,7 @@ export function createScaleSession({ bluetooth, onChange = () => {}, now = Date.
         reading = { ...decoded, timestamp: now() };
         fresh = true;
         const captured = reading;
-        timer = schedule(() => { if (active === session && reading === captured) { fresh = false; emit('stale'); } }, 10000);
+        timer = schedule(() => { if (active === session && fresh && reading === captured) { fresh = false; emit('stale'); } }, 10000);
         emit('reading');
       };
       characteristic.addEventListener('characteristicvaluechanged', session.receive);
@@ -53,7 +53,7 @@ export function createScaleSession({ bluetooth, onChange = () => {}, now = Date.
       if (active !== session) return;
       session.ready = true;
     } catch { if (active === session) close('error'); }
-    finally { pending = false; emit(active === session && session.ready ? (fresh ? 'reading' : 'connected') : 'idle'); }
+    finally { pending = false; emit(active === session && session.ready && status === 'connecting' ? 'connected' : status); }
   }
   function getGrams() {
     return active?.ready && active.device.gatt.connected && fresh && reading &&
