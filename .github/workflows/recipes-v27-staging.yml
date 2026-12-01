@@ -34,5 +34,4 @@ jobs:
       - name: Check staging isolation and asset references
         run: node preview/verify-staging.mjs
       - name: Run existing regression tests
-        if: github.event_name != 'pull_request'
         run: npm test
