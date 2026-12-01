@@ -19,7 +19,7 @@ export function resolveRecipe(record){
   for(const item of record.ingredients){
     const food=foodMap.get(item?.productId);
     if(!food||!validNumber(item.grams,0.1,100000)||!keys.every(k=>validNumber(food[k],0,10000)))return null;
-    ingredients.push(Object.freeze({productId:item.productId,name:food.name,grams:item.grams,...Object.fromEntries(keys.map(k=>[k,food[k]]))}));
+    ingredients.push(Object.freeze({productId:item.productId,name:food.name,unit:food.unit,grams:item.grams,...Object.fromEntries(keys.map(k=>[k,food[k]]))}));
   }
   const {photo:legacyPhoto,...fields}=record;
   const resolved={...fields,ingredients:Object.freeze(ingredients),instructions:Object.freeze([...record.instructions])};
