@@ -33,3 +33,23 @@ test('unsupported and denied permission do not yield weight', async () => {
     await session.connect(); assert.equal(session.getGrams(), null); session.close();
   }
 });
+
+test('cancel pending chooser blocks overlapping attempt and ignores late result', async () => {
+  const sim = createSimulatedScale(); let resolve, calls=0;
+  const session=createScaleSession({bluetooth:{requestDevice:()=>{calls++;return new Promise(r=>resolve=r);}}});
+  const first=session.connect(); session.close(); await session.connect();
+  assert.equal(calls,1); resolve(await sim.bluetooth.requestDevice()); await first;
+  assert.equal(session.getGrams(),null);
+});
+test('permission failure remains visible after pending operation completes', async () => {
+  let state;
+  const session=createScaleSession({bluetooth:{requestDevice:async()=>{throw Error('denied');}},onChange:s=>state=s});
+  await session.connect(); assert.equal(state.status,'error'); assert.equal(state.busy,false);
+});
+test('cancel during GATT connection disconnects late completion', async () => {
+  const sim=createSimulatedScale(), device=await sim.bluetooth.requestDevice();
+  let resolve; device.gatt.connect=()=>new Promise(r=>resolve=()=>{device.gatt.connected=true;r(device.gatt);});
+  const session=createScaleSession({bluetooth:sim.bluetooth});
+  const pending=session.connect(); await Promise.resolve(); session.close(); resolve(); await pending;
+  assert.equal(device.gatt.connected,false); assert.equal(session.getGrams(),null);
+});
