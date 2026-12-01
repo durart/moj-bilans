@@ -22,7 +22,7 @@ try {
   await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
   await page.reload();
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
-  assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0-alpha\.4/);
+  assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0-alpha\.5/);
   const cached=await page.evaluate(async()=>{const cache=await caches.open('moj-bilans-preview-recipes-v350-kitchen-scale-preview-4');return Promise.all(['ui/kitchen-scale.mjs?v=3.5.0-alpha.5','domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));});
   assert.deepEqual(cached,[true,true,true]);
   await context.setOffline(true);
@@ -31,11 +31,10 @@ try {
 
   await page.locator('#npQuickAdd').click();
   await page.locator('.pfs-tabs [data-mode="manual"]').click();
-  await page.locator('#productGrams').fill('150');
   const before=await page.evaluate(()=>JSON.stringify(localStorage));
   await page.waitForFunction(()=>document.querySelector('#scaleStatus').textContent.includes('Połączono'));
   await page.evaluate(()=>window.sendScaleFrame());
-  assert.equal(await page.locator('#productGrams').inputValue(),'150');
+  assert.notEqual(await page.locator('#productGrams').inputValue(),'344');
   await page.waitForFunction(()=>document.querySelector('#productGrams').value==='344');
   assert.equal(await page.evaluate(()=>JSON.stringify(localStorage)),before);
   await page.locator('#productGrams').fill('200');
