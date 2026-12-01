@@ -15,7 +15,7 @@ export function createScaleSession({ bluetooth, onChange = () => {}, now = Date.
     }
     emit(status);
   }
-  async function connect() {
+  async function connect(rememberedDevice = null) {
     if (pending || active) return;
     if (!bluetooth) { emit('unsupported'); return; }
     pending = true;
@@ -24,7 +24,7 @@ export function createScaleSession({ bluetooth, onChange = () => {}, now = Date.
     active = session;
     emit('connecting');
     try {
-      const device = await bluetooth.requestDevice({ filters: [{ name: 'MY_SCALE' }], optionalServices: [0xffb0] });
+      const device = rememberedDevice || await bluetooth.requestDevice({ filters: [{ name: 'MY_SCALE' }], optionalServices: [0xffb0] });
       if (active !== session) return;
       session.device = device;
       session.disconnect = () => { if (active === session) close(); };
