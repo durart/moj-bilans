@@ -420,6 +420,7 @@
     </div>
     <form id="productForm" class="product-form hidden"><div class="pfs-product-top"><span class="selected-tag" id="productSource">Produkt</span><span class="pfs-verification" id="pfsVerification">Sprawdź wartości na etykiecie</span></div><div id="ownBarcodeFields" class="hidden"><label class="field-label">Kod kreskowy (opcjonalnie)<input id="ownBarcode" type="text" inputmode="numeric" maxlength="14" placeholder="8–14 cyfr" autocomplete="off"/></label><button id="ownScanButton" type="button" class="secondary-button wide">▣ Zeskanuj kod kreskowy</button><div id="ownCameraSlot"></div></div><label class="field-label">Nazwa produktu<input id="productName" required maxlength="100" placeholder="Np. gotowana pierś z kurczaka" /></label>
       <div class="field-row pfs-portions-row"><label class="field-label">Ilość <span>g / ml</span><input type="number" id="productGrams" min="0.1" max="100000" step="0.1" value="100" required inputmode="decimal" /></label><label class="field-label">Do posiłku<select id="productMeal"><option value="breakfast">Śniadanie</option><option value="lunch">Obiad</option><option value="dinner">Kolacja</option><option value="snack">Przekąski</option></select></label></div>
+      <div id="kitchenScale" hidden><p class="help">Opcjonalna waga kuchenna Bluetooth (g, nie ml).</p><button id="scaleConnect" type="button" class="secondary-button">Połącz z wagą</button> <button id="scaleDisconnect" type="button" class="flat-button" disabled>Rozłącz</button> <button id="scaleApply" type="button" class="secondary-button" disabled>Pobierz gramaturę</button><p id="scaleStatus" role="status" class="help"></p></div>
       <div class="pfs-portion-heading"><strong>Szybki wybór porcji</strong><small id="pfsPortionHint">Możesz wpisać dowolną gramaturę.</small></div><div class="np-portion-preset pfs-portion-presets" role="group" aria-label="Szybkie ustawienie gramatury">
         <span>Porcja:</span><button type="button" data-np-grams="50">50 g</button><button type="button" data-np-grams="100">100 g</button><button type="button" data-np-grams="150">150 g</button><button type="button" data-np-grams="200">200 g</button>
       </div><p class="np-portion-note">Podawaj masę w g lub ml. Nie przeliczamy na sztuki bez potwierdzonej masy pojedynczej sztuki.</p>
@@ -456,5 +457,6 @@
   <script type="module" src="./recipe-book.mjs?v=3.4.1"></script>
   <script src="./np-ui.js?v=np2.1.0" defer></script>
   <script src="./pwa-updater.js?v=2.7.1" defer></script>
+<script type="module" src="./ui/kitchen-scale.mjs?v=3.5.0-alpha.3"></script>
 </body>
 </html>
