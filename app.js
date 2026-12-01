@@ -155,7 +155,8 @@
     const confirmed = (state.dayConfirmations ?? []).includes(state.selectedDate);
     $('#dayConfirmation').textContent = confirmed ? 'Cofnij potwierdzenie dnia' : 'Potwierdź kompletny dzień';
     $('#dayConfirmation').setAttribute('aria-pressed', String(confirmed));
-    $('#dayConfirmation').disabled = !!storageFault || state.selectedDate > todayKey() || !current.length;
+    $('#dayConfirmation').disabled = !!storageFault || (!confirmed && (state.selectedDate > todayKey() || !current.length));
+    $('#futureConfirmationRepair').hidden = !(state.dayConfirmations ?? []).some(date => date > todayKey());
     $('#dayConfirmationStatus').textContent = confirmed ? 'Dzień potwierdzony. Zmiana posiłków cofnie potwierdzenie.' : current.length ? 'Dzień niepotwierdzony.' : 'Brak wpisów żywieniowych.';
     const eaten = Math.round(totals.kcal), remaining = Math.round(state.goals.kcal - totals.kcal);
     $('#caloriesUsed').textContent = nf.format(eaten);
@@ -412,6 +413,14 @@
     removeRecipe: id => commitMutation(draft => {
       draft.recipes = draft.recipes.filter(recipe => recipe.id !== id);
     }),
+    addCatalogPortion: ({id,servings,meal,date}) => {
+      if(storageFault||date!==state.selectedDate||!normalizedDate(date)||!mealValid(meal))return false;
+      const book=globalThis.MojBilansRecipeBook,recipe=book?.findRecipe(id),portion=book?.portion(recipe,servings);
+      if(!recipe||!portion)return false;
+      const entry={id:productId(),name:recipe.name,grams:portion.grams,nutrients:portion.nutrients,meal,date,source:'recipe',recipeId:'catalog:'+recipe.id,verification:'estimated-generic',isEstimate:true};
+      if(!commitMutation(draft=>draft.entries.push(entry)))return false;
+      renderAll();return true;
+    },
     addPortion: ({ recipeId, grams, meal, date }) => {
       const recipe = state.recipes.find(item => item.id === recipeId);
       const portion = Number(grams);
@@ -419,7 +428,8 @@
           !Number.isFinite(portion) || portion <= 0 || portion > 100000) return false;
       const nutrients = nutrientsPer100(recipe);
       const entry = { id: productId(), name: recipe.name, grams: portion,
-        nutrients, meal, date, source: 'recipe', recipeId };
+        nutrients, meal, date, source: 'recipe', recipeId,
+        verification: recipe.verification === 'recipe-explicit-values' ? 'recipe-explicit-values' : 'recipe-unverified', isEstimate: recipe.verification !== 'recipe-explicit-values' || recipe.ingredients.some(item => item.isEstimate) };
       if (!commitMutation(draft => draft.entries.push(entry))) return false;
       renderAll();
       return true;
@@ -957,6 +967,7 @@
     try {
       const expectedRaw = writeGuard.assertCurrent();
        if (storageFault) throw Error('Dziennik jest nieczytelny. Przywracanie zablokowane, aby nie nadpisać oryginalnej pamięci.');
+      window.MojBilansBackup.validateImport(payload, todayKey());
       window.MojBilansBackup.serialize(payload);
       if (payload.app !== 'MojBilans' || !Array.isArray(payload.entries) || !Array.isArray(payload.custom) || !Array.isArray(payload.recent)) throw Error('To nie jest prawidłowy plik Mój Bilans.');
       if (payload.entries.length > 20000 || payload.custom.length > 5000 || payload.recent.length > 5000) throw Error('Zbyt duży zestaw danych.');
@@ -1558,6 +1569,7 @@
     }
   }
   function validateBackupPreview(data) {
+    window.MojBilansBackup.validateImport(data, todayKey());
     window.MojBilansBackup.serialize(data);
     if (!data || data.app !== 'MojBilans' || !Array.isArray(data.entries) || !Array.isArray(data.custom) || !Array.isArray(data.recent)) {
       throw Error('To nie jest prawidłowy plik kopii Mój Bilans.');
@@ -1647,6 +1659,10 @@
   }
 
   function bind() {
+    $('#futureConfirmationRepair').addEventListener('click', () => {
+      if (!confirm('Usunąć wyłącznie potwierdzenia przyszłych dni? Posiłki i inne dane pozostaną bez zmian.')) return;
+      if (commitMutation(draft => { draft.dayConfirmations = (draft.dayConfirmations ?? []).filter(date => date <= todayKey()); })) renderAll();
+    });
     $('#dayConfirmation').addEventListener('click', () => {
       const date = state.selectedDate, confirmed = (state.dayConfirmations ?? []).includes(date);
       if (!confirmed && !confirm('Czy wszystkie posiłki i napoje kaloryczne tego dnia zostały zapisane?')) return;

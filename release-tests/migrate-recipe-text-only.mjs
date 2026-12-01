@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync} from 'node:fs';
+const path='data/recipe-book-pilot.mjs';
+const source=readFileSync(path,'utf8');
+const rows=JSON.parse(source.slice(source.indexOf('['),source.lastIndexOf(']')+1));
+assert.equal(rows.length,1000);
+assert.equal(new Set(rows.map(r=>r.id)).size,1000);
+const clean=rows.map(({photo,...r})=>r);
+for(const category of ['breakfast','lunch','dinner'])assert.equal(clean.filter(r=>r.category===category).length,category==='lunch'?400:300);
+assert.ok(clean.every(r=>r.provenance?.review==='verified'));
+const output='// Text-only recipe catalog; editorial provenance retained.\nexport const RECIPE_DRAFTS = '+JSON.stringify(clean,null,2)+';\n';
+if(process.argv.includes('--check'))assert.equal(source,output);else writeFileSync(path,output);
+console.log('PASS 1000 unique reviewed recipes; text-only catalog');

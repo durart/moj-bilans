@@ -1,0 +1,61 @@
+name: Recipe Book content qualification
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'data/recipe-book-pilot.mjs'
+      - 'domain/recipe-book.mjs'
+      - 'release-tests/audit-recipe-source.py'
+      - 'release-tests/audit-recipe-nutrition.mjs'
+      - 'release-tests/verify-recipe-book-release.mjs'
+      - '.github/workflows/recipe-book-content.yml'
+permissions:
+  contents: read
+jobs:
+  nutrition-audit:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Audit all recipe portions
+        run: node release-tests/audit-recipe-nutrition.mjs recipe-nutrition-audit.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recipe-nutrition-audit
+          path: recipe-nutrition-audit.json
+          if-no-files-found: error
+          retention-days: 30
+  release-gate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Require 1000 reviewed recipes
+        run: npm run verify:recipe-book-release
+  source-export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Export pinned metric records
+        run: python3 release-tests/audit-recipe-source.py
+      - name: Verify exported records
+        run: |
+          python3 -c 'import json; from pathlib import Path; rows=json.loads(Path("recipe-source-audit/metric-records.json").read_text()); assert len(rows)==44; assert all(r["source_record"]["id"]==r["polish_record"]["id"]==r["id"] and r["review"]=="pending" for r in rows); print("Verified 44 source records")'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recipe-metric-records
+          path: recipe-source-audit/
+          if-no-files-found: error
+          retention-days: 30

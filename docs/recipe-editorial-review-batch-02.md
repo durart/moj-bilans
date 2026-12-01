@@ -1,0 +1,75 @@
+# Editorial review batch 02
+2026-12-01. Desk review only; estimated yields, no cooking trials.
+
+- breakfast-b01-1-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-1-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-1-3: hold — confirm cooked mushroom reference
+- breakfast-b01-1-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-1-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-2-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-2-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-2-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-2-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-2-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-3-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-3-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-3-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-3-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-3-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-4-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-4-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-4-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-4-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-4-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-5-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-5-2: hold — confirm cooked mushroom reference
+- breakfast-b01-5-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-5-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-5-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-6-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-6-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-6-3: hold — confirm cooked mushroom reference
+- breakfast-b01-6-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-6-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-7-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-7-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-7-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-7-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-7-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-8-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-8-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-8-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-8-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-8-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-9-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-9-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-9-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-9-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-9-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-10-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-10-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-10-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-10-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-10-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-11-1: hold — confirm cooked mushroom reference
+- breakfast-b01-11-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-11-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-11-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-11-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-12-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-12-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-12-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-12-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-12-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-13-1: hold — confirm cooked mushroom reference
+- breakfast-b01-13-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-13-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-13-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-13-5: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-14-1: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-14-2: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-14-3: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-14-4: accepted — ingredients, preparation, time and estimated yield reviewed
+- breakfast-b01-14-5: accepted — ingredients, preparation, time and estimated yield reviewed
+
+Pilot toast accepted after preheat correction. Salmon time corrected but fish reference remains pending. Lentil, cod and mushroom reference checks remain pending.

@@ -1,5 +1,5 @@
 // Rebuild the existing preview using exactly the release code and local assets.
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync, rmSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { releaseVersion, cacheRevision, previewRevision } from './release-tests/release-contract.mjs';
 const worker = readFileSync('sw.js', 'utf8');
@@ -10,6 +10,8 @@ for (const file of files) {
   mkdirSync(dirname('preview/' + file), { recursive: true });
   copyFileSync(file, 'preview/' + file);
 }
+// Remove obsolete recipe media from previous preview builds.
+rmSync('preview/assets/recipes', { recursive: true, force: true });
 // Bump only the preview Service Worker cache; production assets remain unchanged.
 const revision = cacheRevision(worker);
 const previewWorker = worker.replace("const CACHE = PREFIX + '" + revision + "';", "const CACHE = PREFIX + '" + previewRevision(revision) + "';");
