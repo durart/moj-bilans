@@ -38,6 +38,8 @@ try {
   await page.waitForTimeout(900);
   assert.notEqual(await page.locator('#productGrams').inputValue(),'0');
   await page.evaluate(()=>window.sendScaleFrame());
+  await page.waitForTimeout(150);
+  await page.evaluate(()=>window.sendScaleFrame());
   assert.notEqual(await page.locator('#productGrams').inputValue(),'344');
   await page.waitForFunction(()=>document.querySelector('#productGrams').value==='344');
   assert.equal(await page.evaluate(()=>JSON.stringify(localStorage)),before);
