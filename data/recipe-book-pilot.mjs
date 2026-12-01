@@ -7164,8 +7164,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7201,8 +7203,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7235,8 +7239,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7272,8 +7278,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7306,8 +7314,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7343,8 +7353,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7377,8 +7389,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7414,8 +7428,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7448,8 +7464,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7485,8 +7503,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7519,8 +7539,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7558,8 +7580,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7592,8 +7616,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7631,8 +7657,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7665,8 +7693,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7704,8 +7734,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7738,8 +7770,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7777,8 +7811,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7811,8 +7847,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -7850,8 +7888,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9532,8 +9572,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9571,8 +9613,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9602,6 +9646,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek odważonych po duszeniu bez tłuszczu.",
       "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
     ],
@@ -9609,8 +9654,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9640,6 +9687,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek odważonych po duszeniu bez tłuszczu.",
       "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
       "Podaj z dodatkowym pieczywem."
@@ -9648,8 +9696,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9686,8 +9736,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9725,8 +9777,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9763,8 +9817,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9802,8 +9858,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9840,8 +9898,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -9871,16 +9931,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Podgrzej odważone ugotowane ziemniaki.",
       "Rozgnieć ugotowaną odsączoną ciecierzycę z odmierzoną oliwą.",
-      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
+      "Pokrój pomidora lub szynkę, zgodnie z listą składników.",
+      "Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10344,8 +10407,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10383,8 +10448,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10414,6 +10481,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek odważonych po duszeniu bez tłuszczu.",
       "Rozgnieć tofu z oliwą, opiecz pieczywo.",
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
     ],
@@ -10421,8 +10489,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10452,6 +10522,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek odważonych po duszeniu bez tłuszczu.",
       "Rozgnieć tofu z oliwą, opiecz pieczywo.",
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
       "Podaj z dodatkowym pieczywem."
@@ -10460,8 +10531,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10498,8 +10571,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10537,8 +10612,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10575,8 +10652,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10614,8 +10693,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10652,8 +10733,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -10683,16 +10766,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Podgrzej odważone ugotowane ziemniaki.",
       "Rozgnieć tofu z odmierzoną oliwą.",
-      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
+      "Pokrój pomidora lub szynkę, zgodnie z listą składników.",
+      "Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12020,8 +12106,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12051,16 +12139,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Podgrzej odważone ugotowane ziemniaki.",
       "Rozgnieć ugotowaną odsączoną fasolę z odmierzoną oliwą.",
-      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
+      "Pokrój pomidora lub szynkę, zgodnie z listą składników.",
+      "Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12090,6 +12181,7 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Użyj pieczarek odważonych po duszeniu bez tłuszczu.",
       "Rozgnieć ugotowaną fasolę z oliwą.",
       "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
     ],
@@ -12097,8 +12189,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12128,16 +12222,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Podgrzej odważone ugotowane ziemniaki.",
       "Rozgnieć ugotowaną odsączoną fasolę z odmierzoną oliwą.",
-      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
+      "Odważ wcześniej uduszone bez tłuszczu pieczarki i podgrzej.",
+      "Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12174,8 +12271,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12205,16 +12304,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Podgrzej odważone ugotowane ziemniaki.",
       "Rozgnieć ugotowaną odsączoną fasolę z odmierzoną oliwą.",
-      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
+      "Ugotuj brokuł do miękkości.",
+      "Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12251,8 +12353,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12282,16 +12386,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Podgrzej odważone ugotowane ziemniaki.",
       "Rozgnieć ugotowaną odsączoną fasolę z odmierzoną oliwą.",
-      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
+      "Umyj i zetrzyj marchew.",
+      "Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12328,8 +12435,10 @@ export const RECIPE_DRAFTS = [
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12359,16 +12468,19 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
-      "Podgrzej ugotowane ziemniaki i przekrój na połówki.",
+      "Podgrzej odważone ugotowane ziemniaki.",
       "Rozgnieć ugotowaną odsączoną fasolę z odmierzoną oliwą.",
-      "Rozdrobnij dodatek; pieczarki podduś z odrobiną wody, brokuł ugotuj, marchew zetrzyj, pomidora lub gotową szynkę pokrój. Nałóż pastę i dodatek na ziemniaki."
+      "Pokrój pomidora lub szynkę, zgodnie z listą składników.",
+      "Nałóż pastę i dodatek na ziemniaki."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12825,17 +12937,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12865,17 +12980,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12905,17 +13023,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12945,17 +13066,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -12985,17 +13109,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13025,17 +13152,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13065,17 +13195,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13105,17 +13238,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13145,17 +13281,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13185,17 +13324,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13225,17 +13367,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13265,17 +13410,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13305,17 +13453,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13345,17 +13496,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13385,17 +13539,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13425,17 +13582,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13465,17 +13625,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13505,17 +13668,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13545,17 +13711,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13585,17 +13754,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13625,17 +13797,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13665,17 +13840,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13705,17 +13883,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13745,17 +13926,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13785,17 +13969,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13825,17 +14012,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13865,17 +14055,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13905,17 +14098,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13945,17 +14141,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -13985,17 +14184,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14025,17 +14227,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14065,17 +14270,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14105,17 +14313,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14145,17 +14356,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14185,17 +14399,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14225,17 +14442,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14265,17 +14485,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14305,17 +14528,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14345,17 +14571,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14385,17 +14614,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14425,17 +14657,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14465,17 +14700,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14505,17 +14743,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14545,17 +14786,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14585,17 +14829,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14625,17 +14872,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14665,17 +14915,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14705,17 +14958,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14745,17 +15001,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14785,17 +15044,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14825,17 +15087,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14865,17 +15130,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14905,17 +15173,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14945,17 +15216,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -14985,17 +15259,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15025,17 +15302,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15065,17 +15345,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15105,17 +15388,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15145,17 +15431,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15185,17 +15474,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15225,17 +15517,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15265,17 +15560,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15305,17 +15603,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15345,17 +15646,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15385,17 +15689,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15425,17 +15732,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15465,17 +15775,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15505,17 +15818,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15545,17 +15861,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15585,17 +15904,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15625,17 +15947,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15665,17 +15990,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15705,17 +16033,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15745,17 +16076,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15785,17 +16119,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15825,17 +16162,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15865,17 +16205,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15905,17 +16248,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15945,17 +16291,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -15985,17 +16334,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16025,17 +16377,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16065,17 +16420,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16105,17 +16463,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16145,17 +16506,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16185,17 +16549,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16225,17 +16592,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16265,17 +16635,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16305,17 +16678,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16345,17 +16721,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16385,17 +16764,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16425,17 +16807,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16465,17 +16850,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16505,17 +16893,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16545,17 +16936,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16585,17 +16979,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16625,17 +17022,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16665,17 +17065,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16705,17 +17108,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16745,17 +17151,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16785,17 +17194,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16825,17 +17237,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16865,17 +17280,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16905,17 +17323,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16945,17 +17366,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -16985,17 +17409,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17025,17 +17452,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17065,17 +17495,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17105,17 +17538,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17145,17 +17581,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17185,17 +17624,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17225,17 +17667,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17265,17 +17710,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17305,17 +17753,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17345,17 +17796,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17385,17 +17839,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17425,17 +17882,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17465,17 +17925,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17505,17 +17968,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17545,17 +18011,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Podgrzej ugotowaną kaszę.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17585,17 +18054,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17625,17 +18097,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17665,17 +18140,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17705,17 +18183,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17745,17 +18226,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17785,17 +18269,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17825,17 +18312,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17865,17 +18355,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17905,17 +18398,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17945,17 +18441,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -17985,17 +18484,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18025,17 +18527,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18065,17 +18570,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18105,17 +18613,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18145,17 +18656,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18185,17 +18699,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18225,17 +18742,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18265,17 +18785,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18305,17 +18828,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18345,17 +18871,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18385,17 +18914,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18425,17 +18957,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18465,17 +19000,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18505,17 +19043,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18545,17 +19086,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18585,17 +19129,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18625,17 +19172,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18665,17 +19215,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18705,17 +19258,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18745,17 +19301,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18785,17 +19344,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18825,17 +19387,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18865,17 +19430,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18905,17 +19473,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18945,17 +19516,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -18985,17 +19559,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19025,17 +19602,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19065,17 +19645,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19105,17 +19688,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19145,17 +19731,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz ziemniaki, ugotuj do miękkości i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19185,17 +19774,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19225,17 +19817,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19265,17 +19860,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19305,17 +19903,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19345,17 +19946,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19385,17 +19989,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19425,17 +20032,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19465,17 +20075,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19505,17 +20118,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19545,17 +20161,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19585,17 +20204,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19625,17 +20247,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19665,17 +20290,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19705,17 +20333,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19745,17 +20376,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Podaj przygotowane składniki razem."
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19785,17 +20419,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Podaj przygotowane składniki razem."
+      "Osusz tofu, pokrój i zrumień.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19825,17 +20462,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Podaj przygotowane składniki razem."
+      "Osusz tofu, pokrój i zrumień.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19865,17 +20505,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Podaj przygotowane składniki razem."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Osusz tofu, pokrój i zrumień.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19905,17 +20548,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Podaj przygotowane składniki razem."
+      "Osusz tofu, pokrój i zrumień.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19945,17 +20591,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Podaj przygotowane składniki razem."
+      "Osusz tofu, pokrój i zrumień.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -19985,17 +20634,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20025,17 +20677,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20065,17 +20720,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20105,17 +20763,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20145,17 +20806,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20185,17 +20849,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20225,17 +20892,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20265,17 +20935,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20305,17 +20978,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20345,17 +21021,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz ugotowaną fasolę i podgrzej.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20385,17 +21064,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20425,17 +21107,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20465,17 +21150,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Podaj przygotowane składniki razem."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20505,17 +21193,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20545,17 +21236,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Podaj przygotowane składniki razem."
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20585,17 +21279,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Podaj przygotowane składniki razem."
+      "Usmaż jajka do pełnego ścięcia.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20625,17 +21322,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Podaj przygotowane składniki razem."
+      "Usmaż jajka do pełnego ścięcia.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20665,17 +21365,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Podaj przygotowane składniki razem."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż jajka do pełnego ścięcia.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20705,17 +21408,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Podaj przygotowane składniki razem."
+      "Usmaż jajka do pełnego ścięcia.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20745,17 +21451,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Opiecz pieczywo na suchej patelni.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Podaj przygotowane składniki razem."
+      "Usmaż jajka do pełnego ścięcia.",
+      "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20789,17 +21498,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20833,17 +21545,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20877,17 +21592,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20921,17 +21639,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -20965,17 +21686,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21009,17 +21733,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21053,17 +21780,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21097,17 +21827,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21141,17 +21874,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21185,17 +21921,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21229,17 +21968,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21273,17 +22015,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21317,17 +22062,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21361,17 +22109,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21405,17 +22156,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21449,17 +22203,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21493,17 +22250,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21537,17 +22297,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21581,17 +22344,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21625,17 +22391,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21669,17 +22438,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21713,17 +22485,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21757,17 +22532,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21801,17 +22579,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21845,17 +22626,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21889,17 +22673,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21933,17 +22720,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -21977,17 +22767,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22021,17 +22814,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22065,17 +22861,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22109,17 +22908,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22153,17 +22955,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22197,17 +23002,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22241,17 +23049,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22285,17 +23096,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22329,17 +23143,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22373,17 +23190,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22417,17 +23237,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22461,17 +23284,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22505,17 +23331,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Obierz i pokrój ziemniaki, zalej odmierzoną porcją bulionu i gotuj 15–20 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22549,17 +23378,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22593,17 +23426,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22637,17 +23474,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22681,17 +23522,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22725,17 +23570,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22769,17 +23618,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22813,17 +23666,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22857,17 +23714,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22901,17 +23762,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22945,17 +23810,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -22989,17 +23858,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23033,17 +23906,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23077,17 +23954,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23121,17 +24002,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23165,17 +24050,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23209,17 +24098,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23253,17 +24146,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23297,17 +24194,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23341,17 +24242,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23385,17 +24290,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23429,17 +24338,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23473,17 +24386,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23517,17 +24434,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23561,17 +24482,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23605,17 +24530,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23649,17 +24578,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23693,17 +24626,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23737,17 +24674,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23781,17 +24722,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23825,17 +24770,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23869,17 +24818,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23913,17 +24866,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -23957,17 +24914,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24001,17 +24962,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24045,17 +25010,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24089,17 +25058,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24133,17 +25106,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24177,17 +25154,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24221,17 +25202,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24265,17 +25250,21 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 180°C.",
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj makaron al dente i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24305,17 +25294,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24345,17 +25337,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24385,17 +25380,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24425,17 +25423,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24465,17 +25466,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24505,17 +25509,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24545,17 +25552,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24585,17 +25595,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24625,17 +25638,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24665,17 +25681,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24705,17 +25724,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24745,17 +25767,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24785,17 +25810,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24825,17 +25853,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24865,17 +25896,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24905,17 +25939,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Osusz tofu, pokrój i zrumień.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24945,17 +25982,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Osusz tofu, pokrój i zrumień.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -24985,17 +26025,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Osusz tofu, pokrój i zrumień.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25025,17 +26068,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Osusz tofu, pokrój i zrumień.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25065,17 +26111,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Osusz tofu, pokrój i zrumień.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25105,17 +26154,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25145,17 +26197,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25185,17 +26240,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25225,17 +26283,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25265,17 +26326,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25305,17 +26369,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz ugotowaną fasolę i podgrzej.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25345,17 +26412,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz ugotowaną fasolę i podgrzej.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25385,17 +26455,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25425,17 +26498,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz ugotowaną fasolę i podgrzej.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25465,17 +26541,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz ugotowaną fasolę i podgrzej.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25505,17 +26584,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25545,17 +26627,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25585,17 +26670,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25625,17 +26713,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25665,17 +26756,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25705,17 +26799,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Usmaż jajka do pełnego ścięcia.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25745,17 +26842,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Usmaż jajka do pełnego ścięcia.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25785,17 +26885,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż jajka do pełnego ścięcia.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25825,17 +26928,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Usmaż jajka do pełnego ścięcia.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25865,17 +26971,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotowaną kaszę ostudź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
-      "Ostudź przygotowane składniki krótko, połącz z kaszą i ewentualną niewykorzystaną częścią odmierzonego oleju. Podaj od razu."
+      "Usmaż jajka do pełnego ścięcia.",
+      "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25909,17 +27018,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25953,17 +27065,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -25997,17 +27112,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26041,17 +27159,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26085,17 +27206,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26129,17 +27253,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26173,17 +27300,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26217,17 +27347,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26261,17 +27394,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26305,17 +27441,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26349,17 +27488,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26393,17 +27535,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26437,17 +27582,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26481,17 +27629,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26525,17 +27676,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26569,17 +27723,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26613,17 +27770,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26657,17 +27817,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26701,17 +27864,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26745,17 +27911,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26789,17 +27958,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26833,17 +28005,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26877,17 +28052,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26921,17 +28099,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -26965,17 +28146,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27009,17 +28193,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27053,17 +28240,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27097,17 +28287,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27141,17 +28334,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27185,17 +28381,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27229,17 +28428,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27273,17 +28475,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27317,17 +28522,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27361,17 +28569,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27405,17 +28616,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
+      "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27449,17 +28663,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27493,17 +28710,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój marchew i duś do miękkości.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27537,17 +28757,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27581,17 +28804,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27625,17 +28851,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Odmierz 10 g oleju. Użyj części do smażenia lub duszenia, a niewykorzystaną resztę dodaj do gotowego dania.",
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podgrzej ugotowany kalafior.",
-      "Rozdziel odmierzone 10 g oleju między etapy wymagające smażenia; nie dodawaj kolejnej porcji tłuszczu. Usmaż jajka do pełnego ścięcia.",
+      "Usmaż jajka do pełnego ścięcia.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27665,17 +28894,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27705,17 +28937,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27745,17 +28980,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27785,17 +29023,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27825,17 +29066,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27865,17 +29109,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27905,17 +29152,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27945,17 +29195,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -27985,17 +29238,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28025,17 +29281,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
+      "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28065,17 +29324,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28105,17 +29367,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28145,17 +29410,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28185,17 +29453,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28225,17 +29496,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Usmaż łososia do osiągnięcia 63°C wewnątrz.",
+      "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28265,17 +29539,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28305,17 +29582,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28345,17 +29625,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Osusz tofu, pokrój i zrumień.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28385,17 +29668,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28425,17 +29711,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Osusz tofu, pokrój i zrumień.",
+      "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28465,17 +29754,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28505,17 +29797,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28545,17 +29840,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28585,17 +29883,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28625,17 +29926,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podgrzej ugotowany kalafior.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną ciecierzycę i podgrzej.",
+      "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28665,17 +29969,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Podziel brokuł na różyczki i ugotuj do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28705,17 +30012,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój marchew i duś do miękkości.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28745,17 +30055,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
-      "Pokrój pieczarki i podsmaż do odparowania wody.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odważ pieczarki po wcześniejszym duszeniu bez tłuszczu i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
@@ -28785,17 +30098,20 @@ export const RECIPE_DRAFTS = [
       }
     ],
     "instructions": [
+      "Rozgrzej piekarnik do 200°C. Z odmierzonego oleju przeznacz 5 g na ziemniaki, resztę na pozostałe składniki lub gotowe danie.",
       "Pokrój ziemniaki, wymieszaj z 5 g odmierzonego oleju i piecz w 200°C przez 30–40 minut do miękkości.",
       "Pokrój pomidory i podduś kilka minut.",
-      "Pozostałe 5 g oleju wykorzystaj do obróbki pozostałych składników. Odsącz ugotowaną fasolę i podgrzej.",
+      "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
     "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
-      "review": "pending",
-      "nutrition": "Existing local reference food catalog; estimated"
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial family desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-01"
     }
   },
   {
