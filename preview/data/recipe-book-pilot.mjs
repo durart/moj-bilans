@@ -1,4 +1,4 @@
-// Original draft recipes; editorial review pending. Photo rights recorded individually.
+// Text-only recipe catalog; editorial provenance retained.
 export const RECIPE_DRAFTS = [
   {
     "id": "banana-oats",
@@ -26,16 +26,6 @@ export const RECIPE_DRAFTS = [
       "Płatki zalej mlekiem i gotuj 5–7 minut, mieszając.",
       "Pokrój banana i dodaj do owsianki."
     ],
-    "photo": {
-      "path": "assets/recipes/banana-oats.webp",
-      "author": "Shisma",
-      "license": "CC-BY-4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Banana_oatmeal.jpg",
-      "changes": "Zmniejszenie rozdzielczości i konwersja do WebP; zdjęcie poglądowe potrawy, nie konkretnej porcji.",
-      "sha256": "df95b009a27fcd081bf6aaa0461fccc4ae15e548cf70834b1360c712a319fc0e",
-      "review": "verified"
-    },
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -71,7 +61,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój jabłko.",
       "Wymieszaj ze skyrem i posyp posiekanymi orzechami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -111,7 +100,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój pomidora i podsmaż na maśle.",
       "Wbij jajka i mieszaj do ścięcia. Podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -147,7 +135,6 @@ export const RECIPE_DRAFTS = [
       "Rozłóż serek na chlebie.",
       "Umyj ogórek, pokrój i ułóż na kanapkach."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -187,7 +174,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj płatki w mleku.",
       "Dodaj masło orzechowe i umyte borówki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -223,7 +209,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajko na twardo, obierz.",
       "Podpiecz chleb, rozgnieć awokado, ułóż jajko w plastrach."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -263,7 +248,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć banana, wymieszaj z jajkiem i płatkami.",
       "Na rozgrzanej patelni z olejem smaż małe placki z obu stron do ścięcia środka."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -303,7 +287,6 @@ export const RECIPE_DRAFTS = [
       "Rozetrzyj twaróg z mlekiem.",
       "Dodaj pokrojoną gruszkę i polej miodem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -343,7 +326,6 @@ export const RECIPE_DRAFTS = [
       "Przekrój bułkę i posmaruj masłem.",
       "Dodaj szynkę i plastry pomidora."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -379,7 +361,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój truskawki.",
       "Wsyp musli do miski, zalej kefirem i dodaj owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -420,7 +401,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i usmaż na oliwie do temperatury wewnętrznej 74°C.",
       "Podaj z ryżem i brokułami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -460,7 +440,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj makaron zgodnie z opakowaniem.",
       "Podgrzej passatę z oliwą, połącz z makaronem i dodaj mozzarellę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -500,7 +479,6 @@ export const RECIPE_DRAFTS = [
       "Rozgrzej piekarnik do 200°C. Ziemniaki pokrój, wymieszaj z oliwą i piecz 30–35 minut.",
       "Odważ surowego łososia. Na ostatnie 15–20 minut dodaj rybę z cytryną; piecz do 63°C w środku."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -541,7 +519,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i marchew. Smaż mięso na oleju do 74°C w środku, marchew podduś do miękkości.",
       "Wymieszaj z kaszą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -581,7 +558,6 @@ export const RECIPE_DRAFTS = [
       "Zetrzyj marchew i podsmaż na oliwie.",
       "Dodaj odsączoną ugotowaną ciecierzycę oraz passatę. Duś 10 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -622,7 +598,6 @@ export const RECIPE_DRAFTS = [
       "Podgrzej passatę z oliwą, dodaj odsączonego tuńczyka.",
       "Połącz z makaronem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -666,7 +641,6 @@ export const RECIPE_DRAFTS = [
       "Zagotuj bulion z pokrojonymi ziemniakami i marchewką.",
       "Po 15 minutach dodaj różyczki brokułu. Gotuj do miękkości, dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -707,7 +681,6 @@ export const RECIPE_DRAFTS = [
       "Tofu pokrój i podsmaż na oleju, dodaj cienko pokrojoną marchew i duś do miękkości.",
       "Podaj z ryżem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -751,7 +724,6 @@ export const RECIPE_DRAFTS = [
       "Podsmaż startą marchew na oliwie.",
       "Dodaj bulion, passatę i odważoną po ugotowaniu soczewicę. Gotuj 10–15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -792,7 +764,6 @@ export const RECIPE_DRAFTS = [
       "Rozgrzej piekarnik i upiecz dorsza do 63°C w środku. Odważ 150 g po upieczeniu.",
       "Podaj z masłem na warzywach."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -836,7 +807,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj mięso, jajko i płatki, uformuj małe pulpeciki.",
       "Obsmaż na oleju, zalej passatą i duś do temperatury 74°C w środku."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -876,7 +846,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ziemniaki i odważ porcję.",
       "Usmaż jajka na oleju do ścięcia białka i żółtka. Podaj z ziemniakami i kefirem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -920,7 +889,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka, pokrój warzywa.",
       "Wymieszaj z oliwą i zjedz z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -960,16 +928,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój pomidory i mozzarellę w plastry.",
       "Ułóż naprzemiennie, polej oliwą i podaj z chlebem."
     ],
-    "photo": {
-      "path": "assets/recipes/caprese.webp",
-      "author": "Popo le Chien",
-      "license": "CC-BY-SA-4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Caprese_Salad.jpg",
-      "changes": "Zmniejszenie rozdzielczości i konwersja do WebP; zdjęcie poglądowe potrawy, nie konkretnej porcji.",
-      "sha256": "64a2bbcfbe6c5183de8255c231b8bf2897a64fcaf2d94a5f5ec1da44e5d61aef",
-      "review": "verified"
-    },
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1009,7 +967,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajka na twardo, obierz i rozgnieć.",
       "Wymieszaj z jogurtem i musztardą, rozsmaruj na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1053,7 +1010,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę.",
       "Pokrój warzywa, pokrusz fetę i wymieszaj z oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1093,7 +1049,6 @@ export const RECIPE_DRAFTS = [
       "Usuń ości z makreli i rozdrobnij mięso.",
       "Wymieszaj z twarogiem i jogurtem, podaj na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1137,7 +1092,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój gotowaną pierś kurczaka i umyte warzywa.",
       "Wymieszaj z jogurtem, podaj z pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1178,7 +1132,6 @@ export const RECIPE_DRAFTS = [
       "Podgrzej odważone duszone pieczarki na oleju.",
       "Wlej roztrzepane jajka i smaż do pełnego ścięcia. Podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1222,7 +1175,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną i odsączoną fasolę z oliwą i cytryną.",
       "Posmaruj chleb i podaj z ogórkiem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1261,7 +1213,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj płatki w mleku. Dodaj starte jabłko i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1300,7 +1251,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Gotuj płatki w mleku do miękkości. Dodaj pokrojoną gruszkę i miód."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1335,7 +1285,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj skyr z płatkami. Dodaj umyte borówki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1370,7 +1319,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój banana. Wymieszaj skyr z masłem orzechowym i dodaj banana."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1409,7 +1357,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój pomidora i mozzarellę. Podsmaż pomidora na oleju, wlej roztrzepane jajka, dodaj ser i smaż pod przykryciem do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1448,7 +1395,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozetrzyj twaróg z mlekiem. Dodaj pokrojone truskawki i miód."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1487,7 +1433,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj jajka na twardo i obierz. Posmaruj chleb masłem, dodaj plastry jajek i ogórka."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1522,7 +1467,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj kefir z obranym bananem i płatkami do uzyskania gładkiej konsystencji."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1557,7 +1501,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozgrzej piekarnik do 190°C. Ułóż plastry pomidora i sera na chlebie. Zapiekaj do roztopienia sera."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1592,7 +1535,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój gruszkę. Zalej musli kefirem i dodaj owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1631,7 +1573,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj jajka na twardo, obierz i pokrój. Połącz z pomidorem i awokado, skrop cytryną."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1670,7 +1611,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zetrzyj gruszkę, połącz z jajkiem i płatkami. Odstaw na 5 minut i smaż małe placki na oleju do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1705,7 +1645,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj płatki w mleku, przełóż do miski i dodaj pokrojone truskawki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1744,7 +1683,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozetrzyj twaróg z mlekiem, rozsmaruj na chlebie i dodaj plastry ogórka."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1779,7 +1717,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Usuń gniazdo nasienne jabłka. Zmiksuj odważony miąższ z kefirem i orzechami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1818,7 +1755,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój szynkę i ser. Wlej roztrzepane jajka na patelnię z olejem, dodaj nadzienie i smaż pod przykryciem do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1853,7 +1789,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój gruszkę, posiekaj orzechy i dodaj oba składniki do skyru."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1892,7 +1827,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozgnieć banana z twarogiem, rozłóż na chlebie i polej miodem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1931,7 +1865,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozgnieć awokado z cytryną, posmaruj przekrojoną bułkę i dodaj pomidora."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -1966,7 +1899,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wsyp musli do miski, zalej mlekiem i dodaj umyte borówki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2005,7 +1937,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej passatę na oliwie z pokrojonym dodatkiem. Wbij jajka i gotuj pod przykryciem do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2044,7 +1975,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej passatę na oliwie z pokrojonym dodatkiem. Wbij jajka i gotuj pod przykryciem do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2084,7 +2014,6 @@ export const RECIPE_DRAFTS = [
       "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Podgrzej passatę na oliwie z pokrojonym dodatkiem. Wbij jajka i gotuj pod przykryciem do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2123,7 +2052,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej passatę na oliwie z pokrojonym dodatkiem. Wbij jajka i gotuj pod przykryciem do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2162,7 +2090,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Podgrzej passatę na oliwie z pokrojonym dodatkiem. Wbij jajka i gotuj pod przykryciem do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2201,7 +2128,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj jajka na twardo, obierz i rozgnieć z jogurtem oraz rozdrobnionym dodatkiem. Rozłóż na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2240,7 +2166,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj jajka na twardo, obierz i rozgnieć z jogurtem oraz rozdrobnionym dodatkiem. Rozłóż na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2279,7 +2204,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj jajka na twardo, obierz i rozgnieć z jogurtem oraz rozdrobnionym dodatkiem. Rozłóż na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2318,7 +2242,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj jajka na twardo, obierz i rozgnieć z jogurtem oraz rozdrobnionym dodatkiem. Rozłóż na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2357,7 +2280,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj jajka na twardo, obierz i rozgnieć z jogurtem oraz rozdrobnionym dodatkiem. Rozłóż na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2400,7 +2322,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozgnieć ugotowaną odsączoną ciecierzycę z oliwą i cytryną. Podpiecz chleb, posmaruj pastą i dodaj pokrojony dodatek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2443,7 +2364,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozgnieć ugotowaną odsączoną ciecierzycę z oliwą i cytryną. Podpiecz chleb, posmaruj pastą i dodaj pokrojony dodatek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2486,7 +2406,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozgnieć ugotowaną odsączoną ciecierzycę z oliwą i cytryną. Podpiecz chleb, posmaruj pastą i dodaj pokrojony dodatek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2529,7 +2448,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozgnieć ugotowaną odsączoną ciecierzycę z oliwą i cytryną. Podpiecz chleb, posmaruj pastą i dodaj pokrojony dodatek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2572,7 +2490,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozgnieć ugotowaną odsączoną ciecierzycę z oliwą i cytryną. Podpiecz chleb, posmaruj pastą i dodaj pokrojony dodatek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2613,7 +2530,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój warzywo.",
       "Rozgnieć makrelę z jogurtem i dodatkiem, rozłóż na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2654,7 +2570,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój warzywo.",
       "Rozgnieć makrelę z jogurtem i dodatkiem, rozłóż na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2695,7 +2610,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajko na twardo, obierz i posiekaj.",
       "Rozgnieć makrelę z jogurtem i dodatkiem, rozłóż na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2736,7 +2650,6 @@ export const RECIPE_DRAFTS = [
       "Rozkrusz twaróg.",
       "Rozgnieć makrelę z jogurtem i dodatkiem, rozłóż na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2777,7 +2690,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj musztardę.",
       "Rozgnieć makrelę z jogurtem i dodatkiem, rozłóż na chlebie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2816,7 +2728,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozkrusz tofu. Rozdrobnij dodatek i duś na oleju do miękkości, dodaj tofu i podgrzej mieszając. Podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2856,7 +2767,6 @@ export const RECIPE_DRAFTS = [
       "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Rozkrusz tofu. Rozdrobnij dodatek i duś na oleju do miękkości, dodaj tofu i podgrzej mieszając. Podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2895,7 +2805,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozkrusz tofu. Rozdrobnij dodatek i duś na oleju do miękkości, dodaj tofu i podgrzej mieszając. Podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2934,7 +2843,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozkrusz tofu. Rozdrobnij dodatek i duś na oleju do miękkości, dodaj tofu i podgrzej mieszając. Podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -2973,7 +2881,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozkrusz tofu. Rozdrobnij dodatek i duś na oleju do miękkości, dodaj tofu i podgrzej mieszając. Podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3012,7 +2919,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ugotowane ziemniaki i dodatek. Podsmaż na oleju do miękkości, zalej roztrzepanymi jajkami i smaż pod przykryciem na małym ogniu do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3051,7 +2957,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ugotowane ziemniaki i dodatek. Podsmaż na oleju do miękkości, zalej roztrzepanymi jajkami i smaż pod przykryciem na małym ogniu do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3091,7 +2996,6 @@ export const RECIPE_DRAFTS = [
       "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Pokrój ugotowane ziemniaki i dodatek. Podsmaż na oleju do miękkości, zalej roztrzepanymi jajkami i smaż pod przykryciem na małym ogniu do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3130,7 +3034,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ugotowane ziemniaki i dodatek. Podsmaż na oleju do miękkości, zalej roztrzepanymi jajkami i smaż pod przykryciem na małym ogniu do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3169,7 +3072,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Pokrój ugotowane ziemniaki i dodatek. Podsmaż na oleju do miękkości, zalej roztrzepanymi jajkami i smaż pod przykryciem na małym ogniu do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3205,7 +3107,6 @@ export const RECIPE_DRAFTS = [
       "Opłucz ryż. Zagotuj mleko w garnku z grubym dnem, wsyp ryż i gotuj na małym ogniu 25–35 minut, często mieszając, aż zmięknie.",
       "Jeśli płyn odparuje przed ugotowaniem ryżu, dolej odrobinę wody. Umyj owoce, usuń niejadalne części i dodaj do gotowego ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3241,7 +3142,6 @@ export const RECIPE_DRAFTS = [
       "Opłucz ryż. Zagotuj mleko w garnku z grubym dnem, wsyp ryż i gotuj na małym ogniu 25–35 minut, często mieszając, aż zmięknie.",
       "Jeśli płyn odparuje przed ugotowaniem ryżu, dolej odrobinę wody. Umyj owoce, usuń niejadalne części i dodaj do gotowego ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3277,7 +3177,6 @@ export const RECIPE_DRAFTS = [
       "Opłucz ryż. Zagotuj mleko w garnku z grubym dnem, wsyp ryż i gotuj na małym ogniu 25–35 minut, często mieszając, aż zmięknie.",
       "Jeśli płyn odparuje przed ugotowaniem ryżu, dolej odrobinę wody. Umyj owoce, usuń niejadalne części i dodaj do gotowego ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3313,7 +3212,6 @@ export const RECIPE_DRAFTS = [
       "Opłucz ryż. Zagotuj mleko w garnku z grubym dnem, wsyp ryż i gotuj na małym ogniu 25–35 minut, często mieszając, aż zmięknie.",
       "Jeśli płyn odparuje przed ugotowaniem ryżu, dolej odrobinę wody. Umyj owoce, usuń niejadalne części i dodaj do gotowego ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3349,7 +3247,6 @@ export const RECIPE_DRAFTS = [
       "Opłucz ryż. Zagotuj mleko w garnku z grubym dnem, wsyp ryż i gotuj na małym ogniu 25–35 minut, często mieszając, aż zmięknie.",
       "Jeśli płyn odparuje przed ugotowaniem ryżu, dolej odrobinę wody. Umyj owoce, usuń niejadalne części i dodaj do gotowego ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3388,7 +3285,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj płatki z mlekiem, jajkiem i rozdrobnionymi owocami. Przełóż do naczynia żaroodpornego i piecz w 180°C około 25 minut do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3427,7 +3323,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj płatki z mlekiem, jajkiem i rozdrobnionymi owocami. Przełóż do naczynia żaroodpornego i piecz w 180°C około 25 minut do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3466,7 +3361,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj płatki z mlekiem, jajkiem i rozdrobnionymi owocami. Przełóż do naczynia żaroodpornego i piecz w 180°C około 25 minut do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3505,7 +3399,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj płatki z mlekiem, jajkiem i rozdrobnionymi owocami. Przełóż do naczynia żaroodpornego i piecz w 180°C około 25 minut do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3544,7 +3437,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj płatki z mlekiem, jajkiem i rozdrobnionymi owocami. Przełóż do naczynia żaroodpornego i piecz w 180°C około 25 minut do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3587,7 +3479,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Odsącz tuńczyka i pokrój ogórek. Dodaj rozdrobniony dodatek (jajko ugotuj na twardo, strączki użyj ugotowane i odsączone), wymieszaj z oliwą i podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3630,7 +3521,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Odsącz tuńczyka i pokrój ogórek. Dodaj rozdrobniony dodatek (jajko ugotuj na twardo, strączki użyj ugotowane i odsączone), wymieszaj z oliwą i podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3673,7 +3563,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Odsącz tuńczyka i pokrój ogórek. Dodaj rozdrobniony dodatek (jajko ugotuj na twardo, strączki użyj ugotowane i odsączone), wymieszaj z oliwą i podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3716,7 +3605,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Odsącz tuńczyka i pokrój ogórek. Dodaj rozdrobniony dodatek (jajko ugotuj na twardo, strączki użyj ugotowane i odsączone), wymieszaj z oliwą i podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3759,7 +3647,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Odsącz tuńczyka i pokrój ogórek. Dodaj rozdrobniony dodatek (jajko ugotuj na twardo, strączki użyj ugotowane i odsączone), wymieszaj z oliwą i podaj z chlebem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3802,7 +3689,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozetrzyj twaróg z jajkiem i drobnymi płatkami. Dodaj rozdrobnione owoce, odstaw na 5 minut i smaż małe placki na oleju do pełnego ścięcia środka."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3845,7 +3731,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozetrzyj twaróg z jajkiem i drobnymi płatkami. Dodaj rozdrobnione owoce, odstaw na 5 minut i smaż małe placki na oleju do pełnego ścięcia środka."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3888,7 +3773,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozetrzyj twaróg z jajkiem i drobnymi płatkami. Dodaj rozdrobnione owoce, odstaw na 5 minut i smaż małe placki na oleju do pełnego ścięcia środka."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3931,7 +3815,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozetrzyj twaróg z jajkiem i drobnymi płatkami. Dodaj rozdrobnione owoce, odstaw na 5 minut i smaż małe placki na oleju do pełnego ścięcia środka."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -3974,7 +3857,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozetrzyj twaróg z jajkiem i drobnymi płatkami. Dodaj rozdrobnione owoce, odstaw na 5 minut i smaż małe placki na oleju do pełnego ścięcia środka."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4014,7 +3896,6 @@ export const RECIPE_DRAFTS = [
       "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Rozdrobnij dodatek i duś na oleju do miękkości. Dodaj ugotowaną kaszę, wbij jajko i mieszaj do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4053,7 +3934,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozdrobnij dodatek i duś na oleju do miękkości. Dodaj ugotowaną kaszę, wbij jajko i mieszaj do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4092,7 +3972,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozdrobnij dodatek i duś na oleju do miękkości. Dodaj ugotowaną kaszę, wbij jajko i mieszaj do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4131,7 +4010,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozdrobnij dodatek i duś na oleju do miękkości. Dodaj ugotowaną kaszę, wbij jajko i mieszaj do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4170,7 +4048,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Rozdrobnij dodatek i duś na oleju do miękkości. Dodaj ugotowaną kaszę, wbij jajko i mieszaj do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4205,7 +4082,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj serek z płatkami i umytymi, rozdrobnionymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4240,7 +4116,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj serek z płatkami i umytymi, rozdrobnionymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4275,7 +4150,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj serek z płatkami i umytymi, rozdrobnionymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4310,7 +4184,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj serek z płatkami i umytymi, rozdrobnionymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4345,7 +4218,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Wymieszaj serek z płatkami i umytymi, rozdrobnionymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4381,7 +4253,6 @@ export const RECIPE_DRAFTS = [
       "Użyj pieczarek wcześniej uduszonych bez tłuszczu; odważ podaną ilość po duszeniu.",
       "Przekrój bułkę. Rozdrobnij dodatek; brokuł ugotuj na parze, pieczarki podgrzej, tuńczyka odsącz. Ułóż na bułce z serem i zapiekaj w 190°C do roztopienia sera."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4418,7 +4289,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój szynkę.",
       "Ułóż dodatek i ser na bułce, zapiekaj do roztopienia sera."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4455,7 +4325,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł na parze do miękkości.",
       "Ułóż dodatek i ser na bułce, zapiekaj do roztopienia sera."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4492,7 +4361,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka.",
       "Ułóż dodatek i ser na bułce, zapiekaj do roztopienia sera."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4529,7 +4397,6 @@ export const RECIPE_DRAFTS = [
       "Posmaruj bułkę passatą.",
       "Ułóż dodatek i ser na bułce, zapiekaj do roztopienia sera."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4564,7 +4431,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj skyr z masłem orzechowym i dodatkiem do kremowej konsystencji."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4599,7 +4465,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj skyr z masłem orzechowym i dodatkiem do kremowej konsystencji."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4634,7 +4499,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj skyr z masłem orzechowym i dodatkiem do kremowej konsystencji."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4669,7 +4533,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj skyr z masłem orzechowym i dodatkiem do kremowej konsystencji."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4704,7 +4567,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj skyr z masłem orzechowym i dodatkiem do kremowej konsystencji."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4744,7 +4606,6 @@ export const RECIPE_DRAFTS = [
       "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
       "Pokrój owoce i podaj na omlecie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4789,7 +4650,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce i podaj na omlecie.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4829,7 +4689,6 @@ export const RECIPE_DRAFTS = [
       "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
       "Pokrój owoce i podaj na omlecie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4874,7 +4733,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce i podaj na omlecie.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4914,7 +4772,6 @@ export const RECIPE_DRAFTS = [
       "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
       "Pokrój owoce i podaj na omlecie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4959,7 +4816,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce i podaj na omlecie.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -4999,7 +4855,6 @@ export const RECIPE_DRAFTS = [
       "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
       "Pokrój owoce i podaj na omlecie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5044,7 +4899,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce i podaj na omlecie.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5084,7 +4938,6 @@ export const RECIPE_DRAFTS = [
       "Roztrzep jajka z płatkami. Usmaż na oleju z obu stron do ścięcia jajek.",
       "Pokrój owoce i podaj na omlecie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5129,7 +4982,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce i podaj na omlecie.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5165,7 +5017,6 @@ export const RECIPE_DRAFTS = [
       "Umyj owoce, usuń niejadalne części.",
       "Zmiksuj owoce z mlekiem i twarogiem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5200,7 +5051,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie do miękkości, odcedź i krótko ostudź. Zmiksuj ze skyrem i umytymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5236,7 +5086,6 @@ export const RECIPE_DRAFTS = [
       "Umyj owoce, usuń niejadalne części.",
       "Zmiksuj owoce z mlekiem i twarogiem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5271,7 +5120,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie do miękkości, odcedź i krótko ostudź. Zmiksuj ze skyrem i umytymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5307,7 +5155,6 @@ export const RECIPE_DRAFTS = [
       "Umyj owoce, usuń niejadalne części.",
       "Zmiksuj owoce z mlekiem i twarogiem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5342,7 +5189,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie do miękkości, odcedź i krótko ostudź. Zmiksuj ze skyrem i umytymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5378,7 +5224,6 @@ export const RECIPE_DRAFTS = [
       "Umyj owoce, usuń niejadalne części.",
       "Zmiksuj owoce z mlekiem i twarogiem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5413,7 +5258,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie do miękkości, odcedź i krótko ostudź. Zmiksuj ze skyrem i umytymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5449,7 +5293,6 @@ export const RECIPE_DRAFTS = [
       "Umyj owoce, usuń niejadalne części.",
       "Zmiksuj owoce z mlekiem i twarogiem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5484,7 +5327,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie do miękkości, odcedź i krótko ostudź. Zmiksuj ze skyrem i umytymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5520,7 +5362,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce.",
       "Dodaj do jogurtu i posyp orzechami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5559,7 +5400,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zalej płatki 70 ml wrzątku, odstaw na 10 minut. Dodaj skyr, umyte owoce i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5595,7 +5435,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce.",
       "Dodaj do jogurtu i posyp orzechami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5634,7 +5473,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zalej płatki 70 ml wrzątku, odstaw na 10 minut. Dodaj skyr, umyte owoce i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5670,7 +5508,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce.",
       "Dodaj do jogurtu i posyp orzechami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5709,7 +5546,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zalej płatki 70 ml wrzątku, odstaw na 10 minut. Dodaj skyr, umyte owoce i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5745,7 +5581,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce.",
       "Dodaj do jogurtu i posyp orzechami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5784,7 +5619,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zalej płatki 70 ml wrzątku, odstaw na 10 minut. Dodaj skyr, umyte owoce i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5820,7 +5654,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce.",
       "Dodaj do jogurtu i posyp orzechami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5859,7 +5692,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zalej płatki 70 ml wrzątku, odstaw na 10 minut. Dodaj skyr, umyte owoce i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5899,7 +5731,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5944,7 +5775,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -5984,7 +5814,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6029,7 +5858,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6069,7 +5897,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6114,7 +5941,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6154,7 +5980,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6199,7 +6024,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6239,7 +6063,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ryż w wodzie do miękkości, odcedź, rozgnieć część ziaren i krótko ostudź. Wymieszaj z jajkami.",
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6284,7 +6107,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż małe placki na oleju do pełnego ścięcia jajek. Podaj z owocami.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6328,7 +6150,6 @@ export const RECIPE_DRAFTS = [
       "Roztrzep jajka z mlekiem, zanurz pieczywo.",
       "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6377,7 +6198,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6421,7 +6241,6 @@ export const RECIPE_DRAFTS = [
       "Roztrzep jajka z mlekiem, zanurz pieczywo.",
       "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6470,7 +6289,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6514,7 +6332,6 @@ export const RECIPE_DRAFTS = [
       "Roztrzep jajka z mlekiem, zanurz pieczywo.",
       "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6563,7 +6380,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6607,7 +6423,6 @@ export const RECIPE_DRAFTS = [
       "Roztrzep jajka z mlekiem, zanurz pieczywo.",
       "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6656,7 +6471,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6700,7 +6514,6 @@ export const RECIPE_DRAFTS = [
       "Roztrzep jajka z mlekiem, zanurz pieczywo.",
       "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6749,7 +6562,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż na oleju z obu stron do ścięcia jajek i podaj z owocami.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6785,7 +6597,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce i posiekaj orzechy.",
       "Wymieszaj z kefirem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6824,7 +6635,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj ugotowaną kaszę ze skyrem, dodaj pokrojone owoce i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6860,7 +6670,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce i posiekaj orzechy.",
       "Wymieszaj z kefirem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6899,7 +6708,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj ugotowaną kaszę ze skyrem, dodaj pokrojone owoce i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6935,7 +6743,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce i posiekaj orzechy.",
       "Wymieszaj z kefirem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -6974,7 +6781,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj ugotowaną kaszę ze skyrem, dodaj pokrojone owoce i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7010,7 +6816,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce i posiekaj orzechy.",
       "Wymieszaj z kefirem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7049,7 +6854,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj ugotowaną kaszę ze skyrem, dodaj pokrojone owoce i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7085,7 +6889,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój owoce i posiekaj orzechy.",
       "Wymieszaj z kefirem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7124,7 +6927,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Zmiksuj ugotowaną kaszę ze skyrem, dodaj pokrojone owoce i posiekane orzechy."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7160,7 +6962,6 @@ export const RECIPE_DRAFTS = [
       "Umyj owoce i usuń niejadalne części.",
       "Zmiksuj z twarogiem i jogurtem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7199,7 +7000,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie, odcedź i krótko ostudź. Wymieszaj ze skyrem i twarogiem, podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7235,7 +7035,6 @@ export const RECIPE_DRAFTS = [
       "Umyj owoce i usuń niejadalne części.",
       "Zmiksuj z twarogiem i jogurtem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7274,7 +7073,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie, odcedź i krótko ostudź. Wymieszaj ze skyrem i twarogiem, podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7310,7 +7108,6 @@ export const RECIPE_DRAFTS = [
       "Umyj owoce i usuń niejadalne części.",
       "Zmiksuj z twarogiem i jogurtem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7349,7 +7146,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie, odcedź i krótko ostudź. Wymieszaj ze skyrem i twarogiem, podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7385,7 +7181,6 @@ export const RECIPE_DRAFTS = [
       "Umyj owoce i usuń niejadalne części.",
       "Zmiksuj z twarogiem i jogurtem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7424,7 +7219,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie, odcedź i krótko ostudź. Wymieszaj ze skyrem i twarogiem, podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7460,7 +7254,6 @@ export const RECIPE_DRAFTS = [
       "Umyj owoce i usuń niejadalne części.",
       "Zmiksuj z twarogiem i jogurtem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7499,7 +7292,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Ugotuj ryż w wodzie, odcedź i krótko ostudź. Wymieszaj ze skyrem i twarogiem, podaj z owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7535,7 +7327,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7576,7 +7367,6 @@ export const RECIPE_DRAFTS = [
       "Przed podaniem dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7612,7 +7402,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7653,7 +7442,6 @@ export const RECIPE_DRAFTS = [
       "Przed podaniem dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7689,7 +7477,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7730,7 +7517,6 @@ export const RECIPE_DRAFTS = [
       "Przed podaniem dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7766,7 +7552,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7807,7 +7592,6 @@ export const RECIPE_DRAFTS = [
       "Przed podaniem dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7843,7 +7627,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj płatki z kefirem, przykryj i schładzaj w lodówce (maksymalnie 4°C) przez noc. Czas obejmuje chłodzenie.",
       "Przed podaniem dodaj pokrojone owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7884,7 +7667,6 @@ export const RECIPE_DRAFTS = [
       "Przed podaniem dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7920,7 +7702,6 @@ export const RECIPE_DRAFTS = [
       "Podgrzej ugotowaną kaszę z mlekiem.",
       "Dodaj pokrojone owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7961,7 +7742,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -7997,7 +7777,6 @@ export const RECIPE_DRAFTS = [
       "Podgrzej ugotowaną kaszę z mlekiem.",
       "Dodaj pokrojone owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8038,7 +7817,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8074,7 +7852,6 @@ export const RECIPE_DRAFTS = [
       "Podgrzej ugotowaną kaszę z mlekiem.",
       "Dodaj pokrojone owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8115,7 +7892,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8151,7 +7927,6 @@ export const RECIPE_DRAFTS = [
       "Podgrzej ugotowaną kaszę z mlekiem.",
       "Dodaj pokrojone owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8192,7 +7967,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8228,7 +8002,6 @@ export const RECIPE_DRAFTS = [
       "Podgrzej ugotowaną kaszę z mlekiem.",
       "Dodaj pokrojone owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8269,7 +8042,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj pokrojone owoce.",
       "Podaj ze skyrem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8305,7 +8077,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć twaróg z miodem.",
       "Podaj z pokrojonymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8348,7 +8119,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo. Rozetrzyj twaróg ze skyrem i miodem, rozsmaruj na grzankach i dodaj owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8384,7 +8154,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć twaróg z miodem.",
       "Podaj z pokrojonymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8427,7 +8196,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo. Rozetrzyj twaróg ze skyrem i miodem, rozsmaruj na grzankach i dodaj owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8463,7 +8231,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć twaróg z miodem.",
       "Podaj z pokrojonymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8506,7 +8273,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo. Rozetrzyj twaróg ze skyrem i miodem, rozsmaruj na grzankach i dodaj owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8542,7 +8308,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć twaróg z miodem.",
       "Podaj z pokrojonymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8585,7 +8350,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo. Rozetrzyj twaróg ze skyrem i miodem, rozsmaruj na grzankach i dodaj owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8621,7 +8385,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć twaróg z miodem.",
       "Podaj z pokrojonymi owocami."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8664,7 +8427,6 @@ export const RECIPE_DRAFTS = [
     "instructions": [
       "Opiecz pieczywo. Rozetrzyj twaróg ze skyrem i miodem, rozsmaruj na grzankach i dodaj owoce."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8705,7 +8467,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8751,7 +8512,6 @@ export const RECIPE_DRAFTS = [
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8793,7 +8553,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8840,7 +8599,6 @@ export const RECIPE_DRAFTS = [
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8881,7 +8639,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8927,7 +8684,6 @@ export const RECIPE_DRAFTS = [
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -8968,7 +8724,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9014,7 +8769,6 @@ export const RECIPE_DRAFTS = [
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9055,7 +8809,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki podduś do miękkości.",
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9101,7 +8854,6 @@ export const RECIPE_DRAFTS = [
       "Przełóż do natłuszczonego naczynia, dodaj jajka i ser. Piecz w 180°C do pełnego ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9141,7 +8893,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9186,7 +8937,6 @@ export const RECIPE_DRAFTS = [
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9227,7 +8977,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9273,7 +9022,6 @@ export const RECIPE_DRAFTS = [
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9313,7 +9061,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9358,7 +9105,6 @@ export const RECIPE_DRAFTS = [
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9398,7 +9144,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9443,7 +9188,6 @@ export const RECIPE_DRAFTS = [
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9483,7 +9227,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9528,7 +9271,6 @@ export const RECIPE_DRAFTS = [
       "Wlej roztrzepane jajka, dodaj fetę i smaż do ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9568,7 +9310,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9609,7 +9350,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9650,7 +9390,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9692,7 +9431,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9732,7 +9470,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9773,7 +9510,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9813,7 +9549,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9854,7 +9589,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9894,7 +9628,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną ciecierzycę z oliwą. Opiecz pieczywo.",
       "Pokrój dodatek, warzywa wymagające obróbki ugotuj lub podduś. Podaj na grzankach."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9936,7 +9669,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój pomidora lub szynkę, zgodnie z listą składników.",
       "Nałóż pastę i dodatek na ziemniaki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -9976,7 +9708,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajka na twardo, ostudź i obierz.",
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10021,7 +9752,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10062,7 +9792,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajka na twardo, ostudź i obierz.",
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10108,7 +9837,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10148,7 +9876,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajka na twardo, ostudź i obierz.",
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10193,7 +9920,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10233,7 +9959,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajka na twardo, ostudź i obierz.",
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10278,7 +10003,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10318,7 +10042,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajka na twardo, ostudź i obierz.",
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10363,7 +10086,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój ugotowane ziemniaki, jajka i dodatek; warzywa wymagające obróbki ugotuj. Wymieszaj z jogurtem.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10403,7 +10125,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć tofu z oliwą, opiecz pieczywo.",
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10444,7 +10165,6 @@ export const RECIPE_DRAFTS = [
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10485,7 +10205,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć tofu z oliwą, opiecz pieczywo.",
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10527,7 +10246,6 @@ export const RECIPE_DRAFTS = [
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10567,7 +10285,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć tofu z oliwą, opiecz pieczywo.",
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10608,7 +10325,6 @@ export const RECIPE_DRAFTS = [
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10648,7 +10364,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć tofu z oliwą, opiecz pieczywo.",
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10689,7 +10404,6 @@ export const RECIPE_DRAFTS = [
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10729,7 +10443,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć tofu z oliwą, opiecz pieczywo.",
       "Dodatek pokrój i w razie potrzeby podduś do miękkości. Podaj z pastą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10771,7 +10484,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój pomidora lub szynkę, zgodnie z listą składników.",
       "Nałóż pastę i dodatek na ziemniaki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10811,7 +10523,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10856,7 +10567,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10897,7 +10607,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10943,7 +10652,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -10983,7 +10691,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11028,7 +10735,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11068,7 +10774,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11113,7 +10818,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11153,7 +10857,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek i podsmaż na odmierzonej porcji oleju do miękkości.",
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11198,7 +10901,6 @@ export const RECIPE_DRAFTS = [
       "Dodaj jajka i ser, mieszaj do pełnego ścięcia.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11238,7 +10940,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11283,7 +10984,6 @@ export const RECIPE_DRAFTS = [
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11324,7 +11024,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11370,7 +11069,6 @@ export const RECIPE_DRAFTS = [
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11410,7 +11108,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11455,7 +11152,6 @@ export const RECIPE_DRAFTS = [
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11495,7 +11191,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11540,7 +11235,6 @@ export const RECIPE_DRAFTS = [
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11580,7 +11274,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj jajko na twardo i obierz. Odsącz ugotowaną fasolę.",
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11625,7 +11318,6 @@ export const RECIPE_DRAFTS = [
       "Dodatek pokrój, warzywa wymagające obróbki ugotuj. Wymieszaj z fasolą, jajkiem i oliwą.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11666,7 +11358,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11712,7 +11403,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11754,7 +11444,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11801,7 +11490,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11842,7 +11530,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11888,7 +11575,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11929,7 +11615,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -11975,7 +11660,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12016,7 +11700,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój dodatek, warzywa wymagające obróbki podduś.",
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12062,7 +11745,6 @@ export const RECIPE_DRAFTS = [
       "Wymieszaj z ugotowaną kaszą, jajkami i serem. Piecz w 180°C do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12102,7 +11784,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną fasolę z oliwą.",
       "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12144,7 +11825,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój pomidora lub szynkę, zgodnie z listą składników.",
       "Nałóż pastę i dodatek na ziemniaki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12185,7 +11865,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną fasolę z oliwą.",
       "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12227,7 +11906,6 @@ export const RECIPE_DRAFTS = [
       "Odważ wcześniej uduszone bez tłuszczu pieczarki i podgrzej.",
       "Nałóż pastę i dodatek na ziemniaki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12267,7 +11945,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną fasolę z oliwą.",
       "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12309,7 +11986,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości.",
       "Nałóż pastę i dodatek na ziemniaki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12349,7 +12025,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną fasolę z oliwą.",
       "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12391,7 +12066,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i zetrzyj marchew.",
       "Nałóż pastę i dodatek na ziemniaki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12431,7 +12105,6 @@ export const RECIPE_DRAFTS = [
       "Rozgnieć ugotowaną fasolę z oliwą.",
       "Dodatek pokrój i w razie potrzeby podduś. Podaj na pieczywie."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12473,7 +12146,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój pomidora lub szynkę, zgodnie z listą składników.",
       "Nałóż pastę i dodatek na ziemniaki."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12513,7 +12185,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12558,7 +12229,6 @@ export const RECIPE_DRAFTS = [
       "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12599,7 +12269,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12645,7 +12314,6 @@ export const RECIPE_DRAFTS = [
       "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12685,7 +12353,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12730,7 +12397,6 @@ export const RECIPE_DRAFTS = [
       "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12770,7 +12436,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12815,7 +12480,6 @@ export const RECIPE_DRAFTS = [
       "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12855,7 +12519,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj ryż w wodzie zgodnie z opakowaniem i odcedź.",
       "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12900,7 +12563,6 @@ export const RECIPE_DRAFTS = [
       "Podsmaż na odmierzonej porcji oleju pokrojony dodatek, dodaj ryż i jajka. Mieszaj do ścięcia jajek.",
       "Podaj z dodatkowym pieczywem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12943,7 +12605,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -12986,7 +12647,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13029,7 +12689,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13072,7 +12731,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13115,7 +12773,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13158,7 +12815,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13201,7 +12857,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13244,7 +12899,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13287,7 +12941,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13330,7 +12983,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13373,7 +13025,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13416,7 +13067,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13459,7 +13109,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13502,7 +13151,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13545,7 +13193,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13588,7 +13235,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13631,7 +13277,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13674,7 +13319,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13717,7 +13361,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13760,7 +13403,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13803,7 +13445,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13846,7 +13487,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13889,7 +13529,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13932,7 +13571,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -13975,7 +13613,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14018,7 +13655,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14061,7 +13697,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14104,7 +13739,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14147,7 +13781,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14190,7 +13823,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14233,7 +13865,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14276,7 +13907,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14319,7 +13949,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14362,7 +13991,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14405,7 +14033,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14448,7 +14075,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14491,7 +14117,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14534,7 +14159,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14577,7 +14201,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14620,7 +14243,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14663,7 +14285,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14706,7 +14327,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14749,7 +14369,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14792,7 +14411,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14835,7 +14453,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14878,7 +14495,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14921,7 +14537,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -14964,7 +14579,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15007,7 +14621,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15050,7 +14663,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15093,7 +14705,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15136,7 +14747,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15179,7 +14789,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15222,7 +14831,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15265,7 +14873,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15308,7 +14915,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15351,7 +14957,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15394,7 +14999,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15437,7 +15041,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15480,7 +15083,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15523,7 +15125,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15566,7 +15167,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15609,7 +15209,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15652,7 +15251,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15695,7 +15293,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15738,7 +15335,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15781,7 +15377,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15824,7 +15419,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15867,7 +15461,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15910,7 +15503,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15953,7 +15545,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -15996,7 +15587,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16039,7 +15629,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16082,7 +15671,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16125,7 +15713,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16168,7 +15755,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16211,7 +15797,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16254,7 +15839,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16297,7 +15881,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16340,7 +15923,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16383,7 +15965,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16426,7 +16007,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16469,7 +16049,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16512,7 +16091,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16555,7 +16133,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16598,7 +16175,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16641,7 +16217,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16684,7 +16259,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16727,7 +16301,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16770,7 +16343,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16813,7 +16385,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16856,7 +16427,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16899,7 +16469,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16942,7 +16511,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -16985,7 +16553,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17028,7 +16595,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17071,7 +16637,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17114,7 +16679,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17157,7 +16721,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17200,7 +16763,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17243,7 +16805,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17286,7 +16847,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17329,7 +16889,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17372,7 +16931,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17415,7 +16973,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17458,7 +17015,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17501,7 +17057,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17544,7 +17099,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17587,7 +17141,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17630,7 +17183,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17673,7 +17225,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17716,7 +17267,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17759,7 +17309,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17802,7 +17351,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17845,7 +17393,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17888,7 +17435,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17931,7 +17477,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -17974,7 +17519,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18017,7 +17561,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18060,7 +17603,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18103,7 +17645,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18146,7 +17687,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18189,7 +17729,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18232,7 +17771,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18275,7 +17813,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18318,7 +17855,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18361,7 +17897,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18404,7 +17939,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18447,7 +17981,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18490,7 +18023,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18533,7 +18065,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18576,7 +18107,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18619,7 +18149,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18662,7 +18191,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18705,7 +18233,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18748,7 +18275,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18791,7 +18317,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18834,7 +18359,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18877,7 +18401,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18920,7 +18443,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -18963,7 +18485,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19006,7 +18527,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19049,7 +18569,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19092,7 +18611,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19135,7 +18653,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19178,7 +18695,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19221,7 +18737,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19264,7 +18779,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19307,7 +18821,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19350,7 +18863,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19393,7 +18905,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19436,7 +18947,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19479,7 +18989,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19522,7 +19031,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19565,7 +19073,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19608,7 +19115,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19651,7 +19157,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19694,7 +19199,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19737,7 +19241,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19780,7 +19283,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19823,7 +19325,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19866,7 +19367,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19909,7 +19409,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19952,7 +19451,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -19995,7 +19493,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20038,7 +19535,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20081,7 +19577,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20124,7 +19619,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20167,7 +19661,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20210,7 +19703,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20253,7 +19745,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20296,7 +19787,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20339,7 +19829,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20382,7 +19871,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20425,7 +19913,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20468,7 +19955,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20511,7 +19997,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20554,7 +20039,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20597,7 +20081,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20640,7 +20123,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20683,7 +20165,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20726,7 +20207,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20769,7 +20249,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20812,7 +20291,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20855,7 +20333,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20898,7 +20375,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20941,7 +20417,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -20984,7 +20459,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21027,7 +20501,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21070,7 +20543,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21113,7 +20585,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21156,7 +20627,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21199,7 +20669,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21242,7 +20711,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21285,7 +20753,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21328,7 +20795,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21371,7 +20837,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21414,7 +20879,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21457,7 +20921,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Rozłóż przygotowane składniki na grzankach i podaj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21504,7 +20967,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21551,7 +21013,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21598,7 +21059,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21645,7 +21105,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21692,7 +21151,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21739,7 +21197,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21786,7 +21243,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21833,7 +21289,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21880,7 +21335,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21927,7 +21381,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -21974,7 +21427,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22021,7 +21473,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22068,7 +21519,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22115,7 +21565,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22162,7 +21611,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22209,7 +21657,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22256,7 +21703,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22303,7 +21749,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22350,7 +21795,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22397,7 +21841,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22444,7 +21887,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22491,7 +21933,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22538,7 +21979,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22585,7 +22025,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22632,7 +22071,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22679,7 +22117,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22726,7 +22163,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22773,7 +22209,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22820,7 +22255,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22867,7 +22301,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22914,7 +22347,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -22961,7 +22393,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23008,7 +22439,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23055,7 +22485,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23102,7 +22531,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23149,7 +22577,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23196,7 +22623,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23243,7 +22669,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23290,7 +22715,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23337,7 +22761,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Dodaj przygotowane składniki do zupy i zagotuj."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23385,7 +22808,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23433,7 +22855,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23481,7 +22902,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23529,7 +22949,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23577,7 +22996,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23625,7 +23043,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23673,7 +23090,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23721,7 +23137,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23769,7 +23184,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23817,7 +23231,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23865,7 +23278,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23913,7 +23325,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -23961,7 +23372,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24009,7 +23419,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24057,7 +23466,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24105,7 +23513,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24153,7 +23560,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24201,7 +23607,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24249,7 +23654,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24297,7 +23701,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24345,7 +23748,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24393,7 +23795,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24441,7 +23842,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24489,7 +23889,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24537,7 +23936,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24585,7 +23983,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24633,7 +24030,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24681,7 +24077,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24729,7 +24124,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24777,7 +24171,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24825,7 +24218,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24873,7 +24265,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24921,7 +24312,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -24969,7 +24359,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25017,7 +24406,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25065,7 +24453,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25113,7 +24500,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25161,7 +24547,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25209,7 +24594,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25257,7 +24641,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Połącz składniki, posyp mozzarellą i zapiekaj w 180°C przez 15 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25300,7 +24683,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25343,7 +24725,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25386,7 +24767,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25429,7 +24809,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25472,7 +24851,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25515,7 +24893,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25558,7 +24935,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25601,7 +24977,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25644,7 +25019,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25687,7 +25061,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25730,7 +25103,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25773,7 +25145,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25816,7 +25187,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25859,7 +25229,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25902,7 +25271,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25945,7 +25313,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -25988,7 +25355,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26031,7 +25397,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26074,7 +25439,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26117,7 +25481,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26160,7 +25523,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26203,7 +25565,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26246,7 +25607,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26289,7 +25649,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26332,7 +25691,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26375,7 +25733,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26418,7 +25775,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26461,7 +25817,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26504,7 +25859,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26547,7 +25901,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26590,7 +25943,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26633,7 +25985,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26676,7 +26027,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26719,7 +26069,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26762,7 +26111,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26805,7 +26153,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26848,7 +26195,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26891,7 +26237,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26934,7 +26279,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -26977,7 +26321,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Ostudź przygotowane składniki krótko, połącz z kaszą. Podaj od razu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27024,7 +26367,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27071,7 +26413,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27118,7 +26459,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27165,7 +26505,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27212,7 +26551,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27259,7 +26597,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27306,7 +26643,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27353,7 +26689,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27400,7 +26735,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27447,7 +26781,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27494,7 +26827,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27541,7 +26873,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27588,7 +26919,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27635,7 +26965,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27682,7 +27011,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27729,7 +27057,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27776,7 +27103,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27823,7 +27149,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27870,7 +27195,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27917,7 +27241,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -27964,7 +27287,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28011,7 +27333,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28058,7 +27379,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28105,7 +27425,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28152,7 +27471,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28199,7 +27517,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28246,7 +27563,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28293,7 +27609,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28340,7 +27655,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28387,7 +27701,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28434,7 +27747,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28481,7 +27793,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28528,7 +27839,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28575,7 +27885,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28622,7 +27931,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz tuńczyka i dodaj pod koniec podgrzewania.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28669,7 +27977,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28716,7 +28023,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28763,7 +28069,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28810,7 +28115,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28857,7 +28161,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż jajka do pełnego ścięcia.",
       "Podgrzej passatę w rondlu przez 5 minut. Dodaj przygotowane warzywa i składnik białkowy, wymieszaj i podaj na ryżu."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28900,7 +28203,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28943,7 +28245,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -28986,7 +28287,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29029,7 +28329,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29072,7 +28371,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój kurczaka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29115,7 +28413,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29158,7 +28455,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29201,7 +28497,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29244,7 +28539,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29287,7 +28581,6 @@ export const RECIPE_DRAFTS = [
       "Pokrój indyka i smaż do osiągnięcia 74°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29330,7 +28623,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29373,7 +28665,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29416,7 +28707,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29459,7 +28749,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29502,7 +28791,6 @@ export const RECIPE_DRAFTS = [
       "Usmaż łososia do osiągnięcia 63°C wewnątrz.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29545,7 +28833,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29588,7 +28875,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29631,7 +28917,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29674,7 +28959,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29717,7 +29001,6 @@ export const RECIPE_DRAFTS = [
       "Osusz tofu, pokrój i zrumień.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29760,7 +29043,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29803,7 +29085,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29846,7 +29127,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29889,7 +29169,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29932,7 +29211,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną ciecierzycę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -29975,7 +29253,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30018,7 +29295,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30061,7 +29337,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30104,7 +29379,6 @@ export const RECIPE_DRAFTS = [
       "Odsącz ugotowaną fasolę i podgrzej.",
       "Podaj przygotowane składniki razem."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30146,7 +29420,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30188,7 +29461,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30230,7 +29502,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30272,7 +29543,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30314,7 +29584,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30356,7 +29625,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30398,7 +29666,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30440,7 +29707,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30482,7 +29748,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30524,7 +29789,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30566,7 +29830,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30608,7 +29871,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30650,7 +29912,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30692,7 +29953,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30734,7 +29994,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30776,7 +30035,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30818,7 +30076,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30860,7 +30117,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30902,7 +30158,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30944,7 +30199,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -30986,7 +30240,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31028,7 +30281,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31070,7 +30322,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31112,7 +30363,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31154,7 +30404,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31196,7 +30445,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31238,7 +30486,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31280,7 +30527,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31322,7 +30568,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31364,7 +30609,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31406,7 +30650,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31448,7 +30691,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31490,7 +30732,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31532,7 +30773,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31574,7 +30814,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31616,7 +30855,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31658,7 +30896,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31700,7 +30937,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31742,7 +30978,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31784,7 +31019,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31826,7 +31060,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31868,7 +31101,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31910,7 +31142,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31952,7 +31183,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -31994,7 +31224,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32036,7 +31265,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32078,7 +31306,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32120,7 +31347,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32162,7 +31388,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32204,7 +31429,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32246,7 +31470,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32288,7 +31511,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32330,7 +31552,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32372,7 +31593,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32414,7 +31634,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32456,7 +31675,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32498,7 +31716,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32540,7 +31757,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32582,7 +31798,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32624,7 +31839,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32666,7 +31880,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32708,7 +31921,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32750,7 +31962,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32792,7 +32003,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32834,7 +32044,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32876,7 +32085,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32918,7 +32126,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -32960,7 +32167,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33002,7 +32208,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33044,7 +32249,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33086,7 +32290,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33128,7 +32331,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33170,7 +32372,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33212,7 +32413,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33254,7 +32454,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33296,7 +32495,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33338,7 +32536,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33380,7 +32577,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33422,7 +32618,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33464,7 +32659,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33506,7 +32700,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33548,7 +32741,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33590,7 +32782,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33632,7 +32823,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33674,7 +32864,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33716,7 +32905,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33758,7 +32946,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33800,7 +32987,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33842,7 +33028,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33884,7 +33069,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33926,7 +33110,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -33968,7 +33151,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34010,7 +33192,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34052,7 +33233,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34094,7 +33274,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34136,7 +33315,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34178,7 +33356,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34220,7 +33397,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34262,7 +33438,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34304,7 +33479,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34346,7 +33520,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34388,7 +33561,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34430,7 +33602,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34472,7 +33643,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34514,7 +33684,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34556,7 +33725,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34598,7 +33766,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34640,7 +33807,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34682,7 +33848,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34724,7 +33889,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34766,7 +33930,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34808,7 +33971,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34850,7 +34012,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34892,7 +34053,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34934,7 +34094,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -34976,7 +34135,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35018,7 +34176,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35060,7 +34217,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35102,7 +34258,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35144,7 +34299,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35186,7 +34340,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35228,7 +34381,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35270,7 +34422,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35312,7 +34463,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35354,7 +34504,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35396,7 +34545,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35438,7 +34586,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35480,7 +34627,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35522,7 +34668,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35564,7 +34709,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35606,7 +34750,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35648,7 +34791,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35690,7 +34832,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35732,7 +34873,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35774,7 +34914,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35816,7 +34955,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35858,7 +34996,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35900,7 +35037,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35942,7 +35078,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -35984,7 +35119,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36026,7 +35160,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36068,7 +35201,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36110,7 +35242,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36152,7 +35283,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36194,7 +35324,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36236,7 +35365,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36278,7 +35406,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36320,7 +35447,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36362,7 +35488,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36404,7 +35529,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36446,7 +35570,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36488,7 +35611,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36530,7 +35652,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36572,7 +35693,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36614,7 +35734,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36656,7 +35775,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36698,7 +35816,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36740,7 +35857,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36782,7 +35898,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36824,7 +35939,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie i skrop oliwą."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36866,7 +35980,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36908,7 +36021,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36950,7 +36062,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -36992,7 +36103,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37034,7 +36144,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37076,7 +36185,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37118,7 +36226,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37160,7 +36267,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37202,7 +36308,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37244,7 +36349,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37286,7 +36390,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37328,7 +36431,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37370,7 +36472,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37412,7 +36513,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37454,7 +36554,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37496,7 +36595,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37538,7 +36636,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37580,7 +36677,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37622,7 +36718,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37664,7 +36759,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37706,7 +36800,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37748,7 +36841,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37790,7 +36882,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37832,7 +36923,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37874,7 +36964,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37916,7 +37005,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -37958,7 +37046,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38000,7 +37087,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38042,7 +37128,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38084,7 +37169,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38126,7 +37210,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38168,7 +37251,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38210,7 +37292,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38252,7 +37333,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38294,7 +37374,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38336,7 +37415,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38378,7 +37456,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38420,7 +37497,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38462,7 +37538,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38504,7 +37579,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38546,7 +37620,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38588,7 +37661,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38630,7 +37702,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38672,7 +37743,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38714,7 +37784,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38756,7 +37825,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38798,7 +37866,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38840,7 +37907,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38882,7 +37948,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38924,7 +37989,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -38966,7 +38030,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39008,7 +38071,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39050,7 +38112,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39092,7 +38153,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39134,7 +38194,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39176,7 +38235,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39218,7 +38276,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39260,7 +38317,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39302,7 +38358,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39344,7 +38399,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39386,7 +38440,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39428,7 +38481,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39470,7 +38522,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39512,7 +38563,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39554,7 +38604,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39596,7 +38645,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39638,7 +38686,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39680,7 +38727,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39722,7 +38768,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39764,7 +38809,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39806,7 +38850,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39848,7 +38891,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39890,7 +38932,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39932,7 +38973,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -39974,7 +39014,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40016,7 +39055,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40058,7 +39096,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40100,7 +39137,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40142,7 +39178,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40184,7 +39219,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40227,7 +39261,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40270,7 +39303,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40313,7 +39345,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40356,7 +39387,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40399,7 +39429,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40442,7 +39471,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40485,7 +39513,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40528,7 +39555,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40571,7 +39597,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40614,7 +39639,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40657,7 +39681,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40700,7 +39723,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40743,7 +39765,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40786,7 +39807,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40829,7 +39849,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40872,7 +39891,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40915,7 +39933,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -40958,7 +39975,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41001,7 +40017,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41044,7 +40059,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41087,7 +40101,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41130,7 +40143,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41173,7 +40185,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41216,7 +40227,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41259,7 +40269,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41302,7 +40311,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41345,7 +40353,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41388,7 +40395,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41431,7 +40437,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41474,7 +40479,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41517,7 +40521,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41560,7 +40563,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41603,7 +40605,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41646,7 +40647,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41689,7 +40689,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41732,7 +40731,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41775,7 +40773,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Ułóż pozostałe składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut. Świeży ogórek dodaj po wyjęciu z piekarnika."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41818,7 +40815,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41861,7 +40857,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41904,7 +40899,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Ułóż składniki na pieczywie, skrop oliwą i zapiekaj w 180°C przez 8 minut."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41946,7 +40940,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -41988,7 +40981,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -42030,7 +41022,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -42072,7 +41063,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -42114,7 +41104,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -42156,7 +41145,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -42198,7 +41186,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -42240,7 +41227,6 @@ export const RECIPE_DRAFTS = [
       "Obierz i zetrzyj marchew.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -42282,7 +41268,6 @@ export const RECIPE_DRAFTS = [
       "Ugotuj brokuł do miękkości i odcedź.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -42324,7 +41309,6 @@ export const RECIPE_DRAFTS = [
       "Odważ pieczarki po duszeniu bez tłuszczu i podgrzej.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -42366,7 +41350,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój pomidora.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
@@ -42408,7 +41391,6 @@ export const RECIPE_DRAFTS = [
       "Umyj i pokrój ogórka.",
       "Połącz przygotowane składniki i dodaj oliwę."
     ],
-    "photo": null,
     "provenance": {
       "type": "original-draft",
       "author": "Mój Bilans — opracowanie własne z pomocą AI",
