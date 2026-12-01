@@ -16,7 +16,7 @@ function photoNode(recipe){
 }
 function list(){
   const rows=filtered(),host=byId('recipeBookList');host.replaceChildren();
-  byId('recipeBookCount').textContent=rows.length+' przepisów z '+catalog.length+' roboczych';
+  byId('recipeBookCount').textContent=rows.length+' przepisów z '+catalog.length+' dostępnych';
   for(const r of rows.slice(0,shown)){
     const p=portion(r,1),button=el('button',undefined,'rb-card');button.type='button';
     const image=photoNode(r);if(image){button.append(image);if(r.photo.origin==='ai-generated')button.append(el('small',r.photo.label));}
@@ -44,7 +44,7 @@ function updatePortion(){
   if(!selected)return;
   const servings=Number(byId('recipeBookServings').value),p=portion(selected,servings);
   byId('recipeBookAdd').disabled=!p;
-  if(!p)return;
+  if(!p){byId('recipeBookTotals').textContent='Wprowadź poprawną liczbę porcji.';byId('recipeBookIngredients').replaceChildren();return;}
   byId('recipeBookTotals').textContent=Math.round(p.totals.kcal)+' kcal · B '+nf.format(p.totals.protein)+' g · W '+nf.format(p.totals.carbs)+' g · T '+nf.format(p.totals.fat)+' g';
   const items=byId('recipeBookIngredients');items.replaceChildren();selected.ingredients.forEach(i=>items.append(el('li',i.name+' — '+nf.format(i.grams*servings/selected.servings)+' '+(i.productId.startsWith('base:milk-')?'ml':'g'))));
   byId('recipeBookDate').textContent='Do dziennika: '+(globalThis.MojBilansRecipes?.getDate()??'—');
