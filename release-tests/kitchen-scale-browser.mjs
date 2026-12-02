@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { chromium } from 'playwright';
+import { readFileSync } from 'node:fs';
 const server = spawn(process.execPath, ['preview-server.mjs'], { env:{...process.env,PORT:'4199'}, stdio:'inherit' });
 let browser;
 try {
@@ -23,8 +24,22 @@ try {
   await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
   await page.reload();
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
-  assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0-alpha\.5/);
-  const cached=await page.evaluate(async()=>{const cache=await caches.open('moj-bilans-preview-recipes-v350-kitchen-scale-preview-4');return Promise.all(['ui/kitchen-scale.mjs?v=3.5.0-alpha.5','domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));});
+  // Verify the exact committed preview, independent of the production release version.
+  const html=readFileSync('preview/index.html','utf8'),worker=readFileSync('preview/sw.js','utf8');
+  const version=html.match(/<p id="appVersion"[^>]*>Wersja aplikacji: <strong>([^<]+)<\/strong><\/p>/)?.[1];
+  const revision=worker.match(/const CACHE = PREFIX \+ '([^']+)';/)?.[1];
+  const scaleAsset=html.match(/src="\.\/(ui\/kitchen-scale\.mjs\?v=[^"]+)"/)?.[1];
+  assert.match(version??'',/^\d+\.\d+\.\d+(?:-alpha\.\d+)?$/);
+  assert.ok(html.includes('TEST · Mój Bilans '+version+' · Osobne dane testowe'));
+  assert.ok(revision?.startsWith('v'+version.split('-')[0].replaceAll('.','')+'-'));
+  assert.ok(revision.includes('preview'));
+  assert.ok(scaleAsset&&worker.includes("'./"+scaleAsset+"'"));
+  assert.equal((await page.locator('#appVersion').textContent()).trim(),'Wersja aplikacji: '+version);
+  const cached=await page.evaluate(async({cacheName,scaleAsset})=>{
+    if(!(await caches.keys()).includes(cacheName))return [false,false,false];
+    const cache=await caches.open(cacheName);
+    return Promise.all([scaleAsset,'domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));
+  },{cacheName:'moj-bilans-preview-recipes-'+revision,scaleAsset});
   assert.deepEqual(cached,[true,true,true]);
   await context.setOffline(true);
   await page.reload();
