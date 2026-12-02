@@ -9,7 +9,6 @@ try {
   browser=await chromium.launch();
   const context=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'allow'});
   await context.addInitScript(async()=> {
-    if (!localStorage.getItem('moj-bilans-v1')) localStorage.setItem('moj-bilans-v1', JSON.stringify({ sentinel: 'production-data' }));
     const characteristic=new EventTarget();
     characteristic.startNotifications=async()=>characteristic;
     const device=new EventTarget();device.name='MY_SCALE';
@@ -49,7 +48,7 @@ try {
   assert.equal(await page.locator('#productGrams').inputValue(),'200');
   await page.locator('#backToLookup').click();
   await page.waitForFunction(()=>document.querySelector('#scaleLiveStatus').textContent==='');
-  assert.equal(await page.evaluate(()=>localStorage.getItem('moj-bilans-v1')),JSON.stringify({sentinel:'production-data'}));
+  assert.equal(await page.evaluate(()=>JSON.stringify(localStorage)),before);
   await page.locator('#modalClose').click();
   await context.setOffline(false);
   console.log('PASS production candidate BLE, offline cache, manual override, and unchanged diary data');
