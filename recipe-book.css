@@ -7,3 +7,19 @@
 .rb-detail li{margin:8px 0}
 #page-recipes [hidden]{display:none!important}
 
+
+.rf-panel{margin-bottom:12px}
+.rf-panel summary{cursor:pointer;min-height:44px;padding:8px 0}
+.rf-panel summary span{display:block;color:var(--muted);font-size:13px;margin:6px 0}
+.rf-panel[open] summary{margin-bottom:12px}
+.rf-panel select,.rf-panel input[type=search]{width:100%;min-width:0}
+.rf-options{max-height:300px;overflow:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:8px;margin:8px 0}
+.rf-option{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 12px;border-bottom:1px solid var(--line);cursor:pointer}
+.rf-option:last-child{border-bottom:0}
+.rf-option input[type=checkbox]{width:20px;height:20px;flex:none;margin:0}
+.rf-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.rf-chip{min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.rf-actions{display:grid;grid-template-columns:1fr;gap:8px}
+.rf-actions button{min-height:44px}
+#recipeFinderAll{grid-column:1/-1}
+.rb-card .rf-match{font-size:14px;color:var(--text)}

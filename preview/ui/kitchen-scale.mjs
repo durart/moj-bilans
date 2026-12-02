@@ -10,7 +10,7 @@ const forgetButton = document.getElementById('scaleForget');
 const status = document.getElementById('scaleStatus');
 const liveStatus = document.getElementById('scaleLiveStatus');
 const supported = !!navigator.bluetooth && window.isSecureContext;
-const enabledKey = 'moj-bilans-preview-scale-enabled-v1';
+const enabledKey = 'moj-bilans-scale-enabled-v1';
 const visible = () => !form.classList.contains('hidden') && !modal.classList.contains('hidden') && modal.getAttribute('aria-hidden') !== 'true';
 let enabled = localStorage.getItem(enabledKey) !== 'false';
 let connecting = false;

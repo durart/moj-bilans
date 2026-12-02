@@ -51,6 +51,5 @@ jobs:
         run: |
           git diff --exit-code -- preview/
           test -f preview/index.html
-          grep -q '3.5.0' index.html
-          grep -q 'v350-smart-kitchen-scale-1' sw.js
+          node release-tests/production-smoke.mjs
           ! grep -q 'scaleDiagnostics' index.html

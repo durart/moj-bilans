@@ -1,0 +1,30 @@
+name: Smart Recipe Finder qualification
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'domain/recipe-finder.mjs'
+      - 'ui/recipe-finder.mjs'
+      - 'recipe-book.mjs'
+      - 'recipe-book.css'
+      - 'index.html'
+      - 'tests/recipe-finder.test.mjs'
+      - 'release-tests/recipe-finder-browser.mjs'
+      - '.github/workflows/recipe-finder.yml'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check ui/recipe-finder.mjs && node --check recipe-book.mjs && node --test tests/recipe-finder.test.mjs
+      - run: node build-staging.mjs && node test_staging_parity.mjs && node release-tests/verify-preview-assets.mjs
+      - run: npm install --no-save --package-lock=false playwright@1.58.2 && npx playwright install --with-deps chromium
+      - run: node release-tests/recipe-finder-browser.mjs
