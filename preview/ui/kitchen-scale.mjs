@@ -9,6 +9,7 @@ const disconnectButton = document.getElementById('scaleDisconnect');
 const forgetButton = document.getElementById('scaleForget');
 const status = document.getElementById('scaleStatus');
 const liveStatus = document.getElementById('scaleLiveStatus');
+const diagnosticsOutput = document.getElementById('scaleDiagnosticsOutput');
 const supported = !!navigator.bluetooth && window.isSecureContext;
 const enabledKey = 'moj-bilans-preview-scale-enabled-v1';
 const visible = () => !form.classList.contains('hidden') && !modal.classList.contains('hidden') && modal.getAttribute('aria-hidden') !== 'true';
@@ -61,6 +62,18 @@ const session = createScaleSession({
     connectButton.disabled = state.busy || state.connected;
     disconnectButton.disabled = !state.busy && !state.connected;
     status.textContent = messages[state.status] || '';
+    if (diagnosticsOutput) {
+      const details = state.diagnostics;
+      diagnosticsOutput.textContent = [
+        'Status: ' + state.status,
+        'Połączono: ' + (state.connected ? 'tak' : 'nie'),
+        'Pakiety BLE: ' + details.packets,
+        'Odrzucone: ' + details.rejected,
+        'Ostatni HEX: ' + (details.lastHex || 'brak'),
+        'Odczyt: ' + (state.reading?.grams ?? 'brak') + (state.reading ? ' g' : ''),
+        'Błąd: ' + (details.lastError || 'brak')
+      ].join('\n');
+    }
     if (state.status === 'reading') receiveReading(state);
     else if (state.status === 'invalid' || state.status === 'stale' || state.status === 'disconnected' || state.status === 'error') clearPending();
   }

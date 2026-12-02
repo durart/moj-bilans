@@ -23,8 +23,8 @@ try {
   await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
   await page.reload();
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
-  assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0-alpha\.5/);
-  const cached=await page.evaluate(async()=>{const cache=await caches.open('moj-bilans-preview-recipes-v350-kitchen-scale-preview-4');return Promise.all(['ui/kitchen-scale.mjs?v=3.5.0-alpha.5','domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));});
+  assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0-alpha\.6/);
+  const cached=await page.evaluate(async()=>{const cache=await caches.open('moj-bilans-preview-recipes-v350-kitchen-scale-preview-5');return Promise.all(['ui/kitchen-scale.mjs?v=3.5.0-alpha.6','domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));});
   assert.deepEqual(cached,[true,true,true]);
   await context.setOffline(true);
   await page.reload();
@@ -35,6 +35,8 @@ try {
   const before=await page.evaluate(()=>JSON.stringify(localStorage));
   await page.waitForFunction(()=>document.querySelector('#scaleStatus').textContent.includes('Połączono'));
   await page.evaluate(()=>window.sendZeroFrame());
+  await page.waitForFunction(()=>document.querySelector('#scaleDiagnosticsOutput').textContent.includes('Pakiety BLE: 1'));
+  assert.match(await page.locator('#scaleDiagnosticsOutput').textContent(),/Ostatni HEX: AC 41/);
   await page.waitForTimeout(900);
   assert.notEqual(await page.locator('#productGrams').inputValue(),'0');
   await page.evaluate(()=>window.sendScaleFrame());
@@ -42,6 +44,8 @@ try {
   await page.evaluate(()=>window.sendScaleFrame());
   assert.notEqual(await page.locator('#productGrams').inputValue(),'344');
   await page.waitForFunction(()=>document.querySelector('#productGrams').value==='344');
+  assert.match(await page.locator('#scaleDiagnosticsOutput').textContent(),/Pakiety BLE: 3/);
+  assert.match(await page.locator('#scaleDiagnosticsOutput').textContent(),/Odczyt: 344 g/);
   assert.equal(await page.evaluate(()=>JSON.stringify(localStorage)),before);
   await page.locator('#productGrams').fill('200');
   await page.evaluate(()=>window.sendScaleFrame());

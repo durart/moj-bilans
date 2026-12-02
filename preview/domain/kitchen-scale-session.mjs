@@ -2,7 +2,9 @@ import { decodeScaleFrame } from './kitchen-scale.mjs';
 
 export function createScaleSession({ bluetooth, onChange = () => {}, now = Date.now, schedule = setTimeout, cancel = clearTimeout }) {
   let active = null, pending = false, timer, reading = null, fresh = false, status = 'idle';
-  const emit = next => { status = next; onChange({ status, reading, fresh, busy: pending, connected: !!active?.ready }); };
+  let packets = 0, rejected = 0, lastHex = '', lastError = '';
+  const emit = next => { status = next; onChange({ status, reading, fresh, busy: pending, connected: !!active?.ready,
+    diagnostics: { packets, rejected, lastHex, lastError } }); };
   const invalidate = () => { cancel(timer); timer = undefined; fresh = false; };
   function close(status = 'disconnected') {
     const old = active;
@@ -20,6 +22,7 @@ export function createScaleSession({ bluetooth, onChange = () => {}, now = Date.
     if (!bluetooth) { emit('unsupported'); return; }
     pending = true;
     reading = null;
+    packets = 0; rejected = 0; lastHex = ''; lastError = '';
     const session = {};
     active = session;
     emit('connecting');
@@ -40,8 +43,11 @@ export function createScaleSession({ bluetooth, onChange = () => {}, now = Date.
         if (active !== session || event.target !== characteristic || !device.gatt.connected) return;
         invalidate();
         const view = characteristic.value;
-        const decoded = view && decodeScaleFrame(new Uint8Array(view.buffer, view.byteOffset, view.byteLength));
-        if (!decoded) { emit('invalid'); return; }
+        const bytes = view && new Uint8Array(view.buffer, view.byteOffset, view.byteLength);
+        packets += 1;
+        lastHex = bytes ? Array.from(bytes, byte => byte.toString(16).padStart(2, '0')).join(' ').toUpperCase() : '';
+        const decoded = bytes && decodeScaleFrame(bytes);
+        if (!decoded) { rejected += 1; emit('invalid'); return; }
         reading = { ...decoded, timestamp: now() };
         fresh = true;
         const captured = reading;
@@ -52,7 +58,10 @@ export function createScaleSession({ bluetooth, onChange = () => {}, now = Date.
       await characteristic.startNotifications();
       if (active !== session) return;
       session.ready = true;
-    } catch { if (active === session) close('error'); }
+    } catch (error) {
+      lastError = error instanceof Error ? error.name : 'UnknownError';
+      if (active === session) close('error');
+    }
     finally { pending = false; emit(active === session && session.ready && status === 'connecting' ? 'connected' : status); }
   }
   function getGrams() {
