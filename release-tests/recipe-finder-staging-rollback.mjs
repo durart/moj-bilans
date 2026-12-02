@@ -66,6 +66,34 @@ try{
   const load=async(p,url)=>{await p.goto(url);await p.evaluate(()=>navigator.serviceWorker.ready);await p.reload();await p.waitForFunction(()=>!!navigator.serviceWorker.controller);};
   const get=(p,k)=>p.evaluate(key=>localStorage.getItem(key),k);
   const writable=p=>p.waitForFunction(()=>document.querySelector('#np21SaveStatus').textContent.includes('gotowy do bezpiecznego zapisu'));
+  const inspect=async(p,label)=>{
+    const snapshot=await p.evaluate(async()=>{
+      const describe=w=>w?{state:w.state,scriptURL:w.scriptURL}:null;
+      const registrations=(await navigator.serviceWorker.getRegistrations()).map(r=>({scope:r.scope,active:describe(r.active),waiting:describe(r.waiting),installing:describe(r.installing)}));
+      const stores=[];
+      for(const name of await caches.keys()){
+        const cache=await caches.open(name);
+        const requests=await cache.keys();
+        const shells=[];
+        for(const request of requests){
+          const url=new URL(request.url);
+          if(url.pathname.endsWith('/')||url.pathname.endsWith('/index.html')){
+            const response=await cache.match(request);
+            const html=response?await response.text():null;
+            shells.push({url:request.url,method:request.method,status:response?.status??null,title:html?.match(/<title>([^<]+)<\/title>/)?.[1]??null,length:html?.length??null});
+          }
+        }
+        stores.push({name,count:requests.length,keys:requests.map(r=>r.url),shells});
+      }
+      return {location:location.href,origin:location.origin,controller:describe(navigator.serviceWorker.controller),registrations,stores};
+    });
+    console.log('CACHE_DIAGNOSTIC '+label+' '+JSON.stringify(snapshot));
+    return snapshot;
+  };
+  context.on('request',req=>{
+    if(req.url().startsWith(preview)&&(/\/sw\.js(?:\?|$)/.test(req.url())||req.url()===preview||req.url()===preview+'index.html'))
+      console.log('REQUEST_DIAGNOSTIC '+JSON.stringify({url:req.url(),method:req.method(),worker:!!req.serviceWorker()}));
+  });
   await load(prod,base);await writable(prod);await load(page,preview);await writable(page);
   assert.match(await prod.locator('#appVersion').textContent(),/3\.5\.0/);
   assert.match(await page.locator('#appVersion').textContent(),/3\.6\.0/);
@@ -96,22 +124,44 @@ try{
   await context.setOffline(true);await page.reload();await writable(page);
   assert.equal(await get(page,previewKey),added);
   await context.setOffline(false);
+  await inspect(page,'before-rollback-preview');
+  await inspect(prod,'before-rollback-production');
   console.log('PASS malformed selection sanitized, explicit diary confirmation, separate production keys and mixed-version offline');
   // Simulate deployment rollback on the same origin. Only the temporary preview directory changes.
   await rm(join(live,'preview'),{recursive:true,force:true});
   await cp(join(rollback,'preview'),join(live,'preview'),{recursive:true});
-  await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
+  const rollbackResponse=await fetch(preview+'sw.js');
+  assert.equal(rollbackResponse.status,200);
+  assert.equal(sha(Buffer.from(await rollbackResponse.arrayBuffer())),sha(await readFile(join(rollback,'preview/sw.js'))));
+  // Capture the specific installing/waiting worker, not merely a cache name.
+  await page.evaluate(async()=>{
+    const reg=await navigator.serviceWorker.getRegistration(location.href);
+    if(!reg||reg.scope!==new URL('./',location.href).href)throw Error('Incorrect preview worker scope');
+    const previous=reg.active;
+    window.__rollbackWorkerTrace=[];
+    const trace=worker=>{
+      if(!worker)return;
+      const record=()=>window.__rollbackWorkerTrace.push({state:worker.state,scriptURL:worker.scriptURL});
+      record();worker.addEventListener('statechange',record);
+    };
+    reg.addEventListener('updatefound',()=>trace(reg.installing));
+    await reg.update();
+    trace(reg.installing??reg.waiting??reg.active);
+    window.__rollbackPreviousWorker=previous;
+  });
   // A waiting worker may activate between separate browser evaluations.
   // Capture it once; otherwise require proof that the rollback worker already activated.
   await page.waitForFunction(async()=>{
     const reg=await navigator.serviceWorker.getRegistration();
     const waiting=reg?.waiting;
-    if(waiting){waiting.postMessage({type:'SKIP_WAITING'});return true;}
+    if(waiting&&waiting!==window.__rollbackPreviousWorker){waiting.postMessage({type:'SKIP_WAITING'});return true;}
     const keys=await caches.keys();
-    return reg?.active?.state==='activated'&&!reg.installing&&keys.includes('moj-bilans-preview-recipes-v350-smart-kitchen-scale-rollback-preview-1')&&!keys.includes('moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1');
+    return reg?.active!==window.__rollbackPreviousWorker&&reg?.active?.state==='activated'&&!reg.installing&&keys.includes('moj-bilans-preview-recipes-v350-smart-kitchen-scale-rollback-preview-1')&&!keys.includes('moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1');
   });
   // A controlled tab may still be bound to the old worker during its lifecycle transition.
   // Close only the preview tab; retain the browser context, all storage and the production tab.
+  console.log('WORKER_TRACE '+JSON.stringify(await page.evaluate(()=>window.__rollbackWorkerTrace)));
+  await inspect(page,'before-preview-close');
   await page.close();
   const rollbackCache='moj-bilans-preview-recipes-v350-smart-kitchen-scale-rollback-preview-1';
   const candidateCache='moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1';
@@ -121,15 +171,28 @@ try{
     return reg?.scope===preview&&reg.active?.state==='activated'&&!reg.waiting&&!reg.installing&&
       keys.includes(rollbackCache)&&!keys.includes(candidateCache)&&keys.includes('moj-bilans-cache-v350-smart-kitchen-scale-1');
   },{preview,rollbackCache,candidateCache});
+  const after=await inspect(prod,'after-activation-production');
+  const rollbackStore=after.stores.find(store=>store.name===rollbackCache);
+  assert.ok(rollbackStore,'Expected real rollback cache, not an implicitly created cache');
   const expectedHtml=await readFile(join(rollback,'preview/index.html'),'utf8');
   assert.match(expectedHtml,/Wersja aplikacji: <strong>3\.5\.0<\/strong>/);
   for(const path of ['', 'index.html']){
     const served=await fetch(preview+path);assert.equal(served.status,200);assert.equal(await served.text(),expectedHtml);
+    const url=new URL(path||'./',preview).href;
     const cached=await prod.evaluate(async({rollbackCache,url})=>{
-      const cache=await caches.open(rollbackCache);const response=await cache.match(url);
-      return response?await response.text():null;
-    },{rollbackCache,url:preview+path});
-    assert.equal(cached===null?null:sha(cached),sha(expectedHtml),'Rollback cache HTML must equal the exact baseline: '+path);
+      if(!(await caches.keys()).includes(rollbackCache))return {exists:false,urls:[],exact:null,byKey:null};
+      const cache=await caches.open(rollbackCache);
+      const requests=await cache.keys();
+      const request=requests.find(r=>r.url===url&&r.method==='GET');
+      const exact=await cache.match(url);
+      const byKey=request?await cache.match(request):null;
+      return {exists:true,urls:requests.map(r=>r.url),exact:exact?await exact.text():null,byKey:byKey?await byKey.text():null};
+    },{rollbackCache,url});
+    console.log('SHELL_DIAGNOSTIC '+JSON.stringify({url,exists:cached.exists,urls:cached.urls,exactHash:cached.exact===null?null:sha(cached.exact),byKeyHash:cached.byKey===null?null:sha(cached.byKey),expectedHash:sha(expectedHtml)}));
+    assert.ok(cached.exists);
+    assert.ok(cached.urls.includes(url),'Exact request URL missing: '+url);
+    assert.equal(cached.exact===null?null:sha(cached.exact),sha(expectedHtml),'Rollback cache URL lookup must equal the exact baseline: '+url);
+    assert.equal(cached.byKey===null?null:sha(cached.byKey),sha(expectedHtml),'Rollback cache request lookup must equal the exact baseline: '+url);
   }
   page=await context.newPage();page.on('pageerror',e=>errors.push(String(e)));
   await load(page,preview);await writable(page);
