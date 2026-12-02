@@ -17,6 +17,17 @@ const finderKey='moj-bilans-preview-recipe-finder-v1', prodFinderKey='moj-bilans
 const date=new Date().toISOString().slice(0,10);
 const fixture={entries:[{id:'existing',name:'Synthetic existing meal',date,meal:'lunch',grams:100,nutrients:{kcal:100,protein:5,carbs:15,fat:2}}],custom:[],recent:[],water:[],goals:{kcal:2300,protein:160,carbs:240,fat:75,water:2500},dayConfirmations:[],energyExpenditure:[]};
 const pause=ms=>new Promise(r=>setTimeout(r,ms));
+// Resolve asynchronous browser predicates in Node, then require a literal true.
+// Do not treat a Promise, JSHandle or partial worker installation as success.
+async function waitUntil(label,predicate,timeout=60000){
+  const deadline=Date.now()+timeout;
+  do{
+    const result=await predicate();
+    if(result===true)return;
+    await pause(100);
+  }while(Date.now()<deadline);
+  throw Error('Timed out waiting for '+label);
+}
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 let server,browser;
 try{
@@ -151,13 +162,13 @@ try{
   });
   // A waiting worker may activate between separate browser evaluations.
   // Capture it once; otherwise require proof that the rollback worker already activated.
-  await page.waitForFunction(async()=>{
+  await waitUntil('new rollback worker installed or activated',()=>page.evaluate(async()=>{
     const reg=await navigator.serviceWorker.getRegistration();
     const waiting=reg?.waiting;
     if(waiting&&waiting!==window.__rollbackPreviousWorker){waiting.postMessage({type:'SKIP_WAITING'});return true;}
     const keys=await caches.keys();
     return reg?.active!==window.__rollbackPreviousWorker&&reg?.active?.state==='activated'&&!reg.installing&&keys.includes('moj-bilans-preview-recipes-v350-smart-kitchen-scale-rollback-preview-1')&&!keys.includes('moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1');
-  });
+  }));
   // A controlled tab may still be bound to the old worker during its lifecycle transition.
   // Close only the preview tab; retain the browser context, all storage and the production tab.
   console.log('WORKER_TRACE '+JSON.stringify(await page.evaluate(()=>window.__rollbackWorkerTrace)));
@@ -165,15 +176,21 @@ try{
   await page.close();
   const rollbackCache='moj-bilans-preview-recipes-v350-smart-kitchen-scale-rollback-preview-1';
   const candidateCache='moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1';
-  await prod.waitForFunction(async({preview,rollbackCache,candidateCache})=>{
+  await waitUntil('rollback activated and obsolete preview cache removed',()=>prod.evaluate(async({preview,rollbackCache,candidateCache})=>{
     const reg=await navigator.serviceWorker.getRegistration(preview);
     const keys=await caches.keys();
     return reg?.scope===preview&&reg.active?.state==='activated'&&!reg.waiting&&!reg.installing&&
       keys.includes(rollbackCache)&&!keys.includes(candidateCache)&&keys.includes('moj-bilans-cache-v350-smart-kitchen-scale-1');
-  },{preview,rollbackCache,candidateCache});
+  },{preview,rollbackCache,candidateCache}));
   const after=await inspect(prod,'after-activation-production');
   const rollbackStore=after.stores.find(store=>store.name===rollbackCache);
   assert.ok(rollbackStore,'Expected real rollback cache, not an implicitly created cache');
+  const rollbackWorkerText=await readFile(join(rollback,'preview/sw.js'),'utf8');
+  const requiredRollbackAssets=[...new Set([...rollbackWorkerText.matchAll(/'\.\/([^']*)'/g)].map(m=>m[1]))].filter(path=>!path.startsWith('icons/'));
+  assert.ok(requiredRollbackAssets.length>60);
+  for(const asset of requiredRollbackAssets)assert.ok(rollbackStore.keys.includes(new URL(asset||'./',preview).href),'Required rollback cache asset missing: '+asset);
+  assert.ok(!after.stores.some(store=>store.name===candidateCache),'Old preview cache survived activation');
+  assert.ok(after.registrations.some(reg=>reg.scope===preview&&reg.active?.state==='activated'&&!reg.installing&&!reg.waiting),'Rollback worker not fully activated');
   const expectedHtml=await readFile(join(rollback,'preview/index.html'),'utf8');
   assert.match(expectedHtml,/Wersja aplikacji: <strong>3\.5\.0<\/strong>/);
   for(const path of ['', 'index.html']){
