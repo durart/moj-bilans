@@ -55,7 +55,7 @@ try{
     if(location.pathname.includes('/preview/')&&localStorage.getItem(finderKey)===null)
       localStorage.setItem(finderKey,JSON.stringify(['base:egg','base:egg','unknown','<img onerror=alert(1)>',null]));
   },{fixture,prodKey,previewKey,finderKey});
-  const prod=await context.newPage(),page=await context.newPage(),errors=[];
+  const prod=await context.newPage(),errors=[];let page=await context.newPage();
   for(const p of [prod,page])p.on('pageerror',e=>errors.push(String(e)));
   const load=async(p,url)=>{await p.goto(url);await p.evaluate(()=>navigator.serviceWorker.ready);await p.reload();await p.waitForFunction(()=>!!navigator.serviceWorker.controller);};
   const get=(p,k)=>p.evaluate(key=>localStorage.getItem(key),k);
@@ -104,13 +104,38 @@ try{
     const keys=await caches.keys();
     return !!reg?.active&&keys.includes('moj-bilans-preview-recipes-v350-smart-kitchen-scale-preview-1')&&!keys.includes('moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1');
   });
-  await page.waitForFunction(async()=>{const r=await navigator.serviceWorker.getRegistration();const keys=await caches.keys();return !r.waiting&&keys.includes('moj-bilans-preview-recipes-v350-smart-kitchen-scale-preview-1')&&!keys.includes('moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1');});
-  await page.reload();await writable(page);
+  // A controlled tab may still be bound to the old worker during its lifecycle transition.
+  // Close only the preview tab; retain the browser context, all storage and the production tab.
+  await page.close();
+  const rollbackCache='moj-bilans-preview-recipes-v350-smart-kitchen-scale-preview-1';
+  const candidateCache='moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1';
+  await prod.waitForFunction(async({preview,rollbackCache,candidateCache})=>{
+    const reg=await navigator.serviceWorker.getRegistration(preview);
+    const keys=await caches.keys();
+    return reg?.scope===preview&&reg.active?.state==='activated'&&!reg.waiting&&!reg.installing&&
+      keys.includes(rollbackCache)&&!keys.includes(candidateCache)&&keys.includes('moj-bilans-cache-v350-smart-kitchen-scale-1');
+  },{preview,rollbackCache,candidateCache});
+  const expectedHtml=await readFile(join(rollback,'preview/index.html'),'utf8');
+  assert.match(expectedHtml,/Wersja aplikacji: <strong>3\.5\.0<\/strong>/);
+  for(const path of ['', 'index.html']){
+    const served=await fetch(preview+path);assert.equal(served.status,200);assert.equal(await served.text(),expectedHtml);
+    const cached=await prod.evaluate(async({rollbackCache,url})=>{
+      const cache=await caches.open(rollbackCache);const response=await cache.match(url);
+      return response?await response.text():null;
+    },{rollbackCache,url:preview+path});
+    assert.equal(cached,expectedHtml,'Rollback cache HTML must equal the exact baseline: '+path);
+  }
+  page=await context.newPage();page.on('pageerror',e=>errors.push(String(e)));
+  await load(page,preview);await writable(page);
+  assert.equal(await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();return reg?.scope;}),preview);
+  assert.ok(await page.evaluate(()=>navigator.serviceWorker.controller?.state==='activated'));
   assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0/);
   assert.equal(await page.locator('#recipeFinderPanel').count(),0);
   assert.equal(await get(page,previewKey),added);assert.equal(await get(prod,prodKey),prodRaw);
   await context.setOffline(true);await page.reload();await writable(page);
   assert.equal(await get(page,previewKey),added);assert.equal(await get(prod,prodKey),prodRaw);
+  assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0/);
+  assert.equal(await page.locator('#recipeFinderPanel').count(),0);
   assert.deepEqual(errors,[]);
   console.log('PASS actual staging rollback to 3.5.0: scoped cache transition, exact diary preservation and offline reload');
   await context.close();
