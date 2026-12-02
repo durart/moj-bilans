@@ -1,0 +1,3 @@
+# Vegetable Database 3.6.1
+Baseline: 28ac13b5e0d88a3e805800bcf3262b001bf3ae38
+HLD/LLD: extend existing produce module; shared searchBasicFoods is used by local suggestions and online search. Generic unbranded vegetables remain visible with a store filter; branded records keep existing filtering. No schema or storage change. Existing IDs and records retained. 51 added records, approximate manually compiled reference values following existing USDA SR Legacy convention; individual FDC records not independently verified. Do not treat as label data. Qualification: npm test, browser search with store filter, offline, recipe regression, staging parity, cache transition and rollback to 3.6.0. No publication authorized.

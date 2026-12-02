@@ -59,7 +59,8 @@ export function searchBasicFoods(query, limit = 30, store = 'all') {
   const q = normalizeText(raw);
   if (q.length < 2) return [];
   const barcode = isBarcode(raw);
-  return BASIC_FOODS.filter(food => store === 'all' || (food.storeKeys || []).includes(store))
+  return BASIC_FOODS.filter(food => store === 'all' || (food.storeKeys || []).includes(store) ||
+      (food.category === 'veg' && !food.code && !(food.storeKeys || []).length))
     .map(food => ({ food, score: barcode ? (food.code === raw ? 500 : 0) : matchFood(q, food) }))
     .filter(it => it.score > 0)
     .sort((a, b) => b.score - a.score || a.food.name.localeCompare(b.food.name, 'pl'))
