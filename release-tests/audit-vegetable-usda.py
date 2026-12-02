@@ -75,6 +75,10 @@ with zipfile.ZipFile(sys.argv[1]) as archive:
         if r['fdc_id'] in wanted and r['nutrient_id'] in {'1008','1003','1004','1005','1079'} and r['amount']:
             values[r['fdc_id']][r['nutrient_id']]=float(r['amount'])
 report=[]
+for key in mapping:
+    if not candidates[key] or key in {'lambs-lettuce','chicory','horseradish','cucumber-pickled','tomato-canned','mint'}:
+        terms={'fava-boiled':'broadbeans','corn-canned':'corn, sweet','peas-canned':'peas, green','broccoli-frozen':'broccoli, frozen','spinach-frozen':'spinach, frozen','lambs-lettuce':'cornsalad','chicory':'chicory','horseradish':'horseradish','cucumber-pickled':'pickles, cucumber','tomato-canned':'tomatoes, red','mint':'mint'}
+        print('REVIEW',key,json.dumps([(fid,d) for fid,d in foods.items() if terms[key] in d.casefold()]))
 for key,query in mapping.items():
     row=records[key]
     item={'id':row['id'],'name':row['name'],'query':query,'current':{k:row[k] for k in ('kcal','protein','fat','carbs','fiber')},'candidates':[]}
