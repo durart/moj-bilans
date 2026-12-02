@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { execFileSync, spawn } from 'node:child_process';
-import { mkdtemp, rm, cp, readFile, mkdir } from 'node:fs/promises';
+import { mkdtemp, rm, cp, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -34,6 +34,12 @@ try{
   }
   // Build rollback from exact 3.5.0 production sources, not from stale alpha.5 preview.
   execFileSync(process.execPath,['build-staging.mjs'],{cwd:rollback});
+  // A rollback is a new deployment, not a reuse of a previously activated cache.
+  // Preserve all 3.5.0 application bytes; change only the preview cache revision.
+  const rollbackWorkerPath=join(rollback,'preview/sw.js');
+  const rollbackWorker=await readFile(rollbackWorkerPath,'utf8');
+  assert.ok(rollbackWorker.includes("const CACHE = PREFIX + 'v350-smart-kitchen-scale-preview-1';"));
+  await writeFile(rollbackWorkerPath,rollbackWorker.replace("const CACHE = PREFIX + 'v350-smart-kitchen-scale-preview-1';","const CACHE = PREFIX + 'v350-smart-kitchen-scale-rollback-preview-1';"));
   server=spawn(process.execPath,['preview-server.mjs'],{cwd:live,env:{...process.env,PORT:'4199'},stdio:'inherit'});
   let ready=false;
   for(let i=0;i<60;i++){try{if((await fetch(base)).ok){ready=true;break;}}catch{}await pause(200);}
@@ -102,12 +108,12 @@ try{
     const waiting=reg?.waiting;
     if(waiting){waiting.postMessage({type:'SKIP_WAITING'});return true;}
     const keys=await caches.keys();
-    return !!reg?.active&&keys.includes('moj-bilans-preview-recipes-v350-smart-kitchen-scale-preview-1')&&!keys.includes('moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1');
+    return reg?.active?.state==='activated'&&!reg.installing&&keys.includes('moj-bilans-preview-recipes-v350-smart-kitchen-scale-rollback-preview-1')&&!keys.includes('moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1');
   });
   // A controlled tab may still be bound to the old worker during its lifecycle transition.
   // Close only the preview tab; retain the browser context, all storage and the production tab.
   await page.close();
-  const rollbackCache='moj-bilans-preview-recipes-v350-smart-kitchen-scale-preview-1';
+  const rollbackCache='moj-bilans-preview-recipes-v350-smart-kitchen-scale-rollback-preview-1';
   const candidateCache='moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1';
   await prod.waitForFunction(async({preview,rollbackCache,candidateCache})=>{
     const reg=await navigator.serviceWorker.getRegistration(preview);
@@ -123,7 +129,7 @@ try{
       const cache=await caches.open(rollbackCache);const response=await cache.match(url);
       return response?await response.text():null;
     },{rollbackCache,url:preview+path});
-    assert.equal(cached,expectedHtml,'Rollback cache HTML must equal the exact baseline: '+path);
+    assert.equal(cached===null?null:sha(cached),sha(expectedHtml),'Rollback cache HTML must equal the exact baseline: '+path);
   }
   page=await context.newPage();page.on('pageerror',e=>errors.push(String(e)));
   await load(page,preview);await writable(page);
