@@ -36,7 +36,10 @@ try{
   assert.equal(changed.length,8);assert.ok(changed.every(p=>p.startsWith('preview/')));
   const outside=ref=>git('ls-tree','-r',ref).split('\n').filter(line=>!line.split('\t')[1].startsWith('preview/'));
   assert.equal(outside(baseline).length,283);assert.deepEqual(outside(candidate),outside(baseline));
-  assert.equal(git('rev-parse',candidate+':preview'),git('rev-parse','HEAD:preview'));
+  // Historical rollback fixture remains pinned to the original accepted 3.6.0 archive.
+  assert.equal(git('rev-parse',candidate+':preview'),'d5d7431442f8a5611e6e34bc1d90436d12aa4926');
+  // The current release must retain the separately accepted 3.6.1 preview exactly.
+  assert.equal(git('rev-parse','02cd6173456a02bde9b6dccf89afdd42a9d0c642:preview'),git('rev-parse','HEAD:preview'));
   for(const [ref,dest] of [[candidate,live],[baseline,rollback]]){
     await mkdir(dest);
     const archive=join(root,ref+'.tar');
