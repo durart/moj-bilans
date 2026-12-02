@@ -1,4 +1,6 @@
 name: Smart Kitchen Scale production candidate checks
+permissions:
+  contents: read
 on:
   pull_request:
     paths:
