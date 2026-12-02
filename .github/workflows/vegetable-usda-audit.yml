@@ -1,0 +1,21 @@
+name: Vegetable USDA source audit
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download official SR Legacy CSV archive
+        run: curl --fail --location --retry 3 --max-time 180 --output /tmp/sr-legacy.zip https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip
+      - name: Compare all 51 records
+        run: python3 release-tests/audit-vegetable-usda.py /tmp/sr-legacy.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vegetable-usda-audit
+          path: usda-audit.json
+          if-no-files-found: error
