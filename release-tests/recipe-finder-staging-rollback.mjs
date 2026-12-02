@@ -95,8 +95,15 @@ try{
   await rm(join(live,'preview'),{recursive:true,force:true});
   await cp(join(rollback,'preview'),join(live,'preview'),{recursive:true});
   await page.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
-  await page.waitForFunction(async()=>!!(await navigator.serviceWorker.getRegistration()).waiting);
-  await page.evaluate(async()=>{(await navigator.serviceWorker.getRegistration()).waiting.postMessage({type:'SKIP_WAITING'});});
+  // A waiting worker may activate between separate browser evaluations.
+  // Capture it once; otherwise require proof that the rollback worker already activated.
+  await page.waitForFunction(async()=>{
+    const reg=await navigator.serviceWorker.getRegistration();
+    const waiting=reg?.waiting;
+    if(waiting){waiting.postMessage({type:'SKIP_WAITING'});return true;}
+    const keys=await caches.keys();
+    return !!reg?.active&&keys.includes('moj-bilans-preview-recipes-v350-smart-kitchen-scale-preview-1')&&!keys.includes('moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1');
+  });
   await page.waitForFunction(async()=>{const r=await navigator.serviceWorker.getRegistration();const keys=await caches.keys();return !r.waiting&&keys.includes('moj-bilans-preview-recipes-v350-smart-kitchen-scale-preview-1')&&!keys.includes('moj-bilans-preview-recipes-v360-smart-recipe-finder-preview-1');});
   await page.reload();await writable(page);
   assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0/);
