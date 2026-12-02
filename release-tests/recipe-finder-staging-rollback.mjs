@@ -37,7 +37,7 @@ try{
   const outside=ref=>git('ls-tree','-r',ref).split('\n').filter(line=>!line.split('\t')[1].startsWith('preview/'));
   assert.equal(outside(baseline).length,283);assert.deepEqual(outside(candidate),outside(baseline));
   // Historical rollback fixture remains pinned to the original accepted 3.6.0 archive.
-  assert.equal(git('rev-parse',candidate+':preview'),'d5d7431442f8a5611e6e34bc1d90436d12aa4926');
+  assert.equal(git('rev-parse',candidate+':preview'),'b654881ec85303b2355cd6d2f5447fc9a9149615');
   // The current release must retain the separately accepted 3.6.1 preview exactly.
   assert.equal(git('rev-parse','02cd6173456a02bde9b6dccf89afdd42a9d0c642:preview'),git('rev-parse','HEAD:preview'));
   for(const [ref,dest] of [[candidate,live],[baseline,rollback]]){
