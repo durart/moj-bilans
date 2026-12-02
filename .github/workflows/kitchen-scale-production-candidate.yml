@@ -7,6 +7,7 @@ on:
       - 'ui/kitchen-scale.mjs'
       - 'domain/kitchen-scale*.mjs'
       - 'release-tests/kitchen-scale-production-browser.mjs'
+      - 'release-tests/kitchen-scale-production.test.mjs'
       - '.github/workflows/kitchen-scale-production-candidate.yml'
   workflow_dispatch:
 jobs:
@@ -24,7 +25,7 @@ jobs:
           node --check domain/kitchen-scale-session.mjs
           node --check domain/kitchen-scale.mjs
           node --check release-tests/kitchen-scale-production-browser.mjs
-          node --test preview/bluetooth-lab/scale-session.test.mjs
+          node --test preview/bluetooth-lab/scale-session.test.mjs release-tests/kitchen-scale-production.test.mjs
       - name: Install browser test dependencies
         run: |
           npm install --no-save --package-lock=false playwright@1.58.2
