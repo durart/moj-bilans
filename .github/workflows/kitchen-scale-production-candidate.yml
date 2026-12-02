@@ -34,6 +34,19 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Test production candidate without publishing
         run: node release-tests/kitchen-scale-production-browser.mjs
+      - name: Package exact candidate and verify ZIP integrity
+        run: |
+          git archive --format=zip --output=kitchen-scale-production-candidate.zip HEAD
+          unzip -t kitchen-scale-production-candidate.zip
+          sha256sum kitchen-scale-production-candidate.zip | tee kitchen-scale-production-candidate.sha256
+      - name: Upload candidate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: kitchen-scale-production-candidate
+          path: |
+            kitchen-scale-production-candidate.zip
+            kitchen-scale-production-candidate.sha256
+          if-no-files-found: error
       - name: Verify release isolation
         run: |
           git diff --exit-code -- preview/
