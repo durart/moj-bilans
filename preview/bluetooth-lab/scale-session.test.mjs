@@ -75,3 +75,21 @@ test('remembered device can reconnect after dropping connection', async () => {
   assert.equal(session.getGrams(), 47);
   session.close();
 });
+
+test('diagnostics count notifications and rejected frames without persisting identifiers', async () => {
+  const sim = createSimulatedScale();
+  let state;
+  const session = createScaleSession({ bluetooth: sim.bluetooth, onChange: next => { state = next; } });
+  await session.connect();
+  sim.send(capturedFrames[5].bytes);
+  assert.equal(state.diagnostics.packets, 1);
+  assert.equal(state.diagnostics.rejected, 0);
+  assert.equal(state.reading.grams, 344);
+  assert.match(state.diagnostics.lastHex, /^AC 41 /);
+  sim.send(new Uint8Array(20));
+  assert.equal(state.diagnostics.packets, 2);
+  assert.equal(state.diagnostics.rejected, 1);
+  assert.equal(state.status, 'invalid');
+  assert.equal('deviceId' in state.diagnostics, false);
+  session.close();
+});
