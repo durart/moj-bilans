@@ -11,7 +11,7 @@ bok-choy|Cabbage, chinese (pak-choi), raw
 lettuce-butterhead|Lettuce, butterhead (includes boston and bibb types), raw
 lambs-lettuce|Cornsalad, raw
 endive|Endive, raw
-chicory|Chicory greens, raw
+chicory|Chicory, witloof, raw
 watercress|Watercress, raw
 daikon|Radishes, oriental, raw
 rutabaga|Rutabagas, raw
@@ -30,7 +30,7 @@ bamboo-shoots|Bamboo shoots, raw
 mung-sprouts|Mung beans, mature seeds, sprouted, raw
 alfalfa-sprouts|Alfalfa seeds, sprouted, raw
 snow-peas|Peas, edible-podded, raw
-fava-boiled|Broadbeans (fava beans), immature seeds, cooked, boiled, drained, without salt
+fava-boiled|Broadbeans, immature seeds, cooked, boiled, drained, without salt
 edamame|Edamame, frozen, prepared
 spinach-boiled|Spinach, cooked, boiled, drained, without salt
 asparagus-boiled|Asparagus, cooked, boiled, drained
@@ -47,12 +47,12 @@ mushroom-boiled|Mushrooms, white, cooked, boiled, drained, without salt
 shiitake|Mushrooms, shiitake, raw
 enoki|Mushrooms, enoki, raw
 chanterelle|Mushrooms, chanterelle, raw
-cucumber-pickled|Pickles, cucumber, dill or kosher dill
-corn-canned|Corn, sweet, yellow, canned, drained solids
-peas-canned|Peas, green, canned, drained solids
-tomato-canned|Tomatoes, red, ripe, canned, packed in tomato juice
-broccoli-frozen|Broccoli, frozen, unprepared
-spinach-frozen|Spinach, frozen, chopped or leaf, unprepared"""
+cucumber-pickled|Pickles, cucumber, sour
+corn-canned|Corn, sweet, yellow, canned, whole kernel, drained solids
+peas-canned|Peas, green (includes baby and lesuer types), canned, drained solids, unprepared
+tomato-canned|Tomatoes, red, ripe, canned, packed in tomato juice, no salt added
+broccoli-frozen|Broccoli, frozen, chopped, unprepared
+spinach-frozen|Spinach, frozen, chopped or leaf, unprepared (Includes foods for USDA's Food Distribution Program)"""
 mapping = dict(line.split('|',1) for line in queries.splitlines())
 assert len(mapping)==51
 records = {}
