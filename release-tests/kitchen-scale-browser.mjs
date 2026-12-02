@@ -23,7 +23,7 @@ try {
   await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
   await page.reload();
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
-  assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0-alpha\.5/);
+  assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0-alpha\.6/);
   const cached=await page.evaluate(async()=>{const cache=await caches.open('moj-bilans-preview-recipes-v350-kitchen-scale-preview-5');return Promise.all(['ui/kitchen-scale.mjs?v=3.5.0-alpha.6','domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));});
   assert.deepEqual(cached,[true,true,true]);
   await context.setOffline(true);
