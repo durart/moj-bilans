@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { chromium } from 'playwright';
+import { readFileSync } from 'node:fs';
+import { releaseVersion, cacheRevision } from './release-contract.mjs';
 const server = spawn(process.execPath, ['preview-server.mjs'], { env:{...process.env,PORT:'4199'}, stdio:'inherit' });
 let browser;
 try {
@@ -22,8 +24,8 @@ try {
   await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
   await page.reload();
   await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
-  assert.match(await page.locator('#appVersion').textContent(),/3\.5\.0/);
-  const cached=await page.evaluate(async()=>{const cache=await caches.open('moj-bilans-cache-v350-smart-kitchen-scale-1');return Promise.all(['ui/kitchen-scale.mjs?v=3.5.0','domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));});
+  assert.ok((await page.locator('#appVersion').textContent()).includes(releaseVersion));
+  const cached=await page.evaluate(async cacheName=>{const cache=await caches.open(cacheName);return Promise.all(['ui/kitchen-scale.mjs?v=3.5.0','domain/kitchen-scale-session.mjs','domain/kitchen-scale.mjs'].map(async p=>!!(await cache.match(new URL(p,location.href)))));},'moj-bilans-cache-'+cacheRevision(readFileSync('sw.js','utf8')));
   assert.deepEqual(cached,[true,true,true]);
   await context.setOffline(true);
   await page.reload();
