@@ -59,6 +59,22 @@ try{
   const positions=await page.evaluate(()=>({results:document.querySelector('#searchResults').compareDocumentPosition(document.querySelector('.pfs-advanced'))}));
   assert.ok(positions.results & 4,JSON.stringify(positions)); // DOCUMENT_POSITION_FOLLOWING
  });
+ await verify('Generic onion remains searchable with Lidl and Biedronka filters',async()=>{
+  const before=await stored();
+  await page.locator('.pfs-advanced summary').click();
+  for(const store of ['lidl','biedronka']){
+   await page.locator('#foodStoreFilter').selectOption(store);
+   await page.locator('#searchName').fill('cebula');
+   await page.locator('#searchResults .food-card').filter({hasText:'Cebula biała'}).first().waitFor({timeout:12000});
+   await page.locator('#searchName').fill('baklazan');
+   await page.locator('#searchResults .food-card').filter({hasText:'Bakłażan'}).first().waitFor({timeout:12000});
+  }
+  await page.locator('#foodStoreFilter').selectOption('all');
+  await page.locator('.pfs-advanced summary').click();
+  await page.locator('#searchName').fill('ziemniaki');
+  await page.locator('#searchResults .food-card').filter({hasText:'Ziemniaki gotowane w wodzie'}).first().waitFor({timeout:12000});
+  assert.deepEqual(await stored(),before);
+ });
  await verify('Previously used grams are recalled for matching food; presets do not open keyboard',async()=>{
   await page.locator('#searchResults .food-card').filter({hasText:'Ziemniaki gotowane w wodzie'}).first().getByRole('button', {name:'Wybierz produkt'}).click();
   assert.equal(await page.locator('#productGrams').inputValue(),'180');
