@@ -36,6 +36,273 @@ export const RECIPE_DRAFTS = [
     }
   },
   {
+    "id": "shakshuka-classic",
+    "name": "Szakszuka klasyczna",
+    "category": "breakfast",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 400,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 200
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 50
+      },
+      {
+        "productId": "veg:pepper-red",
+        "grams": 80
+      },
+      {
+        "productId": "veg:garlic",
+        "grams": 5
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój cebulę, paprykę i pomidory. Posiekaj czosnek.",
+      "Na oliwie zeszklij cebulę, dodaj paprykę i smaż około 4 minut. Dodaj czosnek, szczyptę kminu rzymskiego i słodkiej papryki.",
+      "Dodaj pomidory, dopraw solą i pieprzem. Duś 8–10 minut, aż sos zgęstnieje.",
+      "Zrób dwa zagłębienia, wbij jajka i gotuj pod przykryciem 5–7 minut, aż jajka się zetną.",
+      "Przyprawy do smaku nie są wliczone do orientacyjnych makroskładników."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "menemen-turkish",
+    "name": "Menemen – turecka jajecznica z warzywami",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 325,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 180
+      },
+      {
+        "productId": "veg:pepper-red",
+        "grams": 70
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój paprykę i pomidory w drobną kostkę.",
+      "Na oliwie podsmaż paprykę przez 4 minuty. Dodaj pomidory i duś 6–8 minut, aż odparuje nadmiar wody.",
+      "Wbij jajka, wymieszaj z warzywami i smaż na małym ogniu do ścięcia. Dopraw solą i pieprzem.",
+      "Przyprawy do smaku nie są wliczone do orientacyjnych makroskładników."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "shakshuka-green",
+    "name": "Zielona szakszuka ze szpinakiem i cukinią",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 330,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "veg:spinach",
+        "grams": 100
+      },
+      {
+        "productId": "veg:zucchini",
+        "grams": 150
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 40
+      },
+      {
+        "productId": "veg:garlic",
+        "grams": 5
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój cebulę i cukinię, posiekaj czosnek. Umyj szpinak.",
+      "Na oliwie podsmaż cebulę i cukinię przez 5 minut. Dodaj czosnek i szpinak, duś do zmięknięcia.",
+      "Zrób dwa zagłębienia, wbij jajka i przykryj patelnię. Gotuj do ścięcia jajek, dopraw solą i pieprzem.",
+      "Przyprawy do smaku nie są wliczone do orientacyjnych makroskładników."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "eggs-white-beans-tomato",
+    "name": "Jajka na białej fasoli w sosie pomidorowym",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 390,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 100
+      },
+      {
+        "productId": "veg:tomato",
+        "grams": 180
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój cebulę i pomidory. Przygotuj ugotowaną, odsączoną fasolę.",
+      "Zeszklij cebulę na oliwie, dodaj pomidory i duś 7 minut. Dodaj fasolę, dopraw pieprzem i słodką papryką.",
+      "Zrób dwa miejsca na jajka, wbij je i gotuj pod przykryciem do ścięcia.",
+      "Przyprawy do smaku nie są wliczone do orientacyjnych makroskładników."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "tortilla-spanish-potato",
+    "name": "Tortilla española – prosty omlet ziemniaczany",
+    "category": "breakfast",
+    "minutes": 20,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 325,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "base:potato-boiled",
+        "grams": 180
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Ugotowane ziemniaki pokrój w cienkie plasterki, cebulę w kostkę.",
+      "Podsmaż cebulę i ziemniaki na oliwie przez 5 minut. Roztrzep jajka z odrobiną soli i wlej na patelnię.",
+      "Smaż na małym ogniu pod przykryciem. Kiedy spód się zetnie, ostrożnie odwróć omlet za pomocą talerza i dosmaż do pełnego ścięcia.",
+      "Przyprawy do smaku nie są wliczone do orientacyjnych makroskładników."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "omelette-zucchini-onion",
+    "name": "Omlet z cukinią i cebulą",
+    "category": "breakfast",
+    "minutes": 15,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 275,
+    "ingredients": [
+      {
+        "productId": "base:egg",
+        "grams": 120
+      },
+      {
+        "productId": "veg:zucchini",
+        "grams": 160
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Zetrzyj cukinię na grubych oczkach i odciśnij nadmiar wody. Posiekaj cebulę.",
+      "Podsmaż cebulę i cukinię na oliwie przez 4–5 minut.",
+      "Wlej roztrzepane jajka, dopraw solą i pieprzem. Smaż pod przykryciem na małym ogniu do pełnego ścięcia.",
+      "Przyprawy do smaku nie są wliczone do orientacyjnych makroskładników."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
     "id": "apple-skyr",
     "name": "Skyr z jabłkiem i orzechami",
     "category": "breakfast",
@@ -368,6 +635,300 @@ export const RECIPE_DRAFTS = [
       "nutrition": "Existing local reference food catalog; estimated",
       "reviewMethod": "Editorial desk review of ingredients, instructions, time and estimated yield; no cooking trial",
       "reviewDate": "2026-12-01"
+    }
+  },
+  {
+    "id": "one-pot-turkey-chili",
+    "name": "Jednogarnkowe chili z indykiem i czerwoną fasolą",
+    "category": "lunch",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 520,
+    "ingredients": [
+      {
+        "productId": "polish-staple:turkey-ground",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:beans-red",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 180
+      },
+      {
+        "productId": "veg:pepper-red",
+        "grams": 100
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Posiekaj cebulę i pokrój paprykę. Odważ odsączoną, ugotowaną fasolę (może być z puszki).",
+      "W garnku na oliwie podsmaż cebulę i mielonego indyka, rozdrabniając mięso. Dodaj paprykę, passatę i fasolę.",
+      "Dopraw kminem rzymskim, chili i solą do smaku. Duś 10–12 minut, aż sos zgęstnieje, a mięso osiągnie 74°C.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "one-pot-chicken-rice-peas",
+    "name": "Jednogarnkowy ryż z kurczakiem, papryką i groszkiem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 560,
+    "ingredients": [
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 70
+      },
+      {
+        "productId": "veg:pepper-red",
+        "grams": 100
+      },
+      {
+        "productId": "veg:peas",
+        "grams": 80
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Pokrój kurczaka, cebulę i paprykę. W garnku podsmaż je na oliwie przez 5 minut.",
+      "Wsyp suchy ryż, wlej około 180 ml wody (dostosuj do ryżu). Przykryj i gotuj na małym ogniu zgodnie z czasem na opakowaniu.",
+      "Na ostatnie 5–7 minut dodaj groszek. W razie potrzeby dolej wody. Gotuj, aż ryż będzie miękki, a kurczak osiągnie 74°C. Dopraw do smaku.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "one-pot-tuna-pasta-zucchini",
+    "name": "Makaron jednogarnkowy z tuńczykiem, cukinią i szpinakiem",
+    "category": "lunch",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 570,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:zucchini",
+        "grams": 150
+      },
+      {
+        "productId": "veg:spinach",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 180
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój cukinię. W garnku podsmaż ją na oliwie przez 3 minuty.",
+      "Dodaj suchy makaron, passatę i około 200 ml wody. Gotuj na małym ogniu zgodnie z czasem na opakowaniu makaronu, mieszając i w razie potrzeby dolewając wody.",
+      "Gdy makaron jest miękki, dodaj odsączonego tuńczyka i umyty szpinak. Podgrzewaj 2–3 minuty, dopraw pieprzem.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "one-pot-chicken-leczo",
+    "name": "Szybkie leczo z kurczakiem i cukinią",
+    "category": "lunch",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 560,
+    "ingredients": [
+      {
+        "productId": "base:chicken-raw",
+        "grams": 180
+      },
+      {
+        "productId": "veg:zucchini",
+        "grams": 200
+      },
+      {
+        "productId": "veg:pepper-red",
+        "grams": 150
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 150
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Pokrój cebulę, kurczaka, paprykę i cukinię w kostkę.",
+      "W garnku zeszklij cebulę na oliwie, dodaj kurczaka i podsmaż 4–5 minut. Dodaj paprykę, cukinię i passatę.",
+      "Dopraw słodką i wędzoną papryką. Duś pod przykryciem 10–15 minut, do miękkości warzyw i temperatury kurczaka 74°C.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "one-pot-white-bean-spinach",
+    "name": "Gulasz z białej fasoli, ziemniaków i szpinaku",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 610,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 180
+      },
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "veg:spinach",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 150
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki w kostkę około 1,5 cm i posiekaj cebulę. Odważ odsączoną, ugotowaną fasolę.",
+      "Zeszklij cebulę na oliwie, dodaj ziemniaki i około 150 ml wody. Gotuj pod przykryciem 12–15 minut, aż ziemniaki prawie zmiękną.",
+      "Dodaj passatę i fasolę, duś 5–7 minut. Dodaj szpinak, podgrzej do zmięknięcia i dopraw pieprzem oraz papryką.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "one-pot-salmon-potato-spinach",
+    "name": "Łosoś duszony z ziemniakami i szpinakiem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 520,
+    "ingredients": [
+      {
+        "productId": "base:salmon",
+        "grams": 150
+      },
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "veg:spinach",
+        "grams": 100
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:lemon",
+        "grams": 20
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki w kostkę około 1,5 cm, cebulę drobno posiekaj.",
+      "W garnku zeszklij cebulę na oliwie, dodaj ziemniaki i około 150 ml wody. Duś 12–15 minut pod przykryciem.",
+      "Ułóż łososia na ziemniakach, dodaj szpinak i sok z odważonej cytryny. Duś pod przykryciem 7–10 minut, aż ziemniaki zmiękną, a łosoś osiągnie 63°C w środku. Dopraw do smaku.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
     }
   },
   {
