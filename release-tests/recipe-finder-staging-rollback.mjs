@@ -38,8 +38,9 @@ try{
   assert.equal(outside(baseline).length,283);assert.deepEqual(outside(candidate),outside(baseline));
   // Historical rollback fixture remains pinned to the original accepted 3.6.0 archive.
   assert.equal(git('rev-parse',candidate+':preview'),'b654881ec85303b2355cd6d2f5447fc9a9149615');
-  // The current release must retain the separately accepted 3.6.1 preview exactly.
-  assert.equal(git('rev-parse','02cd6173456a02bde9b6dccf89afdd42a9d0c642:preview'),git('rev-parse','HEAD:preview'));
+  // The current release must retain the separately accepted 3.6.2 preview exactly.
+  assert.equal(git('rev-parse','ef96b54d1ab4de09591920bb998ef1f75405a170:preview'),git('rev-parse','HEAD:preview'));
+  assert.equal(git('rev-parse','HEAD:preview'),'4550d705eaa1146a7a060ab76ed0e636a9eb2534');
   for(const [ref,dest] of [[candidate,live],[baseline,rollback]]){
     await mkdir(dest);
     const archive=join(root,ref+'.tar');
