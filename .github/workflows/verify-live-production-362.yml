@@ -1,0 +1,20 @@
+name: Live 3.6.2 production qualification
+on:
+  push:
+    branches: [verify/3.6.2-production-live]
+permissions:
+  contents: read
+jobs:
+  verify-live-production:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node release-tests/verify-live-production-362.mjs
+      - run: npm install --no-save --package-lock=false playwright@1.58.2 && npx playwright install --with-deps chromium
+      - run: node release-tests/verify-live-production-browser-362.mjs
