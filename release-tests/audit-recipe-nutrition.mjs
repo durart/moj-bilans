@@ -22,4 +22,4 @@ const statistics=Object.fromEntries(['all','breakfast','lunch','dinner'].map(cat
 summary.statistics=statistics;
 console.log(JSON.stringify(summary));
 if(process.argv[2])writeFileSync(process.argv[2],JSON.stringify({...summary,rows},null,2)+'\n');
-if(summary.count!==1000||summary.calculationFailures)process.exitCode=1;
+if(summary.count!==1006||summary.calculationFailures)process.exitCode=1;

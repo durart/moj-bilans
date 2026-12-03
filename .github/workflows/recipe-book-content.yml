@@ -41,7 +41,7 @@ jobs:
           node-version: '22'
       - name: Measure Recipe Book domain performance
         run: node release-tests/benchmark-recipe-book.mjs
-      - name: Require 1000 reviewed recipes
+      - name: Require 1006 reviewed recipes
         run: npm run verify:recipe-book-release
   source-export:
     runs-on: ubuntu-24.04

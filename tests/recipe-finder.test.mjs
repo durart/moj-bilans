@@ -4,7 +4,7 @@ import { catalog } from '../domain/recipe-book.mjs';
 import { ingredientOptions, ingredientCategories, validateSelection, searchIngredients, matchRecipes } from '../domain/recipe-finder.mjs';
 
 test('complete catalog and unique classified ingredients',()=>{
-  assert.equal(catalog.length,1000);
+  assert.equal(catalog.length,1006);
   const ids=new Set(catalog.flatMap(r=>r.ingredients.map(i=>i.productId)));
   assert.deepEqual(new Set(ingredientOptions.map(i=>i.id)),ids);
   assert.equal(ingredientOptions.length,ids.size);
@@ -50,4 +50,13 @@ test('every ranked result has positive overlap and nonincreasing ratio',()=>{
     if(i>0)assert.ok(rows[i-1].matchedCount*rows[i].totalCount>=rows[i].matchedCount*rows[i-1].totalCount);
   }
   assert.deepEqual(rows.map(r=>r.recipe.id),matchRecipes(['fruit:banana','base:milk-20','base:egg']).map(r=>r.recipe.id));
+});
+
+test('new skillet recipes match all ingredients and expose raw vegetables',()=>{
+ for(const id of ["shakshuka-classic","menemen-turkish","shakshuka-green","eggs-white-beans-tomato","tortilla-spanish-potato","omelette-zucchini-onion"]){
+  const recipe=catalog.find(r=>r.id===id);assert.ok(recipe,id);
+  const ids=recipe.ingredients.map(i=>i.productId);
+  const result=matchRecipes(ids,{maxMissing:0}).find(row=>row.recipe.id===id);assert.ok(result,id);assert.equal(result.percent,100);assert.deepEqual(result.missing,[]);
+ }
+ for(const [name,id] of [['cebula','veg:onion'],['papryka','veg:pepper-red'],['czosnek','veg:garlic'],['cukinia','veg:zucchini'],['szpinak','veg:spinach']])assert.ok(searchIngredients(name,'vegetables').some(i=>i.id===id),id);
 });

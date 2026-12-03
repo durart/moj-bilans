@@ -8,12 +8,12 @@ const recipe=RECIPE_DRAFTS[0],r=catalog[0];
 const cases=[
 ['every draft resolves without loss',()=>assert.deepEqual(catalog.map(x=>x.id).sort(),RECIPE_DRAFTS.map(x=>x.id).sort())],
 ['unique catalog titles',()=>assert.equal(new Set(RECIPE_DRAFTS.map(x=>x.name.trim().toLowerCase())).size,RECIPE_DRAFTS.length)],
-['1000 real drafts resolve',()=>assert.equal(catalog.length,1000)],
+['1006 real drafts resolve',()=>assert.equal(catalog.length,1006)],
 ['unique stable IDs',()=>assert.equal(new Set(catalog.map(x=>x.id)).size,catalog.length)],
-['breakfast count',()=>assert.equal(filterRecipes({category:'breakfast'}).length,300)],
+['breakfast count',()=>assert.equal(filterRecipes({category:'breakfast'}).length,306)],
 ['lunch count',()=>assert.equal(filterRecipes({category:'lunch'}).length,400)],
 ['dinner count',()=>assert.equal(filterRecipes({category:'dinner'}).length,300)],
-['easy count',()=>assert.equal(filterRecipes({difficulty:'easy'}).length,994)],
+['easy count',()=>assert.equal(filterRecipes({difficulty:'easy'}).length,1000)],
 ['medium count',()=>assert.equal(filterRecipes({difficulty:'medium'}).length,6)],
 ['inclusive 10 minute boundary',()=>assert.ok(filterRecipes({minutes:10}).includes(r))],
 ['AND filters',()=>assert.ok(filterRecipes({category:'dinner',minutes:15,difficulty:'easy'}).every(x=>x.category==='dinner'&&x.minutes<=15&&x.difficulty==='easy'))],
@@ -53,9 +53,21 @@ test('all catalog quantities use the reference food unit',()=>{
   const food=foods.get(i.productId);assert.ok(food);assert.ok(['g','ml'].includes(food.unit));assert.equal(i.unit,food.unit);assert.ok(Number.isFinite(i.grams)&&i.grams>0);count++;
   if(i.unit==='ml')milkRecipes.add(r.id);
  }
- assert.equal(count,4133);assert.equal(milkRecipes.size,44);
+ assert.equal(count,4162);assert.equal(milkRecipes.size,44);
 });
 test('milk reference quantity uses per-100 ml nutrition without changing totals',()=>{
  const r=findRecipe('banana-oats');const milk=r.ingredients.find(i=>i.productId==='base:milk-20');assert.equal(milk.unit,'ml');assert.equal(milk.grams,200);assert.equal(milk.kcal*milk.grams/100,100);
  for(const k of ['kcal','protein','fat','carbs'])assert.ok(Math.abs(portion(r,2).totals[k]-2*r.ingredients.reduce((s,i)=>s+i.grams*i[k]/100,0)/r.servings)<1e-8);
+});
+
+const skilletRecipeIds = ["shakshuka-classic","menemen-turkish","shakshuka-green","eggs-white-beans-tomato","tortilla-spanish-potato","omelette-zucchini-onion"];
+test('six new skillet breakfasts resolve and have complete portion nutrition',()=>{
+ for(const id of skilletRecipeIds){
+  const r=findRecipe(id);assert.ok(r,id);assert.equal(r.category,'breakfast');assert.equal(r.difficulty,'easy');assert.equal(r.servings,1);assert.ok(r.minutes<=25);
+  assert.ok(filterRecipes({category:'breakfast',minutes:30,difficulty:'easy'}).includes(r));
+  const p=portion(r,1), twice=portion(r,2);assert.ok(p.totals.kcal>200&&p.totals.kcal<600);assert.ok(p.totals.protein>15);
+  for(const key of Object.keys(p.totals))assert.ok(Math.abs(twice.totals[key]-2*p.totals[key])<1e-8);
+ }
+ assert.deepEqual(findRecipe('shakshuka-classic').ingredients.map(i=>i.productId),['base:egg','veg:tomato','veg:onion','veg:pepper-red','veg:garlic','base:oil-olive']);
+ assert.equal(catalog.filter(r=>r.name.startsWith('Szakszuka z ')).length,5);
 });

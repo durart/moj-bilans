@@ -18,7 +18,16 @@ try{
   const snapshot=()=>page.evaluate(()=>[localStorage.getItem('moj-bilans-v1'),localStorage.getItem('moj-bilans-preview-v27')]);
   const before=await snapshot();
   const nav=p=>p.locator('[data-page="recipes"]').click();
-  await nav(page);await page.locator('#recipeFinderPanel summary').click();
+  await nav(page);
+  const classic=page.locator('#recipeBookList .rb-card').filter({has:page.getByText('Szakszuka klasyczna',{exact:true})});
+  assert.equal(await classic.count(),1);
+  await classic.click();
+  assert.match(await page.locator('#recipeBookName').textContent(),/Szakszuka klasyczna/);
+  assert.match(await page.locator('#recipeBookIngredients').textContent(),/Cebula biała/);
+  page.once('dialog',d=>d.dismiss());await page.locator('#recipeBookAdd').click();
+  assert.deepEqual(await snapshot(),before);
+  await page.locator('#recipeBookBack').click();
+  await page.locator('#recipeFinderPanel summary').click();
   await page.locator('#recipeFinderCategory').selectOption('dairy');
   await page.locator('#recipeFinderSearch').fill('jajka');
   await page.locator('input[value="base:egg"]').check();
