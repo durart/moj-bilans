@@ -638,6 +638,300 @@ export const RECIPE_DRAFTS = [
     }
   },
   {
+    "id": "one-pot-turkey-chili",
+    "name": "Jednogarnkowe chili z indykiem i czerwoną fasolą",
+    "category": "lunch",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 520,
+    "ingredients": [
+      {
+        "productId": "polish-staple:turkey-ground",
+        "grams": 150
+      },
+      {
+        "productId": "polish-staple:beans-red",
+        "grams": 120
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 180
+      },
+      {
+        "productId": "veg:pepper-red",
+        "grams": 100
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Posiekaj cebulę i pokrój paprykę. Odważ odsączoną, ugotowaną fasolę (może być z puszki).",
+      "W garnku na oliwie podsmaż cebulę i mielonego indyka, rozdrabniając mięso. Dodaj paprykę, passatę i fasolę.",
+      "Dopraw kminem rzymskim, chili i solą do smaku. Duś 10–12 minut, aż sos zgęstnieje, a mięso osiągnie 74°C.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "one-pot-chicken-rice-peas",
+    "name": "Jednogarnkowy ryż z kurczakiem, papryką i groszkiem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 560,
+    "ingredients": [
+      {
+        "productId": "base:chicken-raw",
+        "grams": 150
+      },
+      {
+        "productId": "base:rice-white-dry",
+        "grams": 70
+      },
+      {
+        "productId": "veg:pepper-red",
+        "grams": 100
+      },
+      {
+        "productId": "veg:peas",
+        "grams": 80
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Pokrój kurczaka, cebulę i paprykę. W garnku podsmaż je na oliwie przez 5 minut.",
+      "Wsyp suchy ryż, wlej około 180 ml wody (dostosuj do ryżu). Przykryj i gotuj na małym ogniu zgodnie z czasem na opakowaniu.",
+      "Na ostatnie 5–7 minut dodaj groszek. W razie potrzeby dolej wody. Gotuj, aż ryż będzie miękki, a kurczak osiągnie 74°C. Dopraw do smaku.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "one-pot-tuna-pasta-zucchini",
+    "name": "Makaron jednogarnkowy z tuńczykiem, cukinią i szpinakiem",
+    "category": "lunch",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 570,
+    "ingredients": [
+      {
+        "productId": "base:pasta-dry",
+        "grams": 80
+      },
+      {
+        "productId": "base:tuna-water",
+        "grams": 120
+      },
+      {
+        "productId": "veg:zucchini",
+        "grams": 150
+      },
+      {
+        "productId": "veg:spinach",
+        "grams": 60
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 180
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      }
+    ],
+    "instructions": [
+      "Pokrój cukinię. W garnku podsmaż ją na oliwie przez 3 minuty.",
+      "Dodaj suchy makaron, passatę i około 200 ml wody. Gotuj na małym ogniu zgodnie z czasem na opakowaniu makaronu, mieszając i w razie potrzeby dolewając wody.",
+      "Gdy makaron jest miękki, dodaj odsączonego tuńczyka i umyty szpinak. Podgrzewaj 2–3 minuty, dopraw pieprzem.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "one-pot-chicken-leczo",
+    "name": "Szybkie leczo z kurczakiem i cukinią",
+    "category": "lunch",
+    "minutes": 25,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 560,
+    "ingredients": [
+      {
+        "productId": "base:chicken-raw",
+        "grams": 180
+      },
+      {
+        "productId": "veg:zucchini",
+        "grams": 200
+      },
+      {
+        "productId": "veg:pepper-red",
+        "grams": 150
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 50
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 150
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Pokrój cebulę, kurczaka, paprykę i cukinię w kostkę.",
+      "W garnku zeszklij cebulę na oliwie, dodaj kurczaka i podsmaż 4–5 minut. Dodaj paprykę, cukinię i passatę.",
+      "Dopraw słodką i wędzoną papryką. Duś pod przykryciem 10–15 minut, do miękkości warzyw i temperatury kurczaka 74°C.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "one-pot-white-bean-spinach",
+    "name": "Gulasz z białej fasoli, ziemniaków i szpinaku",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 610,
+    "ingredients": [
+      {
+        "productId": "polish-staple:beans-white",
+        "grams": 180
+      },
+      {
+        "productId": "base:potato-raw",
+        "grams": 180
+      },
+      {
+        "productId": "veg:spinach",
+        "grams": 80
+      },
+      {
+        "productId": "polish-staple:passata",
+        "grams": 150
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 50
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 8
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki w kostkę około 1,5 cm i posiekaj cebulę. Odważ odsączoną, ugotowaną fasolę.",
+      "Zeszklij cebulę na oliwie, dodaj ziemniaki i około 150 ml wody. Gotuj pod przykryciem 12–15 minut, aż ziemniaki prawie zmiękną.",
+      "Dodaj passatę i fasolę, duś 5–7 minut. Dodaj szpinak, podgrzej do zmięknięcia i dopraw pieprzem oraz papryką.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
+    "id": "one-pot-salmon-potato-spinach",
+    "name": "Łosoś duszony z ziemniakami i szpinakiem",
+    "category": "lunch",
+    "minutes": 30,
+    "difficulty": "easy",
+    "servings": 1,
+    "yieldGrams": 520,
+    "ingredients": [
+      {
+        "productId": "base:salmon",
+        "grams": 150
+      },
+      {
+        "productId": "base:potato-raw",
+        "grams": 250
+      },
+      {
+        "productId": "veg:spinach",
+        "grams": 100
+      },
+      {
+        "productId": "veg:onion",
+        "grams": 40
+      },
+      {
+        "productId": "base:oil-olive",
+        "grams": 5
+      },
+      {
+        "productId": "fruit:lemon",
+        "grams": 20
+      }
+    ],
+    "instructions": [
+      "Pokrój ziemniaki w kostkę około 1,5 cm, cebulę drobno posiekaj.",
+      "W garnku zeszklij cebulę na oliwie, dodaj ziemniaki i około 150 ml wody. Duś 12–15 minut pod przykryciem.",
+      "Ułóż łososia na ziemniakach, dodaj szpinak i sok z odważonej cytryny. Duś pod przykryciem 7–10 minut, aż ziemniaki zmiękną, a łosoś osiągnie 63°C w środku. Dopraw do smaku.",
+      "Woda i przyprawy do smaku nie są liczone jako składniki odżywcze; masa gotowego dania jest orientacyjna."
+    ],
+    "provenance": {
+      "type": "original-draft",
+      "author": "Mój Bilans — opracowanie własne z pomocą AI",
+      "review": "verified",
+      "nutrition": "Existing local reference food catalog; estimated",
+      "reviewMethod": "Editorial desk review; estimated yield; no cooking trial",
+      "reviewDate": "2026-12-03"
+    }
+  },
+  {
     "id": "chicken-rice-broccoli",
     "name": "Kurczak z ryżem i brokułami",
     "category": "lunch",

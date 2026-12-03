@@ -15,7 +15,7 @@ const categoryIds = {
   vegetables: ['base:potato-boiled','base:potato-raw','polish-staple:mushrooms'],
   bread: ['base:bread-rye','base:roll-wheat'],
   grains: ['base:buckwheat-cooked','base:oats','base:pasta-dry','base:rice-white-dry','polish-staple:muesli'],
-  legumes: ['polish-staple:beans-white','polish-staple:chickpeas','polish-staple:lentils-red','polish-staple:tofu'],
+  legumes: ['polish-staple:beans-white','polish-staple:beans-red','polish-staple:chickpeas','polish-staple:lentils-red','polish-staple:tofu'],
   pantry: ['base:butter','base:oil-olive','base:oil-rapeseed','polish-staple:broth-veg','polish-staple:honey','polish-staple:mustard','polish-staple:passata','polish-staple:peanut-butter','polish-staple:walnuts']
 };
 const categoryById = new Map(Object.entries(categoryIds).flatMap(([category,ids])=>ids.map(id=>[id,category])));

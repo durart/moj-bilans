@@ -4,7 +4,7 @@ import { catalog } from '../domain/recipe-book.mjs';
 import { ingredientOptions, ingredientCategories, validateSelection, searchIngredients, matchRecipes } from '../domain/recipe-finder.mjs';
 
 test('complete catalog and unique classified ingredients',()=>{
-  assert.equal(catalog.length,1006);
+  assert.equal(catalog.length,1012);
   const ids=new Set(catalog.flatMap(r=>r.ingredients.map(i=>i.productId)));
   assert.deepEqual(new Set(ingredientOptions.map(i=>i.id)),ids);
   assert.equal(ingredientOptions.length,ids.size);
@@ -59,4 +59,14 @@ test('new skillet recipes match all ingredients and expose raw vegetables',()=>{
   const result=matchRecipes(ids,{maxMissing:0}).find(row=>row.recipe.id===id);assert.ok(result,id);assert.equal(result.percent,100);assert.deepEqual(result.missing,[]);
  }
  for(const [name,id] of [['cebula','veg:onion'],['papryka','veg:pepper-red'],['czosnek','veg:garlic'],['cukinia','veg:zucchini'],['szpinak','veg:spinach']])assert.ok(searchIngredients(name,'vegetables').some(i=>i.id===id),id);
+});
+
+test('one-pot lunches match complete ingredients and classify red beans',()=>{
+ assert.ok(searchIngredients('fasola czerwona','legumes').some(i=>i.id==='polish-staple:beans-red'));
+ assert.ok(searchIngredients('groszek','vegetables').some(i=>i.id==='veg:peas'));
+ for(const id of ["one-pot-turkey-chili","one-pot-chicken-rice-peas","one-pot-tuna-pasta-zucchini","one-pot-chicken-leczo","one-pot-white-bean-spinach","one-pot-salmon-potato-spinach"]){
+  const recipe=catalog.find(r=>r.id===id);assert.ok(recipe,id);
+  const result=matchRecipes(recipe.ingredients.map(i=>i.productId),{maxMissing:0}).find(row=>row.recipe.id===id);
+  assert.ok(result,id);assert.equal(result.percent,100);assert.deepEqual(result.missing,[]);
+ }
 });
