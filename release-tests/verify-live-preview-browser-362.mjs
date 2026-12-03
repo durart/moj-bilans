@@ -1,0 +1,46 @@
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+const base='https://durart.github.io/moj-bilans/', preview=base+'preview/';
+const browser=await chromium.launch();
+try{
+ const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'allow'});
+ await context.route('https://world.openfoodfacts.org/**',r=>r.abort());
+ const prod=await context.newPage(),page=await context.newPage(),errors=[];
+ for(const p of [prod,page])p.on('pageerror',e=>errors.push(String(e)));
+ async function load(p,url){await p.goto(url);await p.evaluate(()=>navigator.serviceWorker.ready);await p.reload();await p.waitForFunction(()=>!!navigator.serviceWorker.controller);}
+ await load(prod,base);await load(page,preview);
+ assert.match(await prod.locator('#appVersion').textContent(),/3\.6\.1/);
+ assert.match(await page.locator('#appVersion').textContent(),/3\.6\.2/);
+ const scopes=await Promise.all([prod,page].map(p=>p.evaluate(async()=>({scope:(await navigator.serviceWorker.getRegistration()).scope,caches:await caches.keys()}))));
+ assert.equal(scopes[0].scope,base);assert.equal(scopes[1].scope,preview);
+ assert.ok(scopes[1].caches.includes('moj-bilans-preview-recipes-v362-easy-skillet-recipes-preview-2'));
+ assert.ok(scopes[0].caches.includes('moj-bilans-cache-v361-vegetable-database-2'));
+ const snapshot=()=>page.evaluate(()=>({prod:localStorage.getItem('moj-bilans-v1'),test:localStorage.getItem('moj-bilans-preview-v27'),prodFinder:localStorage.getItem('moj-bilans-recipe-finder-v1')}));
+ const before=await snapshot();
+ await page.locator('[data-page="recipes"]').click();
+ assert.match(await page.locator('#recipeBookCount').textContent(),/1012/);
+ await page.getByText('Szakszuka klasyczna',{exact:true}).click();
+ assert.match(await page.locator('#recipeBookName').textContent(),/Szakszuka klasyczna/);
+ page.once('dialog',d=>d.dismiss());await page.locator('#recipeBookAdd').click();
+ assert.deepEqual(await snapshot(),before);
+ await page.locator('#recipeBookBack').click();
+ await page.locator('#recipeBookCategory').selectOption('lunch');
+ await page.getByText('Jednogarnkowe chili z indykiem i czerwoną fasolą',{exact:true}).click();
+ assert.match(await page.locator('#recipeBookIngredients').textContent(),/Fasola czerwona/);
+ await page.locator('#recipeBookBack').click();
+ await page.locator('#recipeFinderPanel summary').click();
+ await page.locator('#recipeFinderCategory').selectOption('legumes');
+ await page.locator('#recipeFinderSearch').fill('fasola czerwona');
+ await page.locator('input[value="polish-staple:beans-red"]').check();
+ await page.locator('#recipeFinderFind').click();
+ assert.ok(await page.locator('#recipeBookList .rf-match').count()>0);
+ const after=await snapshot();assert.deepEqual(after,before);
+ await context.setOffline(true);
+ await page.reload();await page.locator('[data-page="recipes"]').click();
+ assert.match(await page.locator('#recipeBookCount').textContent(),/1012/);
+ await page.getByText('Szakszuka klasyczna',{exact:true}).click();
+ assert.match(await page.locator('#recipeBookIngredients').textContent(),/Cebula biała/);
+ assert.deepEqual(await snapshot(),before);assert.deepEqual(errors,[]);
+ console.log('PASS live public preview version, scoped caches, new recipes, fridge, offline and isolated local data; synthetic browser only');
+ await context.close();
+}finally{await browser.close();}
