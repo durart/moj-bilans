@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="./np-history-24.css?v=2.5.0" />
   <link rel="stylesheet" href="./np-body-25.css?v=2.5.0" />
   <link rel="stylesheet" href="./goal-calculator.css?v=2.6.2" />
-  <title>Mój Bilans 3.6.2 — Easy Skillet Recipes</title>
+  <title>Mój Bilans 3.6.3 — Kalorie piw</title>
 <style>
 .recipe-builder{margin:22px 0 32px}.recipe-card{background:var(--card,#17283a);border:1px solid rgba(130,160,185,.3);border-radius:16px;padding:16px;margin:12px 0}.recipe-ingredient{border:1px solid rgba(130,160,185,.25);padding:12px;border-radius:12px;margin:12px 0}.recipe-ingredient-heading,.recipe-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between}.recipe-ingredient-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.recipe-ingredient-grid label{font-size:12px}.recipe-ingredient-grid input,.recipe-card input,.recipe-card select{display:block;width:100%;max-width:100%;min-width:0;padding:10px;margin:5px 0 10px;border-radius:9px;border:1px solid #607489;background:#102033;color:#fff}.recipe-search-results{display:grid;gap:5px}.recipe-search-option{padding:10px;text-align:left;border-radius:8px;background:#25415a;color:#fff;border:1px solid #526e86}.recipe-totals{padding:12px 0;line-height:1.8}.recipe-card>strong{display:block;margin-bottom:8px}
 </style>
@@ -272,7 +272,7 @@
       </section>
 
       <section id="page-settings" class="page" aria-label="Ustawienia">
-        <div class="page-heading"><div class="eyebrow">DOPASUJ DO SIEBIE</div><h1>Ustawienia</h1><p>Twoje cele, dane i prywatność.</p><p id="appVersion" aria-label="Wersja aplikacji">Wersja aplikacji: <strong>3.6.2</strong></p></div>
+        <div class="page-heading"><div class="eyebrow">DOPASUJ DO SIEBIE</div><h1>Ustawienia</h1><p>Twoje cele, dane i prywatność.</p><p id="appVersion" aria-label="Wersja aplikacji">Wersja aplikacji: <strong>3.6.3</strong></p></div>
                 <section id="scaleSettings" class="panel" hidden aria-labelledby="scaleSettingsTitle">
 <h3 id="scaleSettingsTitle">Waga kuchenna Bluetooth</h3>
 <p class="help">Jednorazowo wybierz MY_SCALE. Aplikacja spróbuje połączyć się ponownie, gdy jest otwarta. Chrome musi obsługiwać zapamiętane uprawnienia Bluetooth.</p>
@@ -445,7 +445,7 @@
       <div class="field-row pfs-portions-row"><label class="field-label">Ilość <span>g / ml</span><input type="number" id="productGrams" min="0.1" max="100000" step="0.1" value="100" required inputmode="decimal" /></label><label class="field-label">Do posiłku<select id="productMeal"><option value="breakfast">Śniadanie</option><option value="lunch">Obiad</option><option value="dinner">Kolacja</option><option value="snack">Przekąski</option></select></label></div>
       <p id="scaleLiveStatus" class="help" role="status" aria-live="polite">Gramatura ręczna lub z zapamiętanej wagi Bluetooth (g).</p>
       <div class="pfs-portion-heading"><strong>Szybki wybór porcji</strong><small id="pfsPortionHint">Możesz wpisać dowolną gramaturę.</small></div><div class="np-portion-preset pfs-portion-presets" role="group" aria-label="Szybkie ustawienie gramatury">
-        <span>Porcja:</span><button type="button" data-np-grams="50">50 g</button><button type="button" data-np-grams="100">100 g</button><button type="button" data-np-grams="150">150 g</button><button type="button" data-np-grams="200">200 g</button>
+        <span>Porcja:</span><button type="button" data-np-grams="50">50 g</button><button type="button" data-np-grams="100">100 g</button><button type="button" data-np-grams="150">150 g</button><button type="button" data-np-grams="200">200 g</button><button type="button" class="hidden" data-np-grams="500" id="pfsBeer500">500 ml</button>
       </div><p class="np-portion-note">Podawaj masę w g lub ml. Nie przeliczamy na sztuki bez potwierdzonej masy pojedynczej sztuki.</p>
       <p class="field-caption" id="productBasisHelp">Wartości poniżej dotyczą <strong>wybranej porcji</strong> i przeliczają się przy zmianie ilości. Dla 100 g/ml odpowiadają danym z etykiety. Możesz je ręcznie poprawić.</p><div class="nutrient-fields"><label>kcal<input type="number" id="productKcal" min="0" step="any" inputmode="decimal" placeholder="—" required /></label><label>Białko (g)<input type="number" id="productProtein" min="0" step="any" inputmode="decimal" placeholder="—" /></label><label>Węgle (g)<input type="number" id="productCarbs" min="0" step="any" inputmode="decimal" placeholder="—" /></label><label>Tłuszcz (g)<input type="number" id="productFat" min="0" step="any" inputmode="decimal" placeholder="—" /></label></div>
       <div class="pfs-macro-preview" aria-label="Podsumowanie wartości na wybraną porcję"><div><span>Kalorie</span><strong id="pfsLiveKcal">—</strong></div><div><span>Białko</span><strong id="pfsLiveProtein">—</strong></div><div><span>Tłuszcz</span><strong id="pfsLiveFat">—</strong></div><div><span>Węgle</span><strong id="pfsLiveCarbs">—</strong></div></div><div class="estimate pfs-portions-preview" id="portionPreview" role="status" aria-live="polite">Porcja: —</div><label class="save-custom-check"><input type="checkbox" id="saveOwnProduct"/> Zachowaj w „Moich produktach”</label><button type="submit" id="pfsSubmit" class="primary-button wide pfs-submit">+ Dodaj do dziennika</button><button type="button" id="saveOwnOnly" class="secondary-button wide hidden">Zapisz w bazie bez dodawania posiłku</button><button type="button" id="backToLookup" class="flat-button">← Wróć do wyszukiwania</button></form>
@@ -475,7 +475,7 @@
   <script src="./ui/water.js?v=2.8.0" defer></script>
   <script src="./ui/settings.js?v=2.8.0" defer></script>
   <script src="./ui/energy-balance.js?v=3.3.0" defer></script>
-  <script src="./app.js?v=3.6.2" defer></script>
+  <script src="./app.js?v=3.6.3" defer></script>
   <script type="module" src="./recipe-builder.mjs?v=3.4.1"></script>
   <script type="module" src="./recipe-book.mjs?v=3.6.2"></script>
   <script src="./np-ui.js?v=np2.1.0" defer></script>

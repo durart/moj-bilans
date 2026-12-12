@@ -19,6 +19,33 @@ const entry = (id, name, kcal, protein, fat, carbs, aliases = [], unit = 'g') =>
     kcal, protein, fat, carbs, unit, source: 'Baza podstawowa – wartości orientacyjne'
   });
 
+// Oficjalne wartości na 100 ml, bez przypisywania jednego EAN do wielu pojemności.
+const beer = (id, name, brand, kcal, carbs, sourceUrl, aliases, protein = 0, sourceName = 'Grupa Żywiec') => Object.freeze({
+  id: 'beer:' + id, name, brand, kcal, protein, fat: 0, carbs,
+  aliases: Object.freeze(aliases), unit: 'ml', category: 'beer',
+  sourceName, verification: 'beer-manufacturer', sourceUrl, isEstimate: false
+});
+const BEERS = Object.freeze([
+  beer('zywiec-jasne-pelne', 'Piwo Żywiec Jasne Pełne', 'Żywiec', 45, 3.1,
+    'https://strona.zywiec.com.pl/produkty/zywiec-jasne-pelne/', ['żywiec zwykły', 'piwko żywiec', 'żywiec 5.5']),
+  beer('zywiec-zero', 'Piwo Żywiec Jasne Pełne 0,0%', 'Żywiec', 22, 5.3,
+    'https://strona.zywiec.com.pl/produkty/zywiec-jasne-pelne-zero/', ['żywiec zero', 'piwo bezalkoholowe', 'żywiec bezalkoholowy']),
+  beer('warka-classic', 'Piwo Warka Classic', 'Warka', 40, 2.6,
+    'https://grupazywiec.pl/marki/warka-jasne-pelne/', ['warka jasne pełne', 'piwo warka']),
+  beer('zywiec-biale', 'Piwo Żywiec Białe Pszeniczne', 'Żywiec', 44, 3.7,
+    'https://strona.zywiec.com.pl/produkty/zywiec-biale/', ['żywiec białe', 'białe żywiec']),
+  beer('zywiec-biale-zero', 'Piwo Żywiec Białe Pszeniczne 0,0%', 'Żywiec', 20, 5,
+    'https://strona.zywiec.com.pl/produkty/zywiec-biale-zero/', ['żywiec białe zero', 'żywiec białe bezalkoholowe']),
+  beer('ksiazece-zlote-pszeniczne', 'Piwo Książęce Złote Pszeniczne', 'Książęce', 43, 3.5,
+    'https://www.abcalkoholu.pl/co-zawiera-piwo/wartosci-odzywcze/', ['książęce pszeniczne', 'złote pszeniczne'], 0.6, 'Kompania Piwowarska'),
+  beer('ksiazece-zlote-pszeniczne-zero', 'Piwo Książęce Złote Pszeniczne Bezalkoholowe', 'Książęce', 22, 6.1,
+    'https://www.abcalkoholu.pl/co-zawiera-piwo/wartosci-odzywcze/', ['książęce pszeniczne zero', 'książęce 0,0%', 'piwo bezalkoholowe'], 0, 'Kompania Piwowarska'),
+  beer('ksiazece-pszeniczne-mango', 'Piwo Książęce Pszeniczne z nutą mango', 'Książęce', 42, 3.5,
+    'https://www.abcalkoholu.pl/co-zawiera-piwo/wartosci-odzywcze/', ['książęce mango', 'piwo pszeniczne mango'], 0.5, 'Kompania Piwowarska'),
+  beer('heineken-original', 'Piwo Heineken Original', 'Heineken', 42, 3.2,
+    'https://www.heineken.com/pl/pl/produkty/the-can/', ['heineken', 'piwo heineken'], 0, 'Heineken')
+]);
+
 const LEGACY_BASIC_FOODS = Object.freeze([
   entry('potato-boiled', 'Ziemniaki gotowane w wodzie', 81, 2.1, 0.1, 18.4, ['ziemniaki', 'ziemniak', 'kartofle gotowane', 'kartofle', 'pyry', 'ziemniaki bez tłuszczu']),
   entry('potato-raw', 'Ziemniaki surowe', 77, 2.0, 0.1, 17.0, ['ziemniaki', 'ziemniak', 'surowy ziemniak', 'kartofle surowe']),
@@ -72,5 +99,6 @@ export const BASIC_FOODS = Object.freeze([
   ...BALERON_REFERENCE,
   ...CEBULARZE,
   ...BAKADOR_CHILI,
-  ...MULLER_RISO
+  ...MULLER_RISO,
+  ...BEERS
 ]);
