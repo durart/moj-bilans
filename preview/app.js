@@ -612,7 +612,12 @@
     $('#pfsPortionHint').textContent = Number.isFinite(initialGrams) && initialGrams > 0
       ? 'Porcja z ostatniego wpisu' : remembered ? 'Twoja ostatnio używana porcja' : 'Możesz wpisać dowolną gramaturę.';
     const verification = activeProduct.verification;
-    const quality = verification === 'label-photo'
+    const beerPortion = verification === 'beer-manufacturer';
+    $('#pfsBeer500').classList.toggle('hidden', !beerPortion);
+    $$('.pfs-portion-presets [data-np-grams]:not(#pfsBeer500)').forEach(button => {
+      button.textContent = button.dataset.npGrams + (beerPortion ? ' ml' : ' g');
+    });
+    const quality = beerPortion ? 'Dane producenta · na 100 ml' : verification === 'label-photo'
       ? '✓ Dane odczytane z etykiety'
       : activeProduct.isEstimate || verification === 'ean-photo-macro-estimate' || verification === 'estimated-generic'
       ? '⚠ Wartości orientacyjne'

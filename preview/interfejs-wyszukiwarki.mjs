@@ -39,7 +39,8 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       heading.append(node('strong','',item.name));
       if(item.brand) heading.append(node('small','food-brand',item.brand));
       const shops=(item.storeKeys||[]).map(storeLabel).filter(Boolean);
-      const sourceLabel=item.verification==='bakery-card'?'Pieczywo · dane piekarni / sklepu':
+      const sourceLabel=item.verification==='beer-manufacturer'?'Dane producenta':
+        item.verification==='bakery-card'?'Pieczywo · dane piekarni / sklepu':
         item.verification==='manufacturer-example'?'Wędlina · wartości orientacyjne':
         item.verification==='label-photo'?'Wartości z etykiety · konkretny EAN':
         item.verification==='manufacturer-web'?'Dane producenta · konkretny EAN':
@@ -53,7 +54,9 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       label.append(node('span','np-food-chip',item.source==='Baza podstawowa'?'Baza lokalna':'Open Food Facts'));
       if(item.isEstimate || item.category==='dish' || item.verification==='estimated-generic')label.append(node('span','np-food-chip np-food-estimate','Wartości orientacyjne'));
       const macros=node('p','food-macros',`${fmt(item.kcal)} kcal · B ${fmt(item.protein)} g · T ${fmt(item.fat)} g · W ${fmt(item.carbs)} g / 100 ${item.unit||'g'}`);
-      const description=item.verification==='bakery-card'?
+      const description=item.verification==='beer-manufacturer'?
+        'Dane producenta na 100 ml. Kaloryczność uwzględnia alkohol, jeśli jest w składzie.':
+        item.verification==='bakery-card'?
         '✓ Wartości z karty tego konkretnego cebularza; inne piekarnie mogą stosować odmienną recepturę.':
         item.verification==='manufacturer-example'?
         '⚖️ Przykładowe wartości ze wskazanej karty producenta; Twój baleron może mieć inne makro. Sprawdź etykietę swojego opakowania.':
@@ -98,7 +101,7 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
         link.href=item.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';
         card.append(link);
       }
-      if (item.verification==='manufacturer-web' && item.sourceUrl) {
+      if (['manufacturer-web','beer-manufacturer'].includes(item.verification) && item.sourceUrl) {
         const link=node('a','food-off-link','Źródło danych producenta');
         link.href=item.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';
         card.append(link);
