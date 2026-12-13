@@ -122,6 +122,17 @@ const AUCHAN_PASTRY_FOODS = Object.freeze([
   })
 ]);
 
+const CULINEO_SWEET_SOUR = Object.freeze({
+  id: 'biedronka:culineo-sos-slodko-kwasny-520g', code: '5900397735880', ean: '5900397735880',
+  name: 'Sos słodko-kwaśny Culineo 520 g', brand: 'Culineo',
+  aliases: Object.freeze(['sos słodko kwaśny z biedronki', 'sos słodko-kwaśny słoik', 'sos słodko kwaśny culineo']),
+  kcal: 92, protein: 0.7, fat: 0.5, carbs: 21, fiber: 1.8, unit: 'g',
+  storeKeys: Object.freeze(['biedronka']), verification: 'community-label-reference', isEstimate: true,
+  sourceName: 'Open Food Facts',
+  sourceUrl: 'https://world.openfoodfacts.org/product/5900397735880',
+  note: 'Wartości dla słoika Culineo z Open Food Facts, niepotwierdzone z Twoją etykietą. Tłuszcz na 100 g: poniżej 0,5 g (w kalkulatorze przyjęto 0,5 g).'
+});
+
 export const BASIC_FOODS = Object.freeze([
   ...LEGACY_BASIC_FOODS.filter(food => !REPLACED_IDS.has(food.id)),
   ...PRODUCE_FOODS,
@@ -135,5 +146,6 @@ export const BASIC_FOODS = Object.freeze([
   ...BAKADOR_CHILI,
   ...MULLER_RISO,
   ...BEERS,
-  ...AUCHAN_PASTRY_FOODS
+  ...AUCHAN_PASTRY_FOODS,
+  CULINEO_SWEET_SOUR
 ]);
