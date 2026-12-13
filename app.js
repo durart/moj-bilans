@@ -617,7 +617,9 @@
     $$('.pfs-portion-presets [data-np-grams]:not(#pfsBeer500)').forEach(button => {
       button.textContent = button.dataset.npGrams + (beerPortion ? ' ml' : ' g');
     });
-    const quality = beerPortion ? 'Dane producenta · na 100 ml' : verification === 'label-photo'
+    const quality = beerPortion ? 'Dane producenta · na 100 ml'
+      : verification === 'retailer-product-card' ? 'Dane z karty sklepu · na 100 g'
+      : verification === 'label-photo'
       ? '✓ Dane odczytane z etykiety'
       : activeProduct.isEstimate || verification === 'ean-photo-macro-estimate' || verification === 'estimated-generic'
       ? '⚠ Wartości orientacyjne'
@@ -1730,7 +1732,7 @@
     // v0.6: podłącz zintegrowaną wyszukiwarkę (ziemniaki/produkty podstawowe + OFF).
     // Jeśli moduł się nie załaduje, zachowaj starą wyszukiwarkę, aby nie blokować dziennika.
     $('#searchForm').addEventListener('submit', searchName);
-    import('./interfejs-wyszukiwarki.mjs?v=2.7.1').then(({ mountFoodSearch }) => {
+    import('./interfejs-wyszukiwarki.mjs?v=3.6.4-2').then(({ mountFoodSearch }) => {
       $('#searchForm').removeEventListener('submit', searchName);
       mountFoodSearch({
         form: $('#searchForm'), input: $('#searchName'), results: $('#searchResults'),

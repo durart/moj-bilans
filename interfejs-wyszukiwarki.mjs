@@ -40,6 +40,9 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       if(item.brand) heading.append(node('small','food-brand',item.brand));
       const shops=(item.storeKeys||[]).map(storeLabel).filter(Boolean);
       const sourceLabel=item.verification==='beer-manufacturer'?'Dane producenta':
+        item.verification==='community-label-reference'?'Dane OFF · sprawdź etykietę':
+        item.verification==='retailer-product-card'?'Dane z karty sklepu':
+        item.verification==='comparable-product-estimate'?'Szacunek z podobnego produktu':
         item.verification==='bakery-card'?'Pieczywo · dane piekarni / sklepu':
         item.verification==='manufacturer-example'?'Wędlina · wartości orientacyjne':
         item.verification==='label-photo'?'Wartości z etykiety · konkretny EAN':
@@ -56,6 +59,7 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       const macros=node('p','food-macros',`${fmt(item.kcal)} kcal · B ${fmt(item.protein)} g · T ${fmt(item.fat)} g · W ${fmt(item.carbs)} g / 100 ${item.unit||'g'}`);
       const description=item.verification==='beer-manufacturer'?
         'Dane producenta na 100 ml. Kaloryczność uwzględnia alkohol, jeśli jest w składzie.':
+        ['retailer-product-card','comparable-product-estimate','community-label-reference'].includes(item.verification)?item.note:
         item.verification==='bakery-card'?
         '✓ Wartości z karty tego konkretnego cebularza; inne piekarnie mogą stosować odmienną recepturę.':
         item.verification==='manufacturer-example'?
@@ -103,6 +107,11 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       }
       if (['manufacturer-web','beer-manufacturer'].includes(item.verification) && item.sourceUrl) {
         const link=node('a','food-off-link','Źródło danych producenta');
+        link.href=item.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';
+        card.append(link);
+      }
+      if (['retailer-product-card','comparable-product-estimate','community-label-reference'].includes(item.verification) && item.sourceUrl) {
+        const link=node('a','food-off-link',item.verification==='community-label-reference'?'Źródło Open Food Facts':item.isEstimate?'Źródło szacunku — podobny produkt':'Karta produktu Auchan');
         link.href=item.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';
         card.append(link);
       }

@@ -88,6 +88,51 @@ const LEGACY_BASIC_FOODS = Object.freeze([
 // Zastępujemy 6 wcześniejszych uproszczonych rekordów, by uniknąć dubli.
 const REPLACED_IDS = new Set(['base:banana','base:apple','base:tomato',
   'base:cucumber','base:carrot','base:broccoli']);
+// Karta Auchan dla ciasta oraz odrębny, jawny szacunek gotowego wypieku.
+const AUCHAN_PASTRY_FOODS = Object.freeze([
+  Object.freeze({
+    id: 'auchan:ciasto-francuskie-275g', code: '5904215110378', ean: '5904215110378',
+    name: 'Ciasto francuskie Auchan (surowe)', brand: 'Auchan',
+    aliases: Object.freeze(['ciasto francuskie', 'ciasto francuskie na papierze', 'ciasto francuskie auchan 275 g', 'puff pastry']),
+    kcal: 378, protein: 4.9, fat: 23, carbs: 33, fiber: 2, unit: 'g',
+    storeKeys: Object.freeze(['auchan']), verification: 'retailer-product-card', isEstimate: false,
+    sourceName: 'Auchan',
+    sourceUrl: 'https://zakupy.auchan.pl/products/ciasto-francuskie-na-papierze-do-pieczenia-auchan-275-g/00998924',
+    note: 'Wartości z karty Auchan na 100 g surowego ciasta, przed pieczeniem.'
+  }),
+  Object.freeze({
+    id: 'auchan:parowka-w-ciescie-francuskim-estimate',
+    name: 'Parówka w cieście francuskim – Auchan (szacunek)',
+    aliases: Object.freeze(['parówka w cieście francuskim', 'parówki w cieście francuskim', 'parówka w cieście Auchan', 'parówka w cieście 110 g']),
+    kcal: 406, protein: 9.4, fat: 31, carbs: 22, unit: 'g',
+    storeKeys: Object.freeze(['auchan']), verification: 'comparable-product-estimate', isEstimate: true,
+    sourceName: 'Porównywalny wypiek Inter Europol, karta dystrybutora eSavpol',
+    sourceUrl: 'https://esavpol.pl/22106-parowka-w-ciescie-francuskim-110g-60szt-inter-europol-239355927',
+    note: 'Auchan podaje 110 g na sztukę, ale nie publikuje makro. Szacunek na podstawie podobnej parówki w cieście, nie etykieta Auchan.'
+  }),
+  Object.freeze({
+    id: 'auchan:bulka-z-kruszonka-100g',
+    name: 'Bułka z kruszonką Auchan', brand: 'Auchan',
+    aliases: Object.freeze(['drożdżówka z kruszonką', 'bułka drożdżowa z kruszonką', 'bułeczka z kruszonką', 'drożdżówka Auchan']),
+    kcal: 396, protein: 9.3, fat: 13, carbs: 58, unit: 'g',
+    storeKeys: Object.freeze(['auchan']), verification: 'retailer-product-card', isEstimate: false,
+    sourceName: 'Auchan Zielona Góra',
+    sourceUrl: 'https://auchan.zielonagora.schiever.com.pl/drozdzowka-z-kruszonka-100-g/3-63-27414',
+    note: 'Karta bułki drożdżowej z kruszonką, bez nadzienia. Masa netto jednej sztuki w karcie: 100 g.'
+  })
+]);
+
+const CULINEO_SWEET_SOUR = Object.freeze({
+  id: 'biedronka:culineo-sos-slodko-kwasny-520g', code: '5900397735880', ean: '5900397735880',
+  name: 'Sos słodko-kwaśny Culineo 520 g', brand: 'Culineo',
+  aliases: Object.freeze(['sos słodko kwaśny z biedronki', 'sos słodko-kwaśny słoik', 'sos słodko kwaśny culineo']),
+  kcal: 92, protein: 0.7, fat: 0.5, carbs: 21, fiber: 1.8, unit: 'g',
+  storeKeys: Object.freeze(['biedronka']), verification: 'community-label-reference', isEstimate: true,
+  sourceName: 'Open Food Facts',
+  sourceUrl: 'https://world.openfoodfacts.org/product/5900397735880',
+  note: 'Wartości dla słoika Culineo z Open Food Facts, niepotwierdzone z Twoją etykietą. Tłuszcz na 100 g: poniżej 0,5 g (w kalkulatorze przyjęto 0,5 g).'
+});
+
 export const BASIC_FOODS = Object.freeze([
   ...LEGACY_BASIC_FOODS.filter(food => !REPLACED_IDS.has(food.id)),
   ...PRODUCE_FOODS,
@@ -100,5 +145,7 @@ export const BASIC_FOODS = Object.freeze([
   ...CEBULARZE,
   ...BAKADOR_CHILI,
   ...MULLER_RISO,
-  ...BEERS
+  ...BEERS,
+  ...AUCHAN_PASTRY_FOODS,
+  CULINEO_SWEET_SOUR
 ]);
