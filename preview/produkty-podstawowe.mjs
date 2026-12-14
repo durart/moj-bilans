@@ -1,3 +1,4 @@
+import { MCDONALDS_MENU } from './mcdonalds-menu.mjs';
 import { PRODUCE_FOODS } from './owoce-warzywa.mjs';
 import { BIEDRONKA_BAKERY } from './pieczywo-biedronka.mjs';
 import { YELLOW_CHEESES } from './sery-zolte.mjs';
@@ -147,5 +148,6 @@ export const BASIC_FOODS = Object.freeze([
   ...MULLER_RISO,
   ...BEERS,
   ...AUCHAN_PASTRY_FOODS,
+  ...MCDONALDS_MENU,
   CULINEO_SWEET_SOUR
 ]);

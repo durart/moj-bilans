@@ -1,3 +1,4 @@
+import { isMcDonaldsMenuQuery } from './mcdonalds-menu.mjs';
 import { defaultFoodSearcher, searchBasicFoods, isBarcode } from './wyszukiwarka.mjs';
 import { loadFoodCatalog, loadExpandedFoodCatalog, searchFoodCatalog, searchExpandedFoodCatalog, importExpandedFoodCatalog, FOOD_CATALOG_MAX, storeLabel } from './katalog-produktow.mjs';
 
@@ -39,7 +40,7 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       heading.append(node('strong','',item.name));
       if(item.brand) heading.append(node('small','food-brand',item.brand));
       const shops=(item.storeKeys||[]).map(storeLabel).filter(Boolean);
-      const sourceLabel=item.verification==='beer-manufacturer'?'Dane producenta':
+      const sourceLabel=item.verification==='restaurant-menu'?'Dane McDonald’s Polska':item.verification==='beer-manufacturer'?'Dane producenta':
         item.verification==='community-label-reference'?'Dane OFF · sprawdź etykietę':
         item.verification==='retailer-product-card'?'Dane z karty sklepu':
         item.verification==='comparable-product-estimate'?'Szacunek z podobnego produktu':
@@ -56,8 +57,9 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       const label=node('div','np-food-meta');
       label.append(node('span','np-food-chip',item.source==='Baza podstawowa'?'Baza lokalna':'Open Food Facts'));
       if(item.isEstimate || item.category==='dish' || item.verification==='estimated-generic')label.append(node('span','np-food-chip np-food-estimate','Wartości orientacyjne'));
-      const macros=node('p','food-macros',`${fmt(item.kcal)} kcal · B ${fmt(item.protein)} g · T ${fmt(item.fat)} g · W ${fmt(item.carbs)} g / 100 ${item.unit||'g'}`);
-      const description=item.verification==='beer-manufacturer'?
+      const serving=item.serving;
+      const macros=serving ? node('p','food-macros',`${fmt(serving.kcal)} kcal · B ${fmt(serving.protein)} g · T ${fmt(serving.fat)} g · W ${fmt(serving.carbs)} g / porcję`) : node('p','food-macros',`${fmt(item.kcal)} kcal · B ${fmt(item.protein)} g · T ${fmt(item.fat)} g · W ${fmt(item.carbs)} g / 100 ${item.unit||'g'}`);
+      const description=serving ? (serving.amount && serving.unit==='ml' ? `Porcja: ${serving.amount} ml.` : serving.amount ? `Porcja z tabeli. Sugerowana masa: ok. ${serving.amount} g.` : 'Porcja z tabeli; brak masy.') : item.verification==='beer-manufacturer'?
         'Dane producenta na 100 ml. Kaloryczność uwzględnia alkohol, jeśli jest w składzie.':
         ['retailer-product-card','comparable-product-estimate','community-label-reference'].includes(item.verification)?item.note:
         item.verification==='bakery-card'?
@@ -105,7 +107,7 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
         link.href=item.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';
         card.append(link);
       }
-      if (['manufacturer-web','beer-manufacturer'].includes(item.verification) && item.sourceUrl) {
+      if (['manufacturer-web','beer-manufacturer','restaurant-menu'].includes(item.verification) && item.sourceUrl) {
         const link=node('a','food-off-link','Źródło danych producenta');
         link.href=item.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';
         card.append(link);
@@ -154,7 +156,7 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       status.textContent = messages['too-short'];
       return;
     }
-    const legacy = [...searchBasicFoods(query, 30, store), ...searchFoodCatalog(query, { store })];
+    const legacy = [...searchBasicFoods(query, isMcDonaldsMenuQuery(query) ? 300 : 30, store), ...searchFoodCatalog(query, { store })];
     render(deduplicate(legacy));
     status.textContent = 'Wyszukiwanie w zapisanych produktach…';
     try {
@@ -179,6 +181,7 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
     clearTimeout(typingTimer);
     const query=input.value.trim(),serial=++currentRequest,store=selectedStore();
     if(query.length<2){render([]);status.textContent=messages['too-short'];return;}
+    if(isMcDonaldsMenuQuery(query)){void showLocalSuggestions();return;}
     const local=deduplicate([...searchBasicFoods(query,30,store),...searchFoodCatalog(query,{store})]);
     render(local);
     status.textContent=isBarcode(query)?'Sprawdzam kod kreskowy…':'Pokazano wyniki lokalne. Szukam też w Open Food Facts…';

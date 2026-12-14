@@ -606,18 +606,20 @@
     const initialGrams = Number(opts.initialGrams);
     const lastGrams = Number(state.portions[productKey(activeProduct)]);
     const remembered = !opts.manually && Number.isFinite(lastGrams) && lastGrams > 0 && lastGrams <= 100000;
+    const serving = product.serving;
+    const standardAmount = Number(serving?.amount) || 100;
     const chosen = Number.isFinite(initialGrams) && initialGrams > 0 && initialGrams <= 100000
-      ? initialGrams : remembered ? lastGrams : 100;
+      ? initialGrams : remembered ? lastGrams : standardAmount;
     $('#productGrams').value = String(chosen);
     $('#pfsPortionHint').textContent = Number.isFinite(initialGrams) && initialGrams > 0
-      ? 'Porcja z ostatniego wpisu' : remembered ? 'Twoja ostatnio używana porcja' : 'Możesz wpisać dowolną gramaturę.';
+      ? 'Porcja z ostatniego wpisu' : remembered ? 'Twoja ostatnio używana porcja' : serving ? (serving.unit === 'ml' ? 'Porcja z menu' : serving.amount ? 'Porcja z menu · przybliżona masa' : 'Porcja z menu · brak podanej masy') : 'Możesz wpisać dowolną gramaturę.';
     const verification = activeProduct.verification;
     const beerPortion = verification === 'beer-manufacturer';
     $('#pfsBeer500').classList.toggle('hidden', !beerPortion);
     $$('.pfs-portion-presets [data-np-grams]:not(#pfsBeer500)').forEach(button => {
-      button.textContent = button.dataset.npGrams + (beerPortion ? ' ml' : ' g');
+      button.textContent = button.dataset.npGrams + ((beerPortion || serving?.unit === 'ml') ? ' ml' : ' g');
     });
-    const quality = beerPortion ? 'Dane producenta · na 100 ml'
+    const quality = verification === 'restaurant-menu' ? 'Dane McDonald’s Polska · porcja' : beerPortion ? 'Dane producenta · na 100 ml'
       : verification === 'retailer-product-card' ? 'Dane z karty sklepu · na 100 g'
       : verification === 'label-photo'
       ? '✓ Dane odczytane z etykiety'
@@ -1732,7 +1734,7 @@
     // v0.6: podłącz zintegrowaną wyszukiwarkę (ziemniaki/produkty podstawowe + OFF).
     // Jeśli moduł się nie załaduje, zachowaj starą wyszukiwarkę, aby nie blokować dziennika.
     $('#searchForm').addEventListener('submit', searchName);
-    import('./interfejs-wyszukiwarki.mjs?v=3.6.4-2').then(({ mountFoodSearch }) => {
+    import('./interfejs-wyszukiwarki.mjs?v=3.6.5').then(({ mountFoodSearch }) => {
       $('#searchForm').removeEventListener('submit', searchName);
       mountFoodSearch({
         form: $('#searchForm'), input: $('#searchName'), results: $('#searchResults'),
@@ -1748,13 +1750,16 @@
           renderProducts();
           return true;
         },
-        onSelect: product => selectProduct({
+        onSelect: product => {
+          const s = product.serving;
+          const per100 = key => s ? s[key] * 100 / (s.amount || 100) : product[key];
+          return selectProduct({
           name: product.name, brand: product.brand || '', ean: product.code || '',
           source: product.source || 'Baza podstawowa',
-          nutrients: { kcal: product.kcal, protein: product.protein,
-                       carbs: product.carbs, fat: product.fat },
-          ...productProvenance(product)
-        })
+          nutrients: { kcal: per100('kcal'), protein: per100('protein'),
+                       carbs: per100('carbs'), fat: per100('fat') },
+          ...productProvenance(product), serving: s
+        }); }
       });
     }).catch(() => {
       $('#foodSearchStatus').textContent = 'Baza podstawowa jest chwilowo niedostępna. Działa wyszukiwanie Open Food Facts.';
