@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { releaseVersion, cacheRevision } from './release-contract.mjs';
+import { releaseVersion, cacheRevision, requireCachedSearch } from './release-contract.mjs';
 const read=p=>fs.readFileSync(p,'utf8');
 const a=read('app.js'),sw=read('sw.js'),index=read('index.html'),manifest=JSON.parse(read('manifest.webmanifest'));
 assert.match(a,/const KEY = 'moj-bilans-v1'/);
@@ -27,8 +27,7 @@ for(const [path,resource] of [
   assert.ok(index.includes(resource+'="'+versioned+'"'),'HTML not versioned: '+path);
   assert.ok(sw.includes("'"+versioned+"'"),'Offline cache missing versioned asset: '+path);
 }
-assert.match(a,/import\('\.\/interfejs-wyszukiwarki\.mjs\?v=2\.7\.1'\)/);
-assert.ok(sw.includes("'./interfejs-wyszukiwarki.mjs?v=2.7.1'"));
+requireCachedSearch(a, sw);
 assert.ok(sw.includes("'./daily-focus.css?v=df2.2.0'"));
 assert.ok(sw.includes("'./premium-food-search.css?v=pfs2.3.0'"));
 assert.ok(index.includes('href="./premium-food-search.css?v=pfs2.3.0"'));

@@ -51,6 +51,7 @@ function localResult(food) {
     sourceUrl: food.sourceUrl || '', verification: food.verification || '',
     recipeSummary: food.recipeSummary || '', note: food.note || '',
     isEstimate: food.isEstimate === undefined ? true : Boolean(food.isEstimate),
+    ...(food.serving ? { serving: food.serving } : {}),
     isIncomplete: false };
 }
 

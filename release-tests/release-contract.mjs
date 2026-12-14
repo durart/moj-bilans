@@ -48,3 +48,11 @@ export function requireCacheTransition(previousWorker, worker, previousVersion, 
     assert.notEqual(next,prior,'Changed runtime assets require a fresh production cache revision');
   }
 }
+
+export function requireCachedSearch(app, worker) {
+  const modules = [...app.matchAll(/import\(['"](\.\/interfejs-wyszukiwarki\.mjs\?v=[a-zA-Z0-9._-]+)['"]\)/g)];
+  assert.equal(modules.length, 1, 'Expected exactly one versioned search import');
+  const expected = modules[0][1];
+  const cached = [...worker.matchAll(/['"](\.\/interfejs-wyszukiwarki\.mjs(?:\?[^'"]*)?)['"]/g)].map(m => m[1]);
+  assert.deepEqual(cached, [expected], 'App and offline search revisions must match');
+}
