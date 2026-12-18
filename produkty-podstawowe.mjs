@@ -1,5 +1,6 @@
 import { MCDONALDS_MENU } from './mcdonalds-menu.mjs';
 import { PRODUCE_FOODS } from './owoce-warzywa.mjs';
+import { BIEDRONKA_SNACKS } from './przekaski-biedronka.mjs';
 import { BIEDRONKA_BAKERY } from './pieczywo-biedronka.mjs';
 import { YELLOW_CHEESES } from './sery-zolte.mjs';
 import { POLISH_STAPLES } from './polskie-produkty.mjs';
@@ -137,6 +138,7 @@ const CULINEO_SWEET_SOUR = Object.freeze({
 export const BASIC_FOODS = Object.freeze([
   ...LEGACY_BASIC_FOODS.filter(food => !REPLACED_IDS.has(food.id)),
   ...PRODUCE_FOODS,
+  ...BIEDRONKA_SNACKS,
   ...BIEDRONKA_BAKERY,
   ...YELLOW_CHEESES,
   ...POLISH_STAPLES,

@@ -602,17 +602,18 @@
     $('#pfsSubmit').classList.toggle('hidden', Boolean(editingOwnProduct));
     $('#saveOwnOnly').textContent = editingOwnProduct ? 'Zapisz zmiany w bazie' : 'Zapisz w bazie bez dodawania posiłku';
     // Najpierw gramatura z konkretnego ostatniego wpisu, następnie ostatnia
-    // zapisana porcja tego produktu. Nowy produkt rozpoczyna od 100 g.
+    // zapisana porcja produktu. Wypieki Biedronki startują od jednej sztuki.
     const initialGrams = Number(opts.initialGrams);
     const lastGrams = Number(state.portions[productKey(activeProduct)]);
     const remembered = !opts.manually && Number.isFinite(lastGrams) && lastGrams > 0 && lastGrams <= 100000;
     const serving = product.serving;
     const standardAmount = Number(serving?.amount) || 100;
+    const defaultPiece = serving?.kind === 'piece';
     const chosen = Number.isFinite(initialGrams) && initialGrams > 0 && initialGrams <= 100000
-      ? initialGrams : remembered ? lastGrams : standardAmount;
+      ? initialGrams : remembered && !defaultPiece ? lastGrams : standardAmount;
     $('#productGrams').value = String(chosen);
     $('#pfsPortionHint').textContent = Number.isFinite(initialGrams) && initialGrams > 0
-      ? 'Porcja z ostatniego wpisu' : remembered ? 'Twoja ostatnio używana porcja' : serving ? (serving.unit === 'ml' ? 'Porcja z menu' : serving.amount ? 'Porcja z menu · przybliżona masa' : 'Porcja z menu · brak podanej masy') : 'Możesz wpisać dowolną gramaturę.';
+      ? 'Porcja z ostatniego wpisu' : defaultPiece ? `Domyślnie: 1 sztuka (${standardAmount} g)` : remembered ? 'Twoja ostatnio używana porcja' : serving ? (serving.unit === 'ml' ? 'Porcja z menu' : serving.amount ? 'Porcja z menu · przybliżona masa' : 'Porcja z menu · brak podanej masy') : 'Możesz wpisać dowolną gramaturę.';
     const verification = activeProduct.verification;
     const beerPortion = verification === 'beer-manufacturer';
     $('#pfsBeer500').classList.toggle('hidden', !beerPortion);
@@ -621,6 +622,7 @@
     });
     const quality = verification === 'restaurant-menu' ? 'Dane McDonald’s Polska · porcja' : beerPortion ? 'Dane producenta · na 100 ml'
       : verification === 'retailer-product-card' ? 'Dane z karty sklepu · na 100 g'
+      : verification === 'biedronka-bakery-piece' && !activeProduct.isEstimate ? 'Dane Biedronki · 1 sztuka'
       : verification === 'label-photo'
       ? '✓ Dane odczytane z etykiety'
       : activeProduct.isEstimate || verification === 'ean-photo-macro-estimate' || verification === 'estimated-generic'
@@ -1734,7 +1736,7 @@
     // v0.6: podłącz zintegrowaną wyszukiwarkę (ziemniaki/produkty podstawowe + OFF).
     // Jeśli moduł się nie załaduje, zachowaj starą wyszukiwarkę, aby nie blokować dziennika.
     $('#searchForm').addEventListener('submit', searchName);
-    import('./interfejs-wyszukiwarki.mjs?v=3.6.5').then(({ mountFoodSearch }) => {
+    import('./interfejs-wyszukiwarki.mjs?v=3.6.6').then(({ mountFoodSearch }) => {
       $('#searchForm').removeEventListener('submit', searchName);
       mountFoodSearch({
         form: $('#searchForm'), input: $('#searchName'), results: $('#searchResults'),
@@ -1752,7 +1754,7 @@
         },
         onSelect: product => {
           const s = product.serving;
-          const per100 = key => s ? s[key] * 100 / (s.amount || 100) : product[key];
+          const per100 = key => s && s.kind !== 'piece' ? s[key] * 100 / (s.amount || 100) : product[key];
           return selectProduct({
           name: product.name, brand: product.brand || '', ean: product.code || '',
           source: product.source || 'Baza podstawowa',

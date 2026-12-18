@@ -40,7 +40,7 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       heading.append(node('strong','',item.name));
       if(item.brand) heading.append(node('small','food-brand',item.brand));
       const shops=(item.storeKeys||[]).map(storeLabel).filter(Boolean);
-      const sourceLabel=item.verification==='restaurant-menu'?'Dane McDonald’s Polska':item.verification==='beer-manufacturer'?'Dane producenta':
+      const sourceLabel=item.verification==='restaurant-menu'?'Dane McDonald’s Polska':item.verification==='beer-manufacturer'?'Dane producenta':item.verification==='biedronka-bakery-piece'?'Wypieki Biedronki':
         item.verification==='community-label-reference'?'Dane OFF · sprawdź etykietę':
         item.verification==='retailer-product-card'?'Dane z karty sklepu':
         item.verification==='comparable-product-estimate'?'Szacunek z podobnego produktu':
@@ -58,8 +58,8 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       label.append(node('span','np-food-chip',item.source==='Baza podstawowa'?'Baza lokalna':'Open Food Facts'));
       if(item.isEstimate || item.category==='dish' || item.verification==='estimated-generic')label.append(node('span','np-food-chip np-food-estimate','Wartości orientacyjne'));
       const serving=item.serving;
-      const macros=serving ? node('p','food-macros',`${fmt(serving.kcal)} kcal · B ${fmt(serving.protein)} g · T ${fmt(serving.fat)} g · W ${fmt(serving.carbs)} g / porcję`) : node('p','food-macros',`${fmt(item.kcal)} kcal · B ${fmt(item.protein)} g · T ${fmt(item.fat)} g · W ${fmt(item.carbs)} g / 100 ${item.unit||'g'}`);
-      const description=serving ? (serving.amount && serving.unit==='ml' ? `Porcja: ${serving.amount} ml.` : serving.amount ? `Porcja z tabeli. Sugerowana masa: ok. ${serving.amount} g.` : 'Porcja z tabeli; brak masy.') : item.verification==='beer-manufacturer'?
+      const macros=serving ? node('p','food-macros',`${fmt(serving.kcal)} kcal · B ${fmt(serving.protein)} g · T ${fmt(serving.fat)} g · W ${fmt(serving.carbs)} g / ${serving.kind==='piece'?'sztukę':'porcję'}`) : node('p','food-macros',`${fmt(item.kcal)} kcal · B ${fmt(item.protein)} g · T ${fmt(item.fat)} g · W ${fmt(item.carbs)} g / 100 ${item.unit||'g'}`);
+      const description=serving?.kind==='piece' ? `1 sztuka: ${serving.amount} g. ${item.note}` : serving ? (serving.amount && serving.unit==='ml' ? `Porcja: ${serving.amount} ml.` : serving.amount ? `Porcja z tabeli. Sugerowana masa: ok. ${serving.amount} g.` : 'Porcja z tabeli; brak masy.') : item.verification==='beer-manufacturer'?
         'Dane producenta na 100 ml. Kaloryczność uwzględnia alkohol, jeśli jest w składzie.':
         ['retailer-product-card','comparable-product-estimate','community-label-reference'].includes(item.verification)?item.note:
         item.verification==='bakery-card'?
@@ -96,7 +96,11 @@ export function mountFoodSearch({form,input,results,status,onSelect,onFavorite=(
       const action=node('button','food-action',blocked?'Wymaga sprawdzenia':'Wybierz produkt');
       action.type='button';action.disabled=blocked;
       if(!blocked) action.addEventListener('click',()=>onSelect({...item}));
-      card.append(head,label,macros,detail,favorite,action);
+      card.append(head,label,macros);
+      if (serving?.kind==='piece') {
+        card.append(node('p','food-detail',`Na 100 g: ${fmt(item.kcal)} kcal · B ${fmt(item.protein)} g · T ${fmt(item.fat)} g · W ${fmt(item.carbs)} g`));
+      }
+      card.append(detail,favorite,action);
       if(item.source !== 'Baza podstawowa' && item.code && /^\d{8,14}$/.test(item.code)){
         const link=node('a','food-off-link','Zobacz źródło OFF');
         link.href=`https://world.openfoodfacts.org/product/${item.code}`;link.target='_blank';link.rel='noopener noreferrer';
